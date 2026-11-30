@@ -1,0 +1,7478 @@
+[
+  {
+    "ts_code": "TS0001",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TB8571",
+    "t_name": "CHANDAPPA GADDEPPA CHOUDAKI"
+  },
+  {
+    "ts_code": "TS0002",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TB0312",
+    "t_name": "MAHADEVAPPA SIDDAPPA SHIRUR"
+  },
+  {
+    "ts_code": "TS0003",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TC7285",
+    "t_name": "SUBHASA ASHOK METI"
+  },
+  {
+    "ts_code": "TS0004",
+    "veh_type": "Tractor",
+    "veh_no": "KA48TB4568",
+    "t_name": "YALLAPPA GIRIYAPPA CHIGARADDI"
+  },
+  {
+    "ts_code": "TS0005",
+    "veh_type": "Tractor",
+    "veh_no": "MH41AU7535",
+    "t_name": "BABASAHEB RAMKISAN SONWANE"
+  },
+  {
+    "ts_code": "TS0006",
+    "veh_type": "Truck",
+    "veh_no": "MH15CK4672",
+    "t_name": "BABASAHEB RAMKISAN SONWANE"
+  },
+  {
+    "ts_code": "TS0007",
+    "veh_type": "Power Cart",
+    "veh_no": "MH44D2777",
+    "t_name": "DATTA RAJEBHAU SURWASE"
+  },
+  {
+    "ts_code": "TS0008",
+    "veh_type": "Power Cart",
+    "veh_no": "MH44Z7404",
+    "t_name": "DATTA RAJEBHAU SURWASE"
+  },
+  {
+    "ts_code": "TS0009",
+    "veh_type": "Tractor",
+    "veh_no": "MH23T0596",
+    "t_name": "KALIDAS BALIRAM AGE"
+  },
+  {
+    "ts_code": "TS0010",
+    "veh_type": "Tractor",
+    "veh_no": "MH23AS9548",
+    "t_name": "KALIDAS BALIRAM AGE"
+  },
+  {
+    "ts_code": "TS0011",
+    "veh_type": "Tractor",
+    "veh_no": "MH23BC5731",
+    "t_name": "SHANKAR VASANT PAWAR"
+  },
+  {
+    "ts_code": "TS0012",
+    "veh_type": "Tractor",
+    "veh_no": "MH20AS8975",
+    "t_name": "SHANKAR VASANT PAWAR"
+  },
+  {
+    "ts_code": "TS0014",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA29TC2279",
+    "t_name": "CHANDRASHEKHAR RANGAPPA KORTI"
+  },
+  {
+    "ts_code": "TS0015",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA29TC7722",
+    "t_name": "CHANDRASHEKHAR RANGAPPA KORTI"
+  },
+  {
+    "ts_code": "TS0016",
+    "veh_type": "Tractor",
+    "veh_no": "MH44Z2251",
+    "t_name": "DIPAK BALASAHEB KATE"
+  },
+  {
+    "ts_code": "TS0017",
+    "veh_type": "Tractor",
+    "veh_no": "MH23BH0857",
+    "t_name": "SUBHASH BHANUDAS PAWAR"
+  },
+  {
+    "ts_code": "TS0018",
+    "veh_type": "Tractor",
+    "veh_no": "MH23BC9120",
+    "t_name": "AKASH LIMBA PAWAR"
+  },
+  {
+    "ts_code": "TS0019",
+    "veh_type": "Tractor",
+    "veh_no": "MH23BH1702",
+    "t_name": "EKANATH BALAJI RATHOD"
+  },
+  {
+    "ts_code": "TS0020",
+    "veh_type": "Tractor",
+    "veh_no": "MH45S1992",
+    "t_name": "KISHOR BALIRAM PAWAR"
+  },
+  {
+    "ts_code": "TS0021",
+    "veh_type": "Tractor",
+    "veh_no": "MH23BH4356",
+    "t_name": "PRAKASH RAMJI PAWAR"
+  },
+  {
+    "ts_code": "TS0022",
+    "veh_type": "Tractor",
+    "veh_no": "MH45F7343",
+    "t_name": "SHAM RAMBHAU AAGE"
+  },
+  {
+    "ts_code": "TS0023",
+    "veh_type": "Tractor",
+    "veh_no": "MH23BC0488",
+    "t_name": "VIJAY CHUNILAL PAWAR"
+  },
+  {
+    "ts_code": "TS0024",
+    "veh_type": "Tractor",
+    "veh_no": "MH44S4841",
+    "t_name": "BALBHIM ASHROBA SHARNAGAT"
+  },
+  {
+    "ts_code": "TS0025",
+    "veh_type": "Tractor",
+    "veh_no": "MH23AJ0459",
+    "t_name": "BALBHIM ASHROBA SHARNAGAT"
+  },
+  {
+    "ts_code": "TS0026",
+    "veh_type": "Tractor",
+    "veh_no": "MH23T2205",
+    "t_name": "GORAKH JAGANNATH MULE"
+  },
+  {
+    "ts_code": "TS0027",
+    "veh_type": "Tractor",
+    "veh_no": "MH23BN2817",
+    "t_name": "DNYANESHWAR LAXMAN MULE"
+  },
+  {
+    "ts_code": "TS0028",
+    "veh_type": "Tractor",
+    "veh_no": "MH23N0876",
+    "t_name": "ASARAM BABURAO GHADAGE"
+  },
+  {
+    "ts_code": "TS0029",
+    "veh_type": "Tractor",
+    "veh_no": "MH23AS2392",
+    "t_name": "VISHWANATH ASARAM KABALE"
+  },
+  {
+    "ts_code": "TS0030",
+    "veh_type": "Tractor",
+    "veh_no": "MH23A5966",
+    "t_name": "VISHWANATH ASARAM KABALE"
+  },
+  {
+    "ts_code": "TS0031",
+    "veh_type": "Tractor",
+    "veh_no": "MH44AS7150",
+    "t_name": "ANIL KISAN ZADAGE"
+  },
+  {
+    "ts_code": "TS0032",
+    "veh_type": "Tractor",
+    "veh_no": "MH29AK0188",
+    "t_name": "ASARAM PRALHAD KABALE"
+  },
+  {
+    "ts_code": "TS0033",
+    "veh_type": "Tractor",
+    "veh_no": "MH44Z7491",
+    "t_name": "VISHWANATH KASHINATH BHOSALE"
+  },
+  {
+    "ts_code": "TS0034",
+    "veh_type": "Tractor",
+    "veh_no": "MH44S5182",
+    "t_name": "VISHWANATH KASHINATH BHOSALE"
+  },
+  {
+    "ts_code": "TS0035",
+    "veh_type": "Tractor",
+    "veh_no": "MH23AS6259",
+    "t_name": "VISHWANATH KASHINATH BHOSALE"
+  },
+  {
+    "ts_code": "TS0036",
+    "veh_type": "Truck",
+    "veh_no": "MH449091",
+    "t_name": "VISHWANATH KASHINATH BHOSALE"
+  },
+  {
+    "ts_code": "TS0037",
+    "veh_type": "Tractor",
+    "veh_no": "MH44S8615",
+    "t_name": "DHARMRAJ PHULCHAND LATE"
+  },
+  {
+    "ts_code": "TS0038",
+    "veh_type": "Tractor",
+    "veh_no": "MH44S1325",
+    "t_name": "DHARMRAJ PHULCHAND LATE"
+  },
+  {
+    "ts_code": "TS0039",
+    "veh_type": "Tractor",
+    "veh_no": "MH28D5666",
+    "t_name": "TILSHIRAM PANDURANG BHOSLE"
+  },
+  {
+    "ts_code": "TS0040",
+    "veh_type": "Tractor",
+    "veh_no": "MH36L5440",
+    "t_name": "TILSHIRAM PANDURANG BHOSLE"
+  },
+  {
+    "ts_code": "TS0041",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TA1490",
+    "t_name": "NAYUM GANI SHAIKH"
+  },
+  {
+    "ts_code": "TS0042",
+    "veh_type": "Tractor",
+    "veh_no": "MH44S4354",
+    "t_name": "GOVIND DEVIDAS TONDE"
+  },
+  {
+    "ts_code": "TS0043",
+    "veh_type": "Tractor",
+    "veh_no": "MH23AS6458",
+    "t_name": "GOVIND DEVIDAS TONDE"
+  },
+  {
+    "ts_code": "TS0044",
+    "veh_type": "Tractor",
+    "veh_no": "MH23AS6271",
+    "t_name": "GOVIND DEVIDAS TONDE"
+  },
+  {
+    "ts_code": "TS0045",
+    "veh_type": "Tractor",
+    "veh_no": "MH23C4510",
+    "t_name": "DNYANESHWAR NAVNATH CHAVAN"
+  },
+  {
+    "ts_code": "TS0046",
+    "veh_type": "Tractor",
+    "veh_no": "MH44Z6708",
+    "t_name": "DNYANESHWAR NAVNATH CHAVAN"
+  },
+  {
+    "ts_code": "TS0047",
+    "veh_type": "Tractor",
+    "veh_no": "MH37F0060",
+    "t_name": "ASHRUBA SHRIRAM MUNDE"
+  },
+  {
+    "ts_code": "TS0048",
+    "veh_type": "Tractor",
+    "veh_no": "MH45F1038",
+    "t_name": "ASHRUBA SHRIRAM MUNDE"
+  },
+  {
+    "ts_code": "TS0049",
+    "veh_type": "Tractor",
+    "veh_no": "MH18N1916",
+    "t_name": "ARJUN BHIVA DONGARE"
+  },
+  {
+    "ts_code": "TS0050",
+    "veh_type": "Tractor",
+    "veh_no": "MH44D3562",
+    "t_name": "ARJUN BHIVA DONGARE"
+  },
+  {
+    "ts_code": "TS0051",
+    "veh_type": "Truck",
+    "veh_no": "MH44Z5447",
+    "t_name": "ARJUN BHIVA DONGARE"
+  },
+  {
+    "ts_code": "TS0052",
+    "veh_type": "Tractor",
+    "veh_no": "MH44Z8573",
+    "t_name": "DATTA BHAGWAT SONAVANE"
+  },
+  {
+    "ts_code": "TS0053",
+    "veh_type": "Tractor",
+    "veh_no": "MH44H4186",
+    "t_name": "DATTA BHAGWAT SONAVANE"
+  },
+  {
+    "ts_code": "TS0054",
+    "veh_type": "Tractor",
+    "veh_no": "MH12TN5451",
+    "t_name": "RAMESHWAR VAIJENATH LAGAD"
+  },
+  {
+    "ts_code": "TS0055",
+    "veh_type": "Tractor",
+    "veh_no": "MH45A5531",
+    "t_name": "RAMESHWAR VAIJENATH LAGAD"
+  },
+  {
+    "ts_code": "TS0056",
+    "veh_type": "Tractor",
+    "veh_no": "MH40AM1057",
+    "t_name": "BHAUSAHEB SAMBHAJI KHOGARE"
+  },
+  {
+    "ts_code": "TS0057",
+    "veh_type": "Tractor",
+    "veh_no": "MH44AE4975",
+    "t_name": "SUNIL ARJUN DONGARE"
+  },
+  {
+    "ts_code": "TS0058",
+    "veh_type": "Tractor",
+    "veh_no": "MH44S0407",
+    "t_name": "ASHOK BHAGURAM DONGARE"
+  },
+  {
+    "ts_code": "TS0059",
+    "veh_type": "Tractor",
+    "veh_no": "MH44S6204",
+    "t_name": "ASHOK BHAGURAM DONGARE"
+  },
+  {
+    "ts_code": "TS0060",
+    "veh_type": "Tractor",
+    "veh_no": "MH23Q5154",
+    "t_name": "MANOJ RAMACHANDR GARAD"
+  },
+  {
+    "ts_code": "TS0061",
+    "veh_type": "Tractor",
+    "veh_no": "MH23AS2314",
+    "t_name": "SANJAY BALIRAM PAWAR"
+  },
+  {
+    "ts_code": "TS0062",
+    "veh_type": "Tractor",
+    "veh_no": "MH44Z3268",
+    "t_name": "SANJAY BALIRAM PAWAR"
+  },
+  {
+    "ts_code": "TS0063",
+    "veh_type": "Truck",
+    "veh_no": "MH11M5875",
+    "t_name": "KANHAJI SHESHERAO MAIND"
+  },
+  {
+    "ts_code": "TS0064",
+    "veh_type": "Tractor",
+    "veh_no": "MH44Z8796",
+    "t_name": "DHARMRAJ VITTHAL DONGARE"
+  },
+  {
+    "ts_code": "TS0065",
+    "veh_type": "Tractor",
+    "veh_no": "MH44S6188",
+    "t_name": "DHARMRAJ VITTHAL DONGARE"
+  },
+  {
+    "ts_code": "TS0066",
+    "veh_type": "Tractor",
+    "veh_no": "MH20AY8861",
+    "t_name": "DHARMRAJ VITTHAL DONGARE"
+  },
+  {
+    "ts_code": "TS0067",
+    "veh_type": "Tractor",
+    "veh_no": "MH44D3563",
+    "t_name": "DHARMRAJ VITTHAL DONGARE"
+  },
+  {
+    "ts_code": "TS0068",
+    "veh_type": "Tractor",
+    "veh_no": "MH44S2924",
+    "t_name": "DHARMRAJ VITTHAL DONGARE"
+  },
+  {
+    "ts_code": "TS0069",
+    "veh_type": "Tractor",
+    "veh_no": "MH23B9633",
+    "t_name": "AYAMADSHARIF ISMAIL SHAIKH"
+  },
+  {
+    "ts_code": "TS0070",
+    "veh_type": "Truck",
+    "veh_no": "MH06K8506",
+    "t_name": "AYAMADSHARIF ISMAIL SHAIKH"
+  },
+  {
+    "ts_code": "TS0071",
+    "veh_type": "Tractor",
+    "veh_no": "MH23B9457",
+    "t_name": "SANJAY KISAN MUNDE"
+  },
+  {
+    "ts_code": "TS0072",
+    "veh_type": "Tractor",
+    "veh_no": "MH44D2990",
+    "t_name": "SANJAY KISAN MUNDE"
+  },
+  {
+    "ts_code": "TS0073",
+    "veh_type": "Tractor",
+    "veh_no": "MH23T3710",
+    "t_name": "VISHNU DEVIDAS MUNDE"
+  },
+  {
+    "ts_code": "TS0074",
+    "veh_type": "Tractor",
+    "veh_no": "MH44D8474",
+    "t_name": "VISHNU DEVIDAS MUNDE"
+  },
+  {
+    "ts_code": "TS0075",
+    "veh_type": "Truck",
+    "veh_no": "MH43U7677",
+    "t_name": "VISHNU DEVIDAS MUNDE"
+  },
+  {
+    "ts_code": "TS0076",
+    "veh_type": "Tractor",
+    "veh_no": "MH44S7897",
+    "t_name": "HANUMAN SHIVAJI TONDE"
+  },
+  {
+    "ts_code": "TS0077",
+    "veh_type": "Truck",
+    "veh_no": "MH14AS8447",
+    "t_name": "ASHOK KISAN SHINDE"
+  },
+  {
+    "ts_code": "TS0078",
+    "veh_type": "Truck",
+    "veh_no": "MH23W3394",
+    "t_name": "ASHOK KISAN SHINDE"
+  },
+  {
+    "ts_code": "TS0079",
+    "veh_type": "Tractor",
+    "veh_no": "MH13AJ7851",
+    "t_name": "ASHOK KISAN SHINDE"
+  },
+  {
+    "ts_code": "TS0080",
+    "veh_type": "Tractor",
+    "veh_no": "MH28T5499",
+    "t_name": "RAJESH SAHEBRAO GITE"
+  },
+  {
+    "ts_code": "TS0081",
+    "veh_type": "Tractor",
+    "veh_no": "MH44S5269",
+    "t_name": "SANJAY BAPURAV DONGARE"
+  },
+  {
+    "ts_code": "TS0082",
+    "veh_type": "Tractor",
+    "veh_no": "MH44Z3861",
+    "t_name": "BAPPASAHEB DNYANDEV BHANGE"
+  },
+  {
+    "ts_code": "TS0083",
+    "veh_type": "Tractor",
+    "veh_no": "MH44B8613",
+    "t_name": "BAPPASAHEB DNYANDEV BHANGE"
+  },
+  {
+    "ts_code": "TS0084",
+    "veh_type": "Tractor",
+    "veh_no": "MH44R7721",
+    "t_name": "BAPPASAHEB DNYANDEV BHANGE"
+  },
+  {
+    "ts_code": "TS0085",
+    "veh_type": "Tractor",
+    "veh_no": "NP-0085",
+    "t_name": "UMESH VITHAL DONGARE"
+  },
+  {
+    "ts_code": "TS0086",
+    "veh_type": "Tractor",
+    "veh_no": "MH20AY7154",
+    "t_name": "UMESH VITHAL DONGARE"
+  },
+  {
+    "ts_code": "TS0087",
+    "veh_type": "Tractor",
+    "veh_no": "MH20A1385",
+    "t_name": "UMESH VITHAL DONGARE"
+  },
+  {
+    "ts_code": "TS0088",
+    "veh_type": "Truck",
+    "veh_no": "MH23T4190",
+    "t_name": "UMESH VITHAL DONGARE"
+  },
+  {
+    "ts_code": "TS0089",
+    "veh_type": "Truck",
+    "veh_no": "MH44Z4368",
+    "t_name": "UMESH VITHAL DONGARE"
+  },
+  {
+    "ts_code": "TS0090",
+    "veh_type": "Truck",
+    "veh_no": "MH44B5745",
+    "t_name": "SADEK ISMAIL SHAIKH"
+  },
+  {
+    "ts_code": "TS0091",
+    "veh_type": "Tractor",
+    "veh_no": "MH44H8953",
+    "t_name": "SADEK ISMAIL SHAIKH"
+  },
+  {
+    "ts_code": "TS0092",
+    "veh_type": "Tractor",
+    "veh_no": "MH44AE4912",
+    "t_name": "AARATI DNYANESHWAR GORE"
+  },
+  {
+    "ts_code": "TS0093",
+    "veh_type": "Tractor",
+    "veh_no": "MH44Z0823",
+    "t_name": "AARATI DNYANESHWAR GORE"
+  },
+  {
+    "ts_code": "TS0094",
+    "veh_type": "Tractor",
+    "veh_no": "MH44Z6197",
+    "t_name": "AARATI DNYANESHWAR GORE"
+  },
+  {
+    "ts_code": "TS0095",
+    "veh_type": "Truck",
+    "veh_no": "MH12LT9393",
+    "t_name": "AARATI DNYANESHWAR GORE"
+  },
+  {
+    "ts_code": "TS0096",
+    "veh_type": "Tractor",
+    "veh_no": "MH44Z3848",
+    "t_name": "AMAR GORKHNATH KAVLE"
+  },
+  {
+    "ts_code": "TS0097",
+    "veh_type": "Tractor",
+    "veh_no": "MH24AW7043",
+    "t_name": "KISHAN NAGURAO SHINDE"
+  },
+  {
+    "ts_code": "TS0098",
+    "veh_type": "Tractor",
+    "veh_no": "MH44E5867",
+    "t_name": "NITIN NAVNATH VAGRE"
+  },
+  {
+    "ts_code": "TS0099",
+    "veh_type": "Tractor",
+    "veh_no": "MH44Z6317",
+    "t_name": "TUKARAM DATTATRAY GORE"
+  },
+  {
+    "ts_code": "TS0100",
+    "veh_type": "Tractor",
+    "veh_no": "MH44AE9152",
+    "t_name": "TUKARAM DATTATRAY GORE"
+  },
+  {
+    "ts_code": "TS0101",
+    "veh_type": "Tractor",
+    "veh_no": "MH44Z5950",
+    "t_name": "VITTHAL GORAKHNATH KAWLE"
+  },
+  {
+    "ts_code": "TS0102",
+    "veh_type": "Tractor",
+    "veh_no": "MH44AE8115",
+    "t_name": "VITTHAL GORAKHNATH KAWLE"
+  },
+  {
+    "ts_code": "TS0103",
+    "veh_type": "Tractor",
+    "veh_no": "MH22AW0217",
+    "t_name": "PARMESH NAGURAO SHINDE"
+  },
+  {
+    "ts_code": "TS0104",
+    "veh_type": "Tractor",
+    "veh_no": "MH44S2621",
+    "t_name": "DHANRAJ ASHRUBA HANGE"
+  },
+  {
+    "ts_code": "TS0105",
+    "veh_type": "Tractor",
+    "veh_no": "NP-0105",
+    "t_name": "MAHADEV VYAKATRAO KOLHE"
+  },
+  {
+    "ts_code": "TS0106",
+    "veh_type": "Tractor",
+    "veh_no": "MH24L5552",
+    "t_name": "SARJERAO BABASAHEB KOLHE"
+  },
+  {
+    "ts_code": "TS0107",
+    "veh_type": "Tractor",
+    "veh_no": "MH22X0048",
+    "t_name": "SANDIPAN LAXMANRAO HARKAL"
+  },
+  {
+    "ts_code": "TS0108",
+    "veh_type": "Tractor",
+    "veh_no": "MH22AD0268",
+    "t_name": "SANDIPAN LAXMANRAO HARKAL"
+  },
+  {
+    "ts_code": "TS0109",
+    "veh_type": "Tractor",
+    "veh_no": "MH23T5125",
+    "t_name": "SANDIPAN LAXMANRAO HARKAL"
+  },
+  {
+    "ts_code": "TS0110",
+    "veh_type": "Tractor",
+    "veh_no": "MH45A5986",
+    "t_name": "DINKAR LAXMAN HARKAL"
+  },
+  {
+    "ts_code": "TS0111",
+    "veh_type": "Tractor",
+    "veh_no": "MH22BC7981",
+    "t_name": "DINKAR LAXMAN HARKAL"
+  },
+  {
+    "ts_code": "TS0112",
+    "veh_type": "Tractor",
+    "veh_no": "MH22AW1167",
+    "t_name": "KAILAS BABURAO CHAVHAN"
+  },
+  {
+    "ts_code": "TS0113",
+    "veh_type": "Tractor",
+    "veh_no": "MH22AW0588",
+    "t_name": "PRALHAD SOPAN MASKE"
+  },
+  {
+    "ts_code": "TS0114",
+    "veh_type": "Tractor",
+    "veh_no": "MH22AM8475",
+    "t_name": "PRALHAD SOPAN MASKE"
+  },
+  {
+    "ts_code": "TS0115",
+    "veh_type": "Tractor",
+    "veh_no": "MH44S2068",
+    "t_name": "SAHEBRAO PRABHU RATHOD"
+  },
+  {
+    "ts_code": "TS0116",
+    "veh_type": "Tractor",
+    "veh_no": "MH29BC2484",
+    "t_name": "SAHEBRAO PRABHU RATHOD"
+  },
+  {
+    "ts_code": "TS0117",
+    "veh_type": "Tractor",
+    "veh_no": "MH29BC2484",
+    "t_name": "SANTOSH SUBHASH JADHAV"
+  },
+  {
+    "ts_code": "TS0118",
+    "veh_type": "Tractor",
+    "veh_no": "KA23TA4064",
+    "t_name": "SANTOSH SUBHASH JADHAV"
+  },
+  {
+    "ts_code": "TS0119",
+    "veh_type": "Tractor",
+    "veh_no": "MH23W4107",
+    "t_name": "SANTOSH SUBHASH JADHAV"
+  },
+  {
+    "ts_code": "TS0120",
+    "veh_type": "Tractor",
+    "veh_no": "MH22AD1173",
+    "t_name": "VILAS BABURAO CHAVAN"
+  },
+  {
+    "ts_code": "TS0121",
+    "veh_type": "Tractor",
+    "veh_no": "MH22AW1187",
+    "t_name": "VILAS BABURAO CHAVAN"
+  },
+  {
+    "ts_code": "TS0122",
+    "veh_type": "Tractor",
+    "veh_no": "MH22DC3341",
+    "t_name": "VISHNU DHANSING RATHOD"
+  },
+  {
+    "ts_code": "TS0123",
+    "veh_type": "Tractor",
+    "veh_no": "MH22D8123",
+    "t_name": "YOGESH KISHAN RATHOD"
+  },
+  {
+    "ts_code": "TS0124",
+    "veh_type": "Tractor",
+    "veh_no": "MH23AD0559",
+    "t_name": "SHIVA BALASAHEB DELVI"
+  },
+  {
+    "ts_code": "TS0125",
+    "veh_type": "Tractor",
+    "veh_no": "MH22AW5261",
+    "t_name": "GANESH BALASAHEB PAWAR"
+  },
+  {
+    "ts_code": "TS0126",
+    "veh_type": "Tractor",
+    "veh_no": "MH44AE0596",
+    "t_name": "KHANDU SHESHERAO KAMBLE"
+  },
+  {
+    "ts_code": "TS0127",
+    "veh_type": "Tractor",
+    "veh_no": "MH44S8823",
+    "t_name": "VITTHAL BANNU JADHAV"
+  },
+  {
+    "ts_code": "TS0128",
+    "veh_type": "Truck",
+    "veh_no": "MH09CU6364",
+    "t_name": "ASHOK KISAN KASBE"
+  },
+  {
+    "ts_code": "TS0129",
+    "veh_type": "Tractor",
+    "veh_no": "MH22BC7509",
+    "t_name": "RAGHUNATH BRAMHADEV PAWAR"
+  },
+  {
+    "ts_code": "TS0130",
+    "veh_type": "Tractor",
+    "veh_no": "MH20CR3086",
+    "t_name": "BHAGWAN RAMCHNDRA POUL"
+  },
+  {
+    "ts_code": "TS0131",
+    "veh_type": "Tractor",
+    "veh_no": "MH22AM8483",
+    "t_name": "BHAGWAN RAMCHNDRA POUL"
+  },
+  {
+    "ts_code": "TS0132",
+    "veh_type": "Tractor",
+    "veh_no": "MH44D3852",
+    "t_name": "BHAGWAN DNYANOBA TITHE"
+  },
+  {
+    "ts_code": "TS0133",
+    "veh_type": "Tractor",
+    "veh_no": "MH22AD2452",
+    "t_name": "SHRAVAN RAMDAS RODE"
+  },
+  {
+    "ts_code": "TS0134",
+    "veh_type": "Tractor",
+    "veh_no": "MH44AE5074",
+    "t_name": "AKSHAY VITTHAL JADHAV"
+  },
+  {
+    "ts_code": "TS0135",
+    "veh_type": "Tractor",
+    "veh_no": "MH22BC6866",
+    "t_name": "SUDIL UMAJI RATHOD"
+  },
+  {
+    "ts_code": "TS0136",
+    "veh_type": "Tractor",
+    "veh_no": "MH23T5126",
+    "t_name": "GAJANAN ASHRUBA KIRDAK"
+  },
+  {
+    "ts_code": "TS0137",
+    "veh_type": "Tractor",
+    "veh_no": "MH44M2177",
+    "t_name": "GAJANAN ASHRUBA KIRDAK"
+  },
+  {
+    "ts_code": "TS0138",
+    "veh_type": "Tractor",
+    "veh_no": "MH44SW0252",
+    "t_name": "GAJANAN ASHRUBA KIRDAK"
+  },
+  {
+    "ts_code": "TS0139",
+    "veh_type": "Tractor",
+    "veh_no": "MH44D2642",
+    "t_name": "GAJANAN ASHRUBA KIRDAK"
+  },
+  {
+    "ts_code": "TS0140",
+    "veh_type": "Power Cart",
+    "veh_no": "MH44S5082",
+    "t_name": "GAJANAN ASHRUBA KIRDAK"
+  },
+  {
+    "ts_code": "TS0141",
+    "veh_type": "Power Cart",
+    "veh_no": "MH22H6010",
+    "t_name": "GAJANAN ASHRUBA KIRDAK"
+  },
+  {
+    "ts_code": "TS0142",
+    "veh_type": "Power Cart",
+    "veh_no": "NO-PASSING",
+    "t_name": "GAJANAN ASHRUBA KIRDAK"
+  },
+  {
+    "ts_code": "TS0143",
+    "veh_type": "Power Cart",
+    "veh_no": "MH38B5235",
+    "t_name": "GAJANAN ASHRUBA KIRDAK"
+  },
+  {
+    "ts_code": "TS0144",
+    "veh_type": "Power Cart",
+    "veh_no": "MH34L3220",
+    "t_name": "GAJANAN ASHRUBA KIRDAK"
+  },
+  {
+    "ts_code": "TS0145",
+    "veh_type": "Power Cart",
+    "veh_no": "MH24BC0969",
+    "t_name": "GAJANAN ASHRUBA KIRDAK"
+  },
+  {
+    "ts_code": "TS0146",
+    "veh_type": "Power Cart",
+    "veh_no": "MH44P9173",
+    "t_name": "GAJANAN ASHRUBA KIRDAK"
+  },
+  {
+    "ts_code": "TS0147",
+    "veh_type": "Tractor",
+    "veh_no": "MH45AF0421",
+    "t_name": "ANVAR KAUSAR SHAIKH"
+  },
+  {
+    "ts_code": "TS0148",
+    "veh_type": "Tractor",
+    "veh_no": "MH44D4720",
+    "t_name": "ANVAR KAUSAR SHAIKH"
+  },
+  {
+    "ts_code": "TS0149",
+    "veh_type": "Tractor",
+    "veh_no": "MH45F5637",
+    "t_name": "ANVAR KAUSAR SHAIKH"
+  },
+  {
+    "ts_code": "TS0150",
+    "veh_type": "Tractor",
+    "veh_no": "MH45Q1580",
+    "t_name": "ANVAR KAUSAR SHAIKH"
+  },
+  {
+    "ts_code": "TS0151",
+    "veh_type": "Tractor",
+    "veh_no": "MH18Z6827",
+    "t_name": "ANKUSH KISHAN RATHOD"
+  },
+  {
+    "ts_code": "TS0152",
+    "veh_type": "Power Cart",
+    "veh_no": "MH22H7731",
+    "t_name": "ANKUSH KISHAN RATHOD"
+  },
+  {
+    "ts_code": "TS0153",
+    "veh_type": "Tractor",
+    "veh_no": "MH23T1104",
+    "t_name": "BALASAHEB RATNAKAR FATE"
+  },
+  {
+    "ts_code": "TS0154",
+    "veh_type": "Tractor",
+    "veh_no": "MH44S7583",
+    "t_name": "KIRAN BABASAHEB DHAPATE"
+  },
+  {
+    "ts_code": "TS0155",
+    "veh_type": "Tractor",
+    "veh_no": "MH44D2216",
+    "t_name": "KIRAN BABASAHEB DHAPATE"
+  },
+  {
+    "ts_code": "TS0156",
+    "veh_type": "Tractor",
+    "veh_no": "MH22AW4217",
+    "t_name": "PINTU MANGAL PAWAR"
+  },
+  {
+    "ts_code": "TS0157",
+    "veh_type": "Tractor",
+    "veh_no": "MH44AS0792",
+    "t_name": "VISHNU NARAYAN SHEP"
+  },
+  {
+    "ts_code": "TS0158",
+    "veh_type": "Tractor",
+    "veh_no": "MH44AF5453",
+    "t_name": "VISHNU NARAYAN SHEP"
+  },
+  {
+    "ts_code": "TS0159",
+    "veh_type": "Tractor",
+    "veh_no": "MH44D5787",
+    "t_name": "VIJAY DADARAO SIRSAT"
+  },
+  {
+    "ts_code": "TS0160",
+    "veh_type": "Tractor",
+    "veh_no": "MH44AE5672",
+    "t_name": "VIJAY DADARAO SIRSAT"
+  },
+  {
+    "ts_code": "TS0161",
+    "veh_type": "Tractor",
+    "veh_no": "MH28AJ7447",
+    "t_name": "VACHISHT SUBHASH SHEP"
+  },
+  {
+    "ts_code": "TS0162",
+    "veh_type": "Tractor",
+    "veh_no": "MH38V1431",
+    "t_name": "AMOL SUDHAKAR UPADE"
+  },
+  {
+    "ts_code": "TS0163",
+    "veh_type": "Tractor",
+    "veh_no": "MH22BC9544",
+    "t_name": "RANGNATH SATVAJI NAVGHARE"
+  },
+  {
+    "ts_code": "TS0164",
+    "veh_type": "Tractor",
+    "veh_no": "MH44Z1113",
+    "t_name": "RANGNATH SATVAJI NAVGHARE"
+  },
+  {
+    "ts_code": "TS0165",
+    "veh_type": "Tractor",
+    "veh_no": "MH44S7294",
+    "t_name": "HANUMANT SAHEBRAO KOKATE"
+  },
+  {
+    "ts_code": "TS0166",
+    "veh_type": "Tractor",
+    "veh_no": "MH23T5332",
+    "t_name": "HANUMANT SAHEBRAO KOKATE"
+  },
+  {
+    "ts_code": "TS0167",
+    "veh_type": "Tractor",
+    "veh_no": "MH22BC3264",
+    "t_name": "BHALACHANDRA VISHNUPANT BAGAL"
+  },
+  {
+    "ts_code": "TS0168",
+    "veh_type": "Tractor",
+    "veh_no": "MH22BC2798",
+    "t_name": "BHALACHANDRA VISHNUPANT BAGAL"
+  },
+  {
+    "ts_code": "TS0169",
+    "veh_type": "Tractor",
+    "veh_no": "MH22AD1486",
+    "t_name": "BHALACHANDRA VISHNUPANT BAGAL"
+  },
+  {
+    "ts_code": "TS0170",
+    "veh_type": "Tractor",
+    "veh_no": "MH44AE0966",
+    "t_name": "BHALACHANDRA VISHNUPANT BAGAL"
+  },
+  {
+    "ts_code": "TS0171",
+    "veh_type": "Tractor",
+    "veh_no": "MH22BC3264",
+    "t_name": "MUNJABHAU VISHNUPANT BAGAL"
+  },
+  {
+    "ts_code": "TS0172",
+    "veh_type": "Tractor",
+    "veh_no": "MH22BC2798",
+    "t_name": "GANESH DEVRAO MANE"
+  },
+  {
+    "ts_code": "TS0173",
+    "veh_type": "Tractor",
+    "veh_no": "MH44AE4663",
+    "t_name": "GANESH DEVRAO MANE"
+  },
+  {
+    "ts_code": "TS0174",
+    "veh_type": "Tractor",
+    "veh_no": "MH44AE8897",
+    "t_name": "BALASAHEB DNYANOBA MUNDE"
+  },
+  {
+    "ts_code": "TS0175",
+    "veh_type": "Tractor",
+    "veh_no": "MH24D6414",
+    "t_name": "BALASAHEB DNYANOBA MUNDE"
+  },
+  {
+    "ts_code": "TS0176",
+    "veh_type": "Tractor",
+    "veh_no": "MH44D1257",
+    "t_name": "SHEKAR BALASING MALEKAR"
+  },
+  {
+    "ts_code": "TS0177",
+    "veh_type": "Tractor",
+    "veh_no": "MH44R8676",
+    "t_name": "SHEKAR BALASING MALEKAR"
+  },
+  {
+    "ts_code": "TS0178",
+    "veh_type": "Tractor",
+    "veh_no": "MH44AG1242",
+    "t_name": "SANJAY DEVRAO ADE"
+  },
+  {
+    "ts_code": "TS0179",
+    "veh_type": "Tractor",
+    "veh_no": "MH44S1168",
+    "t_name": "VILAS SARJERAO AADE"
+  },
+  {
+    "ts_code": "TS0180",
+    "veh_type": "Tractor",
+    "veh_no": "MH44D4483",
+    "t_name": "MEENA BALASAHEB MUNDE"
+  },
+  {
+    "ts_code": "TS0181",
+    "veh_type": "Tractor",
+    "veh_no": "MH44AG0571",
+    "t_name": "DNYANESHVAR LAKSHMAN SONAVANE"
+  },
+  {
+    "ts_code": "TS0182",
+    "veh_type": "Tractor",
+    "veh_no": "MH44D2037",
+    "t_name": "DAMODHAR BANDU MUNDE"
+  },
+  {
+    "ts_code": "TS0183",
+    "veh_type": "Tractor",
+    "veh_no": "MH44C9327",
+    "t_name": "DAMODHAR BANDU MUNDE"
+  },
+  {
+    "ts_code": "TS0184",
+    "veh_type": "Power Cart",
+    "veh_no": "MH39N1873",
+    "t_name": "DAMODHAR BANDU MUNDE"
+  },
+  {
+    "ts_code": "TS0185",
+    "veh_type": "Power Cart",
+    "veh_no": "MH21BQ2276",
+    "t_name": "DAMODHAR BANDU MUNDE"
+  },
+  {
+    "ts_code": "TS0186",
+    "veh_type": "Power Cart",
+    "veh_no": "MH07Y1440",
+    "t_name": "DAMODHAR BANDU MUNDE"
+  },
+  {
+    "ts_code": "TS0187",
+    "veh_type": "Tractor",
+    "veh_no": "MH44AE8614",
+    "t_name": "DAMODHAR BANDU MUNDE"
+  },
+  {
+    "ts_code": "TS0188",
+    "veh_type": "Power Cart",
+    "veh_no": "MH22AD0124",
+    "t_name": "DAMODHAR BANDU MUNDE"
+  },
+  {
+    "ts_code": "TS0189",
+    "veh_type": "Tractor",
+    "veh_no": "MH23AS8708",
+    "t_name": "DAMODHAR BANDU MUNDE"
+  },
+  {
+    "ts_code": "TS0190",
+    "veh_type": "Power Cart",
+    "veh_no": "MH22AM1637",
+    "t_name": "DAMODHAR BANDU MUNDE"
+  },
+  {
+    "ts_code": "TS0191",
+    "veh_type": "Power Cart",
+    "veh_no": "MH26T0810",
+    "t_name": "DAMODHAR BANDU MUNDE"
+  },
+  {
+    "ts_code": "TS0192",
+    "veh_type": "Tractor",
+    "veh_no": "MH23T1350",
+    "t_name": "BALU BANDUPANT MUNDE"
+  },
+  {
+    "ts_code": "TS0193",
+    "veh_type": "Tractor",
+    "veh_no": "MH44C9327",
+    "t_name": "BALU BANDUPANT MUNDE"
+  },
+  {
+    "ts_code": "TS0194",
+    "veh_type": "Tractor",
+    "veh_no": "MH16AN1151",
+    "t_name": "BALU BANDUPANT MUNDE"
+  },
+  {
+    "ts_code": "TS0195",
+    "veh_type": "Power Cart",
+    "veh_no": "MH44Z6603",
+    "t_name": "BALU BANDUPANT MUNDE"
+  },
+  {
+    "ts_code": "TS0196",
+    "veh_type": "Power Cart",
+    "veh_no": "MH44D1608",
+    "t_name": "BALU BANDUPANT MUNDE"
+  },
+  {
+    "ts_code": "TS0197",
+    "veh_type": "Power Cart",
+    "veh_no": "MH26K5945",
+    "t_name": "BALU BANDUPANT MUNDE"
+  },
+  {
+    "ts_code": "TS0198",
+    "veh_type": "Power Cart",
+    "veh_no": "MH17AV2338",
+    "t_name": "BALU BANDUPANT MUNDE"
+  },
+  {
+    "ts_code": "TS0199",
+    "veh_type": "Power Cart",
+    "veh_no": "MH44Z3581",
+    "t_name": "BALU BANDUPANT MUNDE"
+  },
+  {
+    "ts_code": "TS0200",
+    "veh_type": "Power Cart",
+    "veh_no": "MH44D4257",
+    "t_name": "BALU BANDUPANT MUNDE"
+  },
+  {
+    "ts_code": "TS0201",
+    "veh_type": "Tractor",
+    "veh_no": "NP-0201",
+    "t_name": "BANDU NARAYAN MUNDE"
+  },
+  {
+    "ts_code": "TS0202",
+    "veh_type": "Tractor",
+    "veh_no": "MH44Z0646",
+    "t_name": "BANDU NARAYAN MUNDE"
+  },
+  {
+    "ts_code": "TS0203",
+    "veh_type": "Tractor",
+    "veh_no": "MH23T1350",
+    "t_name": "BANDU NARAYAN MUNDE"
+  },
+  {
+    "ts_code": "TS0204",
+    "veh_type": "Tractor",
+    "veh_no": "NP-0204",
+    "t_name": "NAGNATH ABA PHAD"
+  },
+  {
+    "ts_code": "TS0205",
+    "veh_type": "Tractor",
+    "veh_no": "MH44Z3775",
+    "t_name": "ANKUSH RAGHUNATH PHAD"
+  },
+  {
+    "ts_code": "TS0206",
+    "veh_type": "Tractor",
+    "veh_no": "MH44D8636",
+    "t_name": "BALIRAM GANPAT SOLANKAR"
+  },
+  {
+    "ts_code": "TS0207",
+    "veh_type": "Tractor",
+    "veh_no": "MH20AY8935",
+    "t_name": "BALIRAM GANPAT SOLANKAR"
+  },
+  {
+    "ts_code": "TS0208",
+    "veh_type": "Tractor",
+    "veh_no": "MH44Z4863",
+    "t_name": "PARMESHWAR SUDAM MUNDE"
+  },
+  {
+    "ts_code": "TS0209",
+    "veh_type": "Tractor",
+    "veh_no": "MH42F9770",
+    "t_name": "PARMESHWAR SUDAM MUNDE"
+  },
+  {
+    "ts_code": "TS0210",
+    "veh_type": "Tractor",
+    "veh_no": "MH24D4231",
+    "t_name": "PARMESHWAR SUDAM MUNDE"
+  },
+  {
+    "ts_code": "TS0211",
+    "veh_type": "Tractor",
+    "veh_no": "MH44D4388",
+    "t_name": "PARMESHWAR SUDAM MUNDE"
+  },
+  {
+    "ts_code": "TS0212",
+    "veh_type": "Tractor",
+    "veh_no": "MH16AM5698",
+    "t_name": "PARMESHWAR SUDAM MUNDE"
+  },
+  {
+    "ts_code": "TS0213",
+    "veh_type": "Truck",
+    "veh_no": "MH11M6602",
+    "t_name": "SANTOSH UTTAM THOMBRE"
+  },
+  {
+    "ts_code": "TS0214",
+    "veh_type": "Tractor",
+    "veh_no": "MH44S3241",
+    "t_name": "SANTOSH UTTAM THOMBRE"
+  },
+  {
+    "ts_code": "TS0215",
+    "veh_type": "Tractor",
+    "veh_no": "MH44Z6967",
+    "t_name": "MANIK SAHEBRAO NAGARGOJE"
+  },
+  {
+    "ts_code": "TS0216",
+    "veh_type": "Tractor",
+    "veh_no": "MH44Z2407",
+    "t_name": "MANIK SAHEBRAO NAGARGOJE"
+  },
+  {
+    "ts_code": "TS0217",
+    "veh_type": "Tractor",
+    "veh_no": "MH44S2048",
+    "t_name": "NAGNATH SANDIPAN DESHMANE"
+  },
+  {
+    "ts_code": "TS0218",
+    "veh_type": "Truck",
+    "veh_no": "MH12EQ8599",
+    "t_name": "JIVAN SANJYA PAWAR"
+  },
+  {
+    "ts_code": "TS0219",
+    "veh_type": "Tractor",
+    "veh_no": "MH44Z6093",
+    "t_name": "ATMARAM RAMACHANDRA NAGARGOJE"
+  },
+  {
+    "ts_code": "TS0220",
+    "veh_type": "Tractor",
+    "veh_no": "MH44S2098",
+    "t_name": "ATMARAM RAMACHANDRA NAGARGOJE"
+  },
+  {
+    "ts_code": "TS0221",
+    "veh_type": "Power Cart",
+    "veh_no": "MH32AH1123",
+    "t_name": "ATMARAM RAMACHANDRA NAGARGOJE"
+  },
+  {
+    "ts_code": "TS0222",
+    "veh_type": "Power Cart",
+    "veh_no": "MH44AE4025",
+    "t_name": "ATMARAM RAMACHANDRA NAGARGOJE"
+  },
+  {
+    "ts_code": "TS0223",
+    "veh_type": "Power Cart",
+    "veh_no": "MH44D2524",
+    "t_name": "ATMARAM RAMACHANDRA NAGARGOJE"
+  },
+  {
+    "ts_code": "TS0224",
+    "veh_type": "Power Cart",
+    "veh_no": "MH44Z8724",
+    "t_name": "ATMARAM RAMACHANDRA NAGARGOJE"
+  },
+  {
+    "ts_code": "TS0225",
+    "veh_type": "Power Cart",
+    "veh_no": "MH26V9437",
+    "t_name": "ATMARAM RAMACHANDRA NAGARGOJE"
+  },
+  {
+    "ts_code": "TS0226",
+    "veh_type": "Power Cart",
+    "veh_no": "MH44AE8369",
+    "t_name": "ATMARAM RAMACHANDRA NAGARGOJE"
+  },
+  {
+    "ts_code": "TS0227",
+    "veh_type": "Power Cart",
+    "veh_no": "MH44AE1064",
+    "t_name": "ATMARAM RAMACHANDRA NAGARGOJE"
+  },
+  {
+    "ts_code": "TS0228",
+    "veh_type": "Power Cart",
+    "veh_no": "MH24AD1564",
+    "t_name": "ATMARAM RAMACHANDRA NAGARGOJE"
+  },
+  {
+    "ts_code": "TS0229",
+    "veh_type": "Power Cart",
+    "veh_no": "MH23AS7469",
+    "t_name": "ATMARAM RAMACHANDRA NAGARGOJE"
+  },
+  {
+    "ts_code": "TS0230",
+    "veh_type": "Power Cart",
+    "veh_no": "NP-0230",
+    "t_name": "ATMARAM RAMACHANDRA NAGARGOJE"
+  },
+  {
+    "ts_code": "TS0231",
+    "veh_type": "Power Cart",
+    "veh_no": "NP-0231",
+    "t_name": "RAMKISAN RAMCHANDRA NAGARGOJE"
+  },
+  {
+    "ts_code": "TS0232",
+    "veh_type": "Power Cart",
+    "veh_no": "MH44Z7173",
+    "t_name": "RAMKISAN RAMCHANDRA NAGARGOJE"
+  },
+  {
+    "ts_code": "TS0233",
+    "veh_type": "Power Cart",
+    "veh_no": "MH44AE9092",
+    "t_name": "RAMKISAN RAMCHANDRA NAGARGOJE"
+  },
+  {
+    "ts_code": "TS0234",
+    "veh_type": "Power Cart",
+    "veh_no": "MH23AS7472",
+    "t_name": "RAMKISAN RAMCHANDRA NAGARGOJE"
+  },
+  {
+    "ts_code": "TS0235",
+    "veh_type": "Power Cart",
+    "veh_no": "MH44D1227",
+    "t_name": "RAMKISAN RAMCHANDRA NAGARGOJE"
+  },
+  {
+    "ts_code": "TS0236",
+    "veh_type": "Power Cart",
+    "veh_no": "MH44AE4486",
+    "t_name": "RAMKISAN RAMCHANDRA NAGARGOJE"
+  },
+  {
+    "ts_code": "TS0237",
+    "veh_type": "Power Cart",
+    "veh_no": "MH24BR8617",
+    "t_name": "RAMKISAN RAMCHANDRA NAGARGOJE"
+  },
+  {
+    "ts_code": "TS0238",
+    "veh_type": "Power Cart",
+    "veh_no": "MH44S3251",
+    "t_name": "RAMKISAN RAMCHANDRA NAGARGOJE"
+  },
+  {
+    "ts_code": "TS0239",
+    "veh_type": "Power Cart",
+    "veh_no": "MH44D5949",
+    "t_name": "RAMKISAN RAMCHANDRA NAGARGOJE"
+  },
+  {
+    "ts_code": "TS0240",
+    "veh_type": "Power Cart",
+    "veh_no": "MH44S1459",
+    "t_name": "RAMKISAN RAMCHANDRA NAGARGOJE"
+  },
+  {
+    "ts_code": "TS0241",
+    "veh_type": "Power Cart",
+    "veh_no": "MH44AE1995",
+    "t_name": "RAMKISAN RAMCHANDRA NAGARGOJE"
+  },
+  {
+    "ts_code": "TS0242",
+    "veh_type": "Power Cart",
+    "veh_no": "MH44Z7632",
+    "t_name": "RAMKISAN RAMCHANDRA NAGARGOJE"
+  },
+  {
+    "ts_code": "TS0243",
+    "veh_type": "Power Cart",
+    "veh_no": "MH23T6086",
+    "t_name": "RAMKISAN RAMCHANDRA NAGARGOJE"
+  },
+  {
+    "ts_code": "TS0244",
+    "veh_type": "Power Cart",
+    "veh_no": "MH44AE3046",
+    "t_name": "RAMKISAN RAMCHANDRA NAGARGOJE"
+  },
+  {
+    "ts_code": "TS0245",
+    "veh_type": "Power Cart",
+    "veh_no": "MH24BX2395",
+    "t_name": "RAMKISAN RAMCHANDRA NAGARGOJE"
+  },
+  {
+    "ts_code": "TS0246",
+    "veh_type": "Tractor",
+    "veh_no": "MH09AL7631",
+    "t_name": "DATTATRAYA HARIBHAU BANGAR"
+  },
+  {
+    "ts_code": "TS0247",
+    "veh_type": "Tractor",
+    "veh_no": "MH26BQ3142",
+    "t_name": "DATTATRAYA HARIBHAU BANGAR"
+  },
+  {
+    "ts_code": "TS0248",
+    "veh_type": "Power Cart",
+    "veh_no": "MH37A7115",
+    "t_name": "DHANANJAY MADHUKAR FAD"
+  },
+  {
+    "ts_code": "TS0249",
+    "veh_type": "Power Cart",
+    "veh_no": "MH21D4915",
+    "t_name": "DHANANJAY MADHUKAR FAD"
+  },
+  {
+    "ts_code": "TS0250",
+    "veh_type": "Power Cart",
+    "veh_no": "MH44S8589",
+    "t_name": "DHANANJAY MADHUKAR FAD"
+  },
+  {
+    "ts_code": "TS0251",
+    "veh_type": "Power Cart",
+    "veh_no": "MH44AE2266",
+    "t_name": "DHANANJAY MADHUKAR FAD"
+  },
+  {
+    "ts_code": "TS0252",
+    "veh_type": "Power Cart",
+    "veh_no": "MH44S8795",
+    "t_name": "DHANANJAY MADHUKAR FAD"
+  },
+  {
+    "ts_code": "TS0253",
+    "veh_type": "Power Cart",
+    "veh_no": "MH44Z3510",
+    "t_name": "DHANANJAY MADHUKAR FAD"
+  },
+  {
+    "ts_code": "TS0254",
+    "veh_type": "Power Cart",
+    "veh_no": "MH44S9723",
+    "t_name": "DHANANJAY MADHUKAR FAD"
+  },
+  {
+    "ts_code": "TS0255",
+    "veh_type": "Power Cart",
+    "veh_no": "MH44D4260",
+    "t_name": "DHANANJAY MADHUKAR FAD"
+  },
+  {
+    "ts_code": "TS0256",
+    "veh_type": "Power Cart",
+    "veh_no": "MH23D0919",
+    "t_name": "DHANANJAY MADHUKAR FAD"
+  },
+  {
+    "ts_code": "TS0257",
+    "veh_type": "Power Cart",
+    "veh_no": "MH44D3073",
+    "t_name": "DHANANJAY MADHUKAR FAD"
+  },
+  {
+    "ts_code": "TS0258",
+    "veh_type": "Tractor",
+    "veh_no": "MH22X1675",
+    "t_name": "SUDHAKAR HARIBHAU BANGAR"
+  },
+  {
+    "ts_code": "TS0259",
+    "veh_type": "Tractor",
+    "veh_no": "MH44S9730",
+    "t_name": "VIKRAM SUKHDEV DAPAKAR"
+  },
+  {
+    "ts_code": "TS0260",
+    "veh_type": "Tractor",
+    "veh_no": "MH44D2447",
+    "t_name": "MAHADEV MAROTI KENDRE"
+  },
+  {
+    "ts_code": "TS0261",
+    "veh_type": "Tractor",
+    "veh_no": "MH44S2435",
+    "t_name": "GOVIND PANDURANG MUNDE"
+  },
+  {
+    "ts_code": "TS0262",
+    "veh_type": "Tractor",
+    "veh_no": "MH44AE5622",
+    "t_name": "DILIP RAMHARI NAGARGOJE"
+  },
+  {
+    "ts_code": "TS0263",
+    "veh_type": "Tractor",
+    "veh_no": "MH44AE5524",
+    "t_name": "DILIP RAMHARI NAGARGOJE"
+  },
+  {
+    "ts_code": "TS0264",
+    "veh_type": "Tractor",
+    "veh_no": "NP-0264",
+    "t_name": "DILIP RAMHARI NAGARGOJE"
+  },
+  {
+    "ts_code": "TS0265",
+    "veh_type": "Tractor",
+    "veh_no": "MH44S9475",
+    "t_name": "AJAY SHESHERAO JADHAV"
+  },
+  {
+    "ts_code": "TS0266",
+    "veh_type": "Tractor",
+    "veh_no": "MH23T2296",
+    "t_name": "BALIRAM SAHEBRAO NAGARGOJE"
+  },
+  {
+    "ts_code": "TS0267",
+    "veh_type": "Tractor",
+    "veh_no": "MH44AE5382",
+    "t_name": "BALIRAM SAHEBRAO NAGARGOJE"
+  },
+  {
+    "ts_code": "TS0268",
+    "veh_type": "Tractor",
+    "veh_no": "MH23T1251",
+    "t_name": "BALIRAM SAHEBRAO NAGARGOJE"
+  },
+  {
+    "ts_code": "TS0269",
+    "veh_type": "Tractor",
+    "veh_no": "MH44A6432",
+    "t_name": "BALU SARJERAO MASKE"
+  },
+  {
+    "ts_code": "TS0270",
+    "veh_type": "Tractor",
+    "veh_no": "MH23D4088",
+    "t_name": "BALU SARJERAO MASKE"
+  },
+  {
+    "ts_code": "TS0271",
+    "veh_type": "Truck",
+    "veh_no": "MH04CP6031",
+    "t_name": "DATTATRAY VYANKATI JADHAVAR"
+  },
+  {
+    "ts_code": "TS0272",
+    "veh_type": "Tractor",
+    "veh_no": "MH25H3488",
+    "t_name": "SAMBHAJI SAHEBARAV NAGARAGOJE"
+  },
+  {
+    "ts_code": "TS0273",
+    "veh_type": "Truck",
+    "veh_no": "MH11AL4378",
+    "t_name": "SAMBHAJI SAHEBARAV NAGARAGOJE"
+  },
+  {
+    "ts_code": "TS0274",
+    "veh_type": "Tractor",
+    "veh_no": "MH23B6944",
+    "t_name": "SUSHEN RAMAHARI NAGARGOJE"
+  },
+  {
+    "ts_code": "TS0275",
+    "veh_type": "Tractor",
+    "veh_no": "MH44Z0147",
+    "t_name": "SUSHEN RAMAHARI NAGARGOJE"
+  },
+  {
+    "ts_code": "TS0276",
+    "veh_type": "Tractor",
+    "veh_no": "MH21BF6760",
+    "t_name": "BHARAT SAHEBRAO GAIKWAD"
+  },
+  {
+    "ts_code": "TS0277",
+    "veh_type": "Tractor",
+    "veh_no": "MH21CA8022",
+    "t_name": "BHARAT SAHEBRAO GAIKWAD"
+  },
+  {
+    "ts_code": "TS0278",
+    "veh_type": "Tractor",
+    "veh_no": "MH11U7617",
+    "t_name": "NARAYAN SHYAMRAO TONDE"
+  },
+  {
+    "ts_code": "TS0279",
+    "veh_type": "Tractor",
+    "veh_no": "MH44Z5003",
+    "t_name": "NIVAS PRAKASH NAGARGOJE"
+  },
+  {
+    "ts_code": "TS0280",
+    "veh_type": "Tractor",
+    "veh_no": "MH44S5425",
+    "t_name": "NIVAS PRAKASH NAGARGOJE"
+  },
+  {
+    "ts_code": "TS0281",
+    "veh_type": "Tractor",
+    "veh_no": "MH44AE4976",
+    "t_name": "SADASHIV ABHIMANYU JADHAV"
+  },
+  {
+    "ts_code": "TS0282",
+    "veh_type": "Tractor",
+    "veh_no": "MH44AE3295",
+    "t_name": "RAMPRASAD PRABHAKAR JADHAWAR"
+  },
+  {
+    "ts_code": "TS0283",
+    "veh_type": "Tractor",
+    "veh_no": "MH44Z8127",
+    "t_name": "VITTHAL KESHAV KAMBLE"
+  },
+  {
+    "ts_code": "TS0284",
+    "veh_type": "Tractor",
+    "veh_no": "MH23B8481",
+    "t_name": "SONABA RAMBHAU TUPSAMUDRE"
+  },
+  {
+    "ts_code": "TS0285",
+    "veh_type": "Tractor",
+    "veh_no": "MH23B2240",
+    "t_name": "SONABA RAMBHAU TUPSAMUDRE"
+  },
+  {
+    "ts_code": "TS0286",
+    "veh_type": "Tractor",
+    "veh_no": "MH23BC3426",
+    "t_name": "RAMESHWAR DATTU NAGARGOJE"
+  },
+  {
+    "ts_code": "TS0287",
+    "veh_type": "Tractor",
+    "veh_no": "MH44S6217",
+    "t_name": "RAMESHWAR DATTU NAGARGOJE"
+  },
+  {
+    "ts_code": "TS0288",
+    "veh_type": "Tractor",
+    "veh_no": "MH44Z5149",
+    "t_name": "AJITH VAIJANATH GALPHADE"
+  },
+  {
+    "ts_code": "TS0289",
+    "veh_type": "Tractor",
+    "veh_no": "MH44D2502",
+    "t_name": "BALASAHEB DATTATRAY MUNDE"
+  },
+  {
+    "ts_code": "TS0290",
+    "veh_type": "Tractor",
+    "veh_no": "MH44AE3564",
+    "t_name": "BALASAHEB DATTATRAY MUNDE"
+  },
+  {
+    "ts_code": "TS0291",
+    "veh_type": "Tractor",
+    "veh_no": "MH44AE0721",
+    "t_name": "BALASAHEB DATTATRAY MUNDE"
+  },
+  {
+    "ts_code": "TS0292",
+    "veh_type": "Tractor",
+    "veh_no": "MH44C2588",
+    "t_name": "BALASAHEB DATTATRAY MUNDE"
+  },
+  {
+    "ts_code": "TS0293",
+    "veh_type": "Tractor",
+    "veh_no": "MH23B7017",
+    "t_name": "DATTU DAGADU NAGARAGOJE"
+  },
+  {
+    "ts_code": "TS0294",
+    "veh_type": "Power Cart",
+    "veh_no": "MH23AS1893",
+    "t_name": "DNYANESHWAR BALASAHEB MUNDE"
+  },
+  {
+    "ts_code": "TS0295",
+    "veh_type": "Power Cart",
+    "veh_no": "MH12BB4267",
+    "t_name": "DNYANESHWAR BALASAHEB MUNDE"
+  },
+  {
+    "ts_code": "TS0296",
+    "veh_type": "Power Cart",
+    "veh_no": "MH44D5369",
+    "t_name": "DNYANESHWAR BALASAHEB MUNDE"
+  },
+  {
+    "ts_code": "TS0297",
+    "veh_type": "Power Cart",
+    "veh_no": "MH23B9951",
+    "t_name": "DNYANESHWAR BALASAHEB MUNDE"
+  },
+  {
+    "ts_code": "TS0298",
+    "veh_type": "Power Cart",
+    "veh_no": "MH23AS6393",
+    "t_name": "DNYANESHWAR BALASAHEB MUNDE"
+  },
+  {
+    "ts_code": "TS0299",
+    "veh_type": "Tractor",
+    "veh_no": "MH44AE6140",
+    "t_name": "VISHWAJEET VAIJENATH GALPHADE"
+  },
+  {
+    "ts_code": "TS0300",
+    "veh_type": "Tractor",
+    "veh_no": "MH44D4662",
+    "t_name": "MOHAN RAJEBHAU NAIKWADE"
+  },
+  {
+    "ts_code": "TS0301",
+    "veh_type": "Tractor",
+    "veh_no": "MH44Z0073",
+    "t_name": "MOHAN RAJEBHAU NAIKWADE"
+  },
+  {
+    "ts_code": "TS0302",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TC1371",
+    "t_name": "MOHAN RAJEBHAU NAIKWADE"
+  },
+  {
+    "ts_code": "TS0303",
+    "veh_type": "Tractor",
+    "veh_no": "MH25B3604",
+    "t_name": "SANDIP DNYANDEV JADHAV"
+  },
+  {
+    "ts_code": "TS0304",
+    "veh_type": "Tractor",
+    "veh_no": "MH25BA8610",
+    "t_name": "SANDIP DNYANDEV JADHAV"
+  },
+  {
+    "ts_code": "TS0305",
+    "veh_type": "Tractor",
+    "veh_no": "MH25AD2023",
+    "t_name": "SANDIP DNYANDEV JADHAV"
+  },
+  {
+    "ts_code": "TS0306",
+    "veh_type": "Tractor",
+    "veh_no": "MH25AW9063",
+    "t_name": "SANDIP DNYANDEV JADHAV"
+  },
+  {
+    "ts_code": "TS0307",
+    "veh_type": "Tractor",
+    "veh_no": "MH44S9986",
+    "t_name": "SANTRAM DNYANOBA NAIKWADE"
+  },
+  {
+    "ts_code": "TS0308",
+    "veh_type": "Tractor",
+    "veh_no": "MH44D1956",
+    "t_name": "BADRINARAYAN MAHADEV KHOTE"
+  },
+  {
+    "ts_code": "TS0309",
+    "veh_type": "Tractor",
+    "veh_no": "MH44AE5873",
+    "t_name": "BADRINARAYAN MAHADEV KHOTE"
+  },
+  {
+    "ts_code": "TS0310",
+    "veh_type": "Tractor",
+    "veh_no": "MH44Z2188",
+    "t_name": "RAMA HRIDAS BAHIRE"
+  },
+  {
+    "ts_code": "TS0311",
+    "veh_type": "Tractor",
+    "veh_no": "MH23AS7395",
+    "t_name": "SANTOSH VITTHAL PAWAR"
+  },
+  {
+    "ts_code": "TS0312",
+    "veh_type": "Tractor",
+    "veh_no": "MH27BV1961",
+    "t_name": "SANTOSH VITTHAL PAWAR"
+  },
+  {
+    "ts_code": "TS0313",
+    "veh_type": "Tractor",
+    "veh_no": "MH23B8644",
+    "t_name": "SANTOSH VITTHAL PAWAR"
+  },
+  {
+    "ts_code": "TS0314",
+    "veh_type": "Tractor",
+    "veh_no": "MH44AE5745",
+    "t_name": "SHRIRAM RAMRAO PAWAR"
+  },
+  {
+    "ts_code": "TS0315",
+    "veh_type": "Tractor",
+    "veh_no": "MH23B6421",
+    "t_name": "SHRIRAM RAMRAO PAWAR"
+  },
+  {
+    "ts_code": "TS0316",
+    "veh_type": "Tractor",
+    "veh_no": "MH44AE5745",
+    "t_name": "SHRIRAM RAMRAO PAWAR"
+  },
+  {
+    "ts_code": "TS0317",
+    "veh_type": "Tractor",
+    "veh_no": "MH30AB5463",
+    "t_name": "VASANT SHRIRAM PAWAR"
+  },
+  {
+    "ts_code": "TS0318",
+    "veh_type": "Tractor",
+    "veh_no": "MH23AS1340",
+    "t_name": "GINYANDEV MURLI RATHOD"
+  },
+  {
+    "ts_code": "TS0319",
+    "veh_type": "Tractor",
+    "veh_no": "MH21AD2116",
+    "t_name": "BHARAT ANKUSH RATHOD"
+  },
+  {
+    "ts_code": "TS0320",
+    "veh_type": "Tractor",
+    "veh_no": "MH45F1039",
+    "t_name": "BANDU DIGAMBAR RATHOD"
+  },
+  {
+    "ts_code": "TS0321",
+    "veh_type": "Tractor",
+    "veh_no": "MH23T1928",
+    "t_name": "BANDU DIGAMBAR RATHOD"
+  },
+  {
+    "ts_code": "TS0322",
+    "veh_type": "Tractor",
+    "veh_no": "MH23AJ2001",
+    "t_name": "BANDU DIGAMBAR RATHOD"
+  },
+  {
+    "ts_code": "TS0323",
+    "veh_type": "Tractor",
+    "veh_no": "MH44D2901",
+    "t_name": "BANDU DIGAMBAR RATHOD"
+  },
+  {
+    "ts_code": "TS0324",
+    "veh_type": "Tractor",
+    "veh_no": "MH44Z3601",
+    "t_name": "YUVARAJ KASHINATH PAWAR"
+  },
+  {
+    "ts_code": "TS0325",
+    "veh_type": "Tractor",
+    "veh_no": "MH11BA9223",
+    "t_name": "RAJABHAU SHAHURAO RATHOD"
+  },
+  {
+    "ts_code": "TS0326",
+    "veh_type": "Tractor",
+    "veh_no": "MH44Z4654",
+    "t_name": "RAJABHAU SHAHURAO RATHOD"
+  },
+  {
+    "ts_code": "TS0327",
+    "veh_type": "Tractor",
+    "veh_no": "MH44S6521",
+    "t_name": "RAJABHAU SHAHURAO RATHOD"
+  },
+  {
+    "ts_code": "TS0328",
+    "veh_type": "Tractor",
+    "veh_no": "MH44D5249",
+    "t_name": "RAJABHAU SHAHURAO RATHOD"
+  },
+  {
+    "ts_code": "TS0329",
+    "veh_type": "Tractor",
+    "veh_no": "MH23BH8540",
+    "t_name": "RAMESHWAR ANKUSH ADE"
+  },
+  {
+    "ts_code": "TS0330",
+    "veh_type": "Tractor",
+    "veh_no": "MH44S0520",
+    "t_name": "RAVINDRA DIGAMBAR RATHOD"
+  },
+  {
+    "ts_code": "TS0331",
+    "veh_type": "Truck",
+    "veh_no": "MH17T8018",
+    "t_name": "RAVINDRA DIGAMBAR RATHOD"
+  },
+  {
+    "ts_code": "TS0332",
+    "veh_type": "Tractor",
+    "veh_no": "MH44AS6912",
+    "t_name": "SHASHIKANT ANGAD SATBHAI"
+  },
+  {
+    "ts_code": "TS0333",
+    "veh_type": "Tractor",
+    "veh_no": "MH44D0641",
+    "t_name": "SUNIL SAHEBRAV CHAVAN"
+  },
+  {
+    "ts_code": "TS0334",
+    "veh_type": "Tractor",
+    "veh_no": "MH22AW4604",
+    "t_name": "SUNIL SAHEBRAV CHAVAN"
+  },
+  {
+    "ts_code": "TS0335",
+    "veh_type": "Tractor",
+    "veh_no": "MH44S2628",
+    "t_name": "ATTAM DEVRAO BADE"
+  },
+  {
+    "ts_code": "TS0336",
+    "veh_type": "Tractor",
+    "veh_no": "MH44D1232",
+    "t_name": "BABAN BALUBHAU RATHOD"
+  },
+  {
+    "ts_code": "TS0337",
+    "veh_type": "Tractor",
+    "veh_no": "MH44AE1232",
+    "t_name": "BABAN BALUBHAU RATHOD"
+  },
+  {
+    "ts_code": "TS0338",
+    "veh_type": "Tractor",
+    "veh_no": "MH44B5877",
+    "t_name": "PRAKASH NAMDEV RATHOD"
+  },
+  {
+    "ts_code": "TS0339",
+    "veh_type": "Tractor",
+    "veh_no": "MH44B5089",
+    "t_name": "PRAKASH NAMDEV RATHOD"
+  },
+  {
+    "ts_code": "TS0340",
+    "veh_type": "Tractor",
+    "veh_no": "MH44D3269",
+    "t_name": "VINAYAK SUKHADEV JADHAV"
+  },
+  {
+    "ts_code": "TS0341",
+    "veh_type": "Tractor",
+    "veh_no": "MH44S6914",
+    "t_name": "VINOD DATTA RATHOD"
+  },
+  {
+    "ts_code": "TS0342",
+    "veh_type": "Tractor",
+    "veh_no": "MH44S9751",
+    "t_name": "RAJESH DAGADU JADHAV"
+  },
+  {
+    "ts_code": "TS0343",
+    "veh_type": "Tractor",
+    "veh_no": "MH44S1195",
+    "t_name": "RAJESH DAGADU JADHAV"
+  },
+  {
+    "ts_code": "TS0344",
+    "veh_type": "Tractor",
+    "veh_no": "MH13AJ9226",
+    "t_name": "VILAS BHAGVAN RATHOD"
+  },
+  {
+    "ts_code": "TS0345",
+    "veh_type": "Tractor",
+    "veh_no": "MH44D9055",
+    "t_name": "VILAS BHAGVAN RATHOD"
+  },
+  {
+    "ts_code": "TS0346",
+    "veh_type": "Tractor",
+    "veh_no": "MH44A3288",
+    "t_name": "VILAS BHAGVAN RATHOD"
+  },
+  {
+    "ts_code": "TS0347",
+    "veh_type": "Tractor",
+    "veh_no": "MH23BC3478",
+    "t_name": "DNYANESHWAR MOHAN RATHOD"
+  },
+  {
+    "ts_code": "TS0348",
+    "veh_type": "Tractor",
+    "veh_no": "MH44S6626",
+    "t_name": "DNYANESHWAR MOHAN RATHOD"
+  },
+  {
+    "ts_code": "TS0349",
+    "veh_type": "Tractor",
+    "veh_no": "MH23BN1142",
+    "t_name": "BALASAHEB ANKUSH AADE"
+  },
+  {
+    "ts_code": "TS0350",
+    "veh_type": "Tractor",
+    "veh_no": "MH23BC5039",
+    "t_name": "BALU KASHINATH CHAVAN"
+  },
+  {
+    "ts_code": "TS0351",
+    "veh_type": "Tractor",
+    "veh_no": "MH24L5070",
+    "t_name": "BABURAO VITTHAL DUGANE"
+  },
+  {
+    "ts_code": "TS0352",
+    "veh_type": "Tractor",
+    "veh_no": "MH24L5915",
+    "t_name": "BABURAO VITTHAL DUGANE"
+  },
+  {
+    "ts_code": "TS0353",
+    "veh_type": "Tractor",
+    "veh_no": "MH23AJ1979",
+    "t_name": "DILIP VITTHAL DUGANE"
+  },
+  {
+    "ts_code": "TS0354",
+    "veh_type": "Tractor",
+    "veh_no": "MH22H7877",
+    "t_name": "DILIP VITTHAL DUGANE"
+  },
+  {
+    "ts_code": "TS0355",
+    "veh_type": "Tractor",
+    "veh_no": "MH22AD1147",
+    "t_name": "SAHEBRAO RUPASING RATHOD"
+  },
+  {
+    "ts_code": "TS0356",
+    "veh_type": "Tractor",
+    "veh_no": "MH22AD2585",
+    "t_name": "SAHEBRAO RUPASING RATHOD"
+  },
+  {
+    "ts_code": "TS0357",
+    "veh_type": "Tractor",
+    "veh_no": "MH22D3127",
+    "t_name": "SAHEBRAO RUPASING RATHOD"
+  },
+  {
+    "ts_code": "TS0358",
+    "veh_type": "Truck",
+    "veh_no": "MH10AW9646",
+    "t_name": "SANSKAR SURYAKANT PATIL"
+  },
+  {
+    "ts_code": "TS0359",
+    "veh_type": "Truck",
+    "veh_no": "MH10Z0806",
+    "t_name": "SAURABH SURYAKANT PATIL"
+  },
+  {
+    "ts_code": "TS0360",
+    "veh_type": "Truck",
+    "veh_no": "MH10Z1001",
+    "t_name": "CHANDRAKANT HARICHANDRA PATIL"
+  },
+  {
+    "ts_code": "TS0361",
+    "veh_type": "Tractor",
+    "veh_no": "MH09EV4980",
+    "t_name": "VISHNU BALASAHEB GAVHANE"
+  },
+  {
+    "ts_code": "TS0362",
+    "veh_type": "Tractor",
+    "veh_no": "MH22AN0271",
+    "t_name": "ANIL SHAMRAO VAVHALE"
+  },
+  {
+    "ts_code": "TS0363",
+    "veh_type": "Truck",
+    "veh_no": "MH13AN5757",
+    "t_name": "SUBHASH PRABHU CHAVAN"
+  },
+  {
+    "ts_code": "TS0364",
+    "veh_type": "Truck",
+    "veh_no": "MH071658",
+    "t_name": "SUBHASH PRABHU CHAVAN"
+  },
+  {
+    "ts_code": "TS0365",
+    "veh_type": "Truck",
+    "veh_no": "KA23W3468",
+    "t_name": "SUBHASH PRABHU CHAVAN"
+  },
+  {
+    "ts_code": "TS0366",
+    "veh_type": "Tractor",
+    "veh_no": "MH50C1849",
+    "t_name": "AILOBA SHESHRAO THOMBRE"
+  },
+  {
+    "ts_code": "TS0367",
+    "veh_type": "Tractor",
+    "veh_no": "MH23B8567",
+    "t_name": "ISMAIL HUSEN SHAIKH"
+  },
+  {
+    "ts_code": "TS0368",
+    "veh_type": "Tractor",
+    "veh_no": "MH23B8353",
+    "t_name": "SALLAUDIN NAVAJODIN SHAIKH"
+  },
+  {
+    "ts_code": "TS0369",
+    "veh_type": "Tractor",
+    "veh_no": "MH44D321",
+    "t_name": "SALLAUDIN NAVAJODIN SHAIKH"
+  },
+  {
+    "ts_code": "TS0370",
+    "veh_type": "Tractor",
+    "veh_no": "MH13AB2481",
+    "t_name": "SALLAUDIN NAVAJODIN SHAIKH"
+  },
+  {
+    "ts_code": "TS0371",
+    "veh_type": "Tractor",
+    "veh_no": "MH21BQ0360",
+    "t_name": "ATIK SHAFIK SHAIKH"
+  },
+  {
+    "ts_code": "TS0372",
+    "veh_type": "Tractor",
+    "veh_no": "MH22AD0204",
+    "t_name": "ATIK SHAFIK SHAIKH"
+  },
+  {
+    "ts_code": "TS0373",
+    "veh_type": "Tractor",
+    "veh_no": "MH23AS1946",
+    "t_name": "NASIR HUSEN SHAIKH"
+  },
+  {
+    "ts_code": "TS0374",
+    "veh_type": "Tractor",
+    "veh_no": "MH20FU2308",
+    "t_name": "AHEMAD HUSEN SHAIKH"
+  },
+  {
+    "ts_code": "TS0375",
+    "veh_type": "Tractor",
+    "veh_no": "MH22AM4009",
+    "t_name": "BALU RAMBHAU HATAGALE"
+  },
+  {
+    "ts_code": "TS0376",
+    "veh_type": "Tractor",
+    "veh_no": "NP0376",
+    "t_name": "RANJEET BALIRAM LOKHANDE"
+  },
+  {
+    "ts_code": "TS0377",
+    "veh_type": "Tractor",
+    "veh_no": "MH12B6634",
+    "t_name": "BIBISHAN RAMKISAN SONVANE"
+  },
+  {
+    "ts_code": "TS0378",
+    "veh_type": "Tractor",
+    "veh_no": "MH44D4818",
+    "t_name": "BIBISHAN RAMKISAN SONVANE"
+  },
+  {
+    "ts_code": "TS0379",
+    "veh_type": "Tractor",
+    "veh_no": "MH44Z3871",
+    "t_name": "BIBISHAN RAMKISAN SONVANE"
+  },
+  {
+    "ts_code": "TS0380",
+    "veh_type": "Tractor",
+    "veh_no": "MH14X7359",
+    "t_name": "ANGAD GOPINATH CHATE"
+  },
+  {
+    "ts_code": "TS0381",
+    "veh_type": "Tractor",
+    "veh_no": "MH21CA3740",
+    "t_name": "ANGAD GOPINATH CHATE"
+  },
+  {
+    "ts_code": "TS0382",
+    "veh_type": "Tractor",
+    "veh_no": "MH23T1673",
+    "t_name": "GORAKH RAMRAO MUNDE"
+  },
+  {
+    "ts_code": "TS0383",
+    "veh_type": "Tractor",
+    "veh_no": "MH45F3957",
+    "t_name": "PRABHU VISHWANATH TIDAKE"
+  },
+  {
+    "ts_code": "TS0384",
+    "veh_type": "Tractor",
+    "veh_no": "KA522410",
+    "t_name": "PRABHU VISHWANATH TIDAKE"
+  },
+  {
+    "ts_code": "TS0385",
+    "veh_type": "Tractor",
+    "veh_no": "MH44S6738",
+    "t_name": "SARJERAO SHIVAJI RATHOD"
+  },
+  {
+    "ts_code": "TS0386",
+    "veh_type": "Tractor",
+    "veh_no": "MH44G6917",
+    "t_name": "SARJERAO SHIVAJI RATHOD"
+  },
+  {
+    "ts_code": "TS0387",
+    "veh_type": "Tractor",
+    "veh_no": "MH44AE5372",
+    "t_name": "VIJAY ASHA ANDHARE"
+  },
+  {
+    "ts_code": "TS0388",
+    "veh_type": "Tractor",
+    "veh_no": "MH23D8261",
+    "t_name": "ASHOK BABASAHEB TIDKE"
+  },
+  {
+    "ts_code": "TS0389",
+    "veh_type": "Tractor",
+    "veh_no": "MH22X1795",
+    "t_name": "BHAGWAN GOPINATH AADE"
+  },
+  {
+    "ts_code": "TS0390",
+    "veh_type": "Tractor",
+    "veh_no": "MH13AS4919",
+    "t_name": "SANJAY BABU ADE"
+  },
+  {
+    "ts_code": "TS0391",
+    "veh_type": "Tractor",
+    "veh_no": "MH22H5376",
+    "t_name": "SANJAY BABU ADE"
+  },
+  {
+    "ts_code": "TS0392",
+    "veh_type": "Tractor",
+    "veh_no": "MH44S7796",
+    "t_name": "SANJAY BABU ADE"
+  },
+  {
+    "ts_code": "TS0393",
+    "veh_type": "Tractor",
+    "veh_no": "MH44D4185",
+    "t_name": "VIJAY ASHA ANDHARE"
+  },
+  {
+    "ts_code": "TS0394",
+    "veh_type": "Truck",
+    "veh_no": "MH43E0994",
+    "t_name": "VISHNU SHESHERAO TIDKE"
+  },
+  {
+    "ts_code": "TS0395",
+    "veh_type": "Tractor",
+    "veh_no": "MH09EK9268",
+    "t_name": "JALINDAR RAMBHAU RATHOD"
+  },
+  {
+    "ts_code": "TS0396",
+    "veh_type": "Tractor",
+    "veh_no": "MH22AM0428",
+    "t_name": "JALINDAR RAMBHAU RATHOD"
+  },
+  {
+    "ts_code": "TS0397",
+    "veh_type": "Tractor",
+    "veh_no": "MH09FB0951",
+    "t_name": "JALINDAR RAMBHAU RATHOD"
+  },
+  {
+    "ts_code": "TS0398",
+    "veh_type": "Tractor",
+    "veh_no": "MH44AE6276",
+    "t_name": "SUDHIR PRABHU TIDKE"
+  },
+  {
+    "ts_code": "TS0399",
+    "veh_type": "Tractor",
+    "veh_no": "MH45AD8372",
+    "t_name": "SUDHIR PRABHU TIDKE"
+  },
+  {
+    "ts_code": "TS0400",
+    "veh_type": "Tractor",
+    "veh_no": "MH22AW6113",
+    "t_name": "SANJAY ASHOK RATHOD"
+  },
+  {
+    "ts_code": "TS0401",
+    "veh_type": "Tractor",
+    "veh_no": "MH23B8557",
+    "t_name": "PRABHAKAR RANJIT MUNDE"
+  },
+  {
+    "ts_code": "TS0402",
+    "veh_type": "Truck",
+    "veh_no": "MH12FZ4448",
+    "t_name": "PRABHAKAR RANJIT MUNDE"
+  },
+  {
+    "ts_code": "TS0403",
+    "veh_type": "Truck",
+    "veh_no": "MH11M5884",
+    "t_name": "ARUN PURUSHOTTAM MUNDE"
+  },
+  {
+    "ts_code": "TS0404",
+    "veh_type": "Truck",
+    "veh_no": "MH06AC8876",
+    "t_name": "ARUN PURUSHOTTAM MUNDE"
+  },
+  {
+    "ts_code": "TS0405",
+    "veh_type": "Tractor",
+    "veh_no": "MH23B8735",
+    "t_name": "GANESH BHAGVAT BADE"
+  },
+  {
+    "ts_code": "TS0406",
+    "veh_type": "Tractor",
+    "veh_no": "MH22AW2143",
+    "t_name": "PANDIT KISHAN RATHOD"
+  },
+  {
+    "ts_code": "TS0407",
+    "veh_type": "Tractor",
+    "veh_no": "MH44H1474",
+    "t_name": "DEVIDASH JANU CHAVAN"
+  },
+  {
+    "ts_code": "TS0408",
+    "veh_type": "Tractor",
+    "veh_no": "MH38B5116",
+    "t_name": "RAMESHWAR SOMESHWAR PAWAR"
+  },
+  {
+    "ts_code": "TS0409",
+    "veh_type": "Tractor",
+    "veh_no": "MH23AS2912",
+    "t_name": "HANUMAN DATTA RATHOD"
+  },
+  {
+    "ts_code": "TS0410",
+    "veh_type": "Tractor",
+    "veh_no": "MH10EA6367",
+    "t_name": "SATYAJIT VIKRAM PATIL"
+  },
+  {
+    "ts_code": "TS0411",
+    "veh_type": "Tractor",
+    "veh_no": "MH10EA6368",
+    "t_name": "SATYAJIT VIKRAM PATIL"
+  },
+  {
+    "ts_code": "TS0412",
+    "veh_type": "Tractor",
+    "veh_no": "MH10S5099",
+    "t_name": "SATYAJIT VIKRAM PATIL"
+  },
+  {
+    "ts_code": "TS0413",
+    "veh_type": "Tractor",
+    "veh_no": "MH10EE6370",
+    "t_name": "SATYAJIT VIKRAM PATIL"
+  },
+  {
+    "ts_code": "TS0414",
+    "veh_type": "Tractor",
+    "veh_no": "MH22H7321",
+    "t_name": "NITIN BALASO SHINDE"
+  },
+  {
+    "ts_code": "TS0415",
+    "veh_type": "Tractor",
+    "veh_no": "MH44D3084",
+    "t_name": "SOMNATH SUDHAKAR MUNDE"
+  },
+  {
+    "ts_code": "TS0416",
+    "veh_type": "Truck",
+    "veh_no": "MH10Z3200",
+    "t_name": "PRADIP ASHOK WAGHAMARE"
+  },
+  {
+    "ts_code": "TS0417",
+    "veh_type": "Tractor",
+    "veh_no": "MH23AS5417",
+    "t_name": "BABASAHEB MADHUKAR TIDAKE"
+  },
+  {
+    "ts_code": "TS0418",
+    "veh_type": "Tractor",
+    "veh_no": "MH25H8878",
+    "t_name": "BABASAHEB MADHUKAR TIDAKE"
+  },
+  {
+    "ts_code": "TS0419",
+    "veh_type": "Tractor",
+    "veh_no": "MH44Z0528",
+    "t_name": "BABASAHEB MADHUKAR TIDAKE"
+  },
+  {
+    "ts_code": "TS0420",
+    "veh_type": "Tractor",
+    "veh_no": "MH44AE4229",
+    "t_name": "BABASAHEB MADHUKAR TIDAKE"
+  },
+  {
+    "ts_code": "TS0421",
+    "veh_type": "Tractor",
+    "veh_no": "MH10Z9977",
+    "t_name": "BALASAHEB SADASHIV TIDKE"
+  },
+  {
+    "ts_code": "TS0422",
+    "veh_type": "Truck",
+    "veh_no": "MH21BV0257",
+    "t_name": "BALASAHEB SADASHIV TIDKE"
+  },
+  {
+    "ts_code": "TS0423",
+    "veh_type": "Truck",
+    "veh_no": "MH04BG9040",
+    "t_name": "BALASAHEB SADASHIV TIDKE"
+  },
+  {
+    "ts_code": "TS0424",
+    "veh_type": "Truck",
+    "veh_no": "MH09BA9742",
+    "t_name": "BALASAHEB VAIJNATH HANGE"
+  },
+  {
+    "ts_code": "TS0425",
+    "veh_type": "Truck",
+    "veh_no": "MH09CA4500",
+    "t_name": "BALASAHEB VAIJNATH HANGE"
+  },
+  {
+    "ts_code": "TS0426",
+    "veh_type": "Tractor",
+    "veh_no": "MH44D1544",
+    "t_name": "BHASKAR BABASAHEB NAIKAWADE"
+  },
+  {
+    "ts_code": "TS0427",
+    "veh_type": "Tractor",
+    "veh_no": "MH44K1592",
+    "t_name": "MAHESH MACHINDRA TIDAKE"
+  },
+  {
+    "ts_code": "TS0428",
+    "veh_type": "Tractor",
+    "veh_no": "MH44D8538",
+    "t_name": "MAHESH MACHINDRA TIDAKE"
+  },
+  {
+    "ts_code": "TS0429",
+    "veh_type": "Tractor",
+    "veh_no": "MH44AG0943",
+    "t_name": "SHIVAJI SHAHAJI PARWE"
+  },
+  {
+    "ts_code": "TS0430",
+    "veh_type": "Tractor",
+    "veh_no": "MH26BX5370",
+    "t_name": "DHANARAJ TUKARAM JADHAV"
+  },
+  {
+    "ts_code": "TS0431",
+    "veh_type": "Tractor",
+    "veh_no": "MH24AG0848",
+    "t_name": "ROHIDAS KARBHARI TIDKE"
+  },
+  {
+    "ts_code": "TS0432",
+    "veh_type": "Tractor",
+    "veh_no": "MH44D2847",
+    "t_name": "ROHIDAS KARBHARI TIDKE"
+  },
+  {
+    "ts_code": "TS0433",
+    "veh_type": "Tractor",
+    "veh_no": "MP46AA0945",
+    "t_name": "ROHIDAS KARBHARI TIDKE"
+  },
+  {
+    "ts_code": "TS0434",
+    "veh_type": "Tractor",
+    "veh_no": "MH44S9341",
+    "t_name": "VITTHAL RAMKISAN MUNDE"
+  },
+  {
+    "ts_code": "TS0435",
+    "veh_type": "Tractor",
+    "veh_no": "MH44A5971",
+    "t_name": "VITTHAL RAMKISAN MUNDE"
+  },
+  {
+    "ts_code": "TS0436",
+    "veh_type": "Power Cart",
+    "veh_no": "MP10ZA2650",
+    "t_name": "SHRIKISAN KARBHARI TIDKE"
+  },
+  {
+    "ts_code": "TS0437",
+    "veh_type": "Power Cart",
+    "veh_no": "MH23AS5847",
+    "t_name": "SHRIKISAN KARBHARI TIDKE"
+  },
+  {
+    "ts_code": "TS0438",
+    "veh_type": "Power Cart",
+    "veh_no": "MH26CY1584",
+    "t_name": "SHRIKISAN KARBHARI TIDKE"
+  },
+  {
+    "ts_code": "TS0439",
+    "veh_type": "Power Cart",
+    "veh_no": "MH26CP0764",
+    "t_name": "SHRIKISAN KARBHARI TIDKE"
+  },
+  {
+    "ts_code": "TS0440",
+    "veh_type": "Power Cart",
+    "veh_no": "MH44AE9838",
+    "t_name": "SHRIKISAN KARBHARI TIDKE"
+  },
+  {
+    "ts_code": "TS0441",
+    "veh_type": "Power Cart",
+    "veh_no": "MH44D5222",
+    "t_name": "SHRIKISAN KARBHARI TIDKE"
+  },
+  {
+    "ts_code": "TS0442",
+    "veh_type": "Power Cart",
+    "veh_no": "MH24AG0848",
+    "t_name": "SHRIKISAN KARBHARI TIDKE"
+  },
+  {
+    "ts_code": "TS0443",
+    "veh_type": "Power Cart",
+    "veh_no": "MH44B8604",
+    "t_name": "SHRIKISAN KARBHARI TIDKE"
+  },
+  {
+    "ts_code": "TS0444",
+    "veh_type": "Power Cart",
+    "veh_no": "MH44S8604",
+    "t_name": "SHRIKISAN KARBHARI TIDKE"
+  },
+  {
+    "ts_code": "TS0445",
+    "veh_type": "Tractor",
+    "veh_no": "MH44D4037",
+    "t_name": "ARJUN MANOHAR TONDE"
+  },
+  {
+    "ts_code": "TS0446",
+    "veh_type": "Tractor",
+    "veh_no": "MH44H6476",
+    "t_name": "ARJUN MANOHAR TONDE"
+  },
+  {
+    "ts_code": "TS0447",
+    "veh_type": "Tractor",
+    "veh_no": "MH22X0623",
+    "t_name": "SUBHASH BHAGWAN TONDE"
+  },
+  {
+    "ts_code": "TS0448",
+    "veh_type": "Tractor",
+    "veh_no": "NP-0448",
+    "t_name": "SUBHASH BHAGWAN TONDE"
+  },
+  {
+    "ts_code": "TS0449",
+    "veh_type": "Tractor",
+    "veh_no": "MH44AE6135",
+    "t_name": "PANDURANG BABURAO NAIKWADE"
+  },
+  {
+    "ts_code": "TS0450",
+    "veh_type": "Tractor",
+    "veh_no": "MH44AE6136",
+    "t_name": "PANDURANG BABURAO NAIKWADE"
+  },
+  {
+    "ts_code": "TS0451",
+    "veh_type": "Tractor",
+    "veh_no": "MH44S1338",
+    "t_name": "PANDURANG BABURAO NAIKWADE"
+  },
+  {
+    "ts_code": "TS0452",
+    "veh_type": "Tractor",
+    "veh_no": "NOPASSING",
+    "t_name": "DNYANOBA SHANKARRAO NAIKVADE"
+  },
+  {
+    "ts_code": "TS0453",
+    "veh_type": "Tractor",
+    "veh_no": "MH44S4359",
+    "t_name": "DNYANOBA SHANKARRAO NAIKVADE"
+  },
+  {
+    "ts_code": "TS0454",
+    "veh_type": "Tractor",
+    "veh_no": "MH44S4305",
+    "t_name": "DNYANOBA SHANKARRAO NAIKVADE"
+  },
+  {
+    "ts_code": "TS0455",
+    "veh_type": "Tractor",
+    "veh_no": "MH44Z0045",
+    "t_name": "VAIBHAV DILIPRAO TIDKE"
+  },
+  {
+    "ts_code": "TS0456",
+    "veh_type": "Tractor",
+    "veh_no": "MH22AD2904",
+    "t_name": "VAIBHAV DILIPRAO TIDKE"
+  },
+  {
+    "ts_code": "TS0457",
+    "veh_type": "Tractor",
+    "veh_no": "NP-0457",
+    "t_name": "VAIBHAV DILIPRAO TIDKE"
+  },
+  {
+    "ts_code": "TS0458",
+    "veh_type": "Tractor",
+    "veh_no": "MH44S2558",
+    "t_name": "VAIBHAV DILIPRAO TIDKE"
+  },
+  {
+    "ts_code": "TS0459",
+    "veh_type": "Truck",
+    "veh_no": "MH11AL6377",
+    "t_name": "RAMDHAN MADHUKAR TIDAKE"
+  },
+  {
+    "ts_code": "TS0460",
+    "veh_type": "Tractor",
+    "veh_no": "MH23AJ0727",
+    "t_name": "MAHADEV VAIJNATH TIDKE"
+  },
+  {
+    "ts_code": "TS0461",
+    "veh_type": "Tractor",
+    "veh_no": "MH09GA0829",
+    "t_name": "MAHADEV VAIJNATH TIDKE"
+  },
+  {
+    "ts_code": "TS0462",
+    "veh_type": "Truck",
+    "veh_no": "MH43E7593",
+    "t_name": "MAHADEV VAIJNATH TIDKE"
+  },
+  {
+    "ts_code": "TS0463",
+    "veh_type": "Tractor",
+    "veh_no": "MH23B8069",
+    "t_name": "DILIP VISHWANATH TIDKE"
+  },
+  {
+    "ts_code": "TS0464",
+    "veh_type": "Truck",
+    "veh_no": "MH19Z4274",
+    "t_name": "DILIP VISHWANATH TIDKE"
+  },
+  {
+    "ts_code": "TS0465",
+    "veh_type": "Tractor",
+    "veh_no": "MH44D4080",
+    "t_name": "BALASAHEB KERBA TIDKE"
+  },
+  {
+    "ts_code": "TS0466",
+    "veh_type": "Tractor",
+    "veh_no": "MH22AM3720",
+    "t_name": "GHANSHYAM BHAGWAN RATHOD"
+  },
+  {
+    "ts_code": "TS0467",
+    "veh_type": "Tractor",
+    "veh_no": "MH44Z6567",
+    "t_name": "PRADIP BHAGWAN TIDKE"
+  },
+  {
+    "ts_code": "TS0468",
+    "veh_type": "Tractor",
+    "veh_no": "MH44Z1275",
+    "t_name": "AMBADAS NEMA RATHOD"
+  },
+  {
+    "ts_code": "TS0469",
+    "veh_type": "Tractor",
+    "veh_no": "MH23B4334",
+    "t_name": "BHIVAJI SHANKAR TONDE"
+  },
+  {
+    "ts_code": "TS0470",
+    "veh_type": "Tractor",
+    "veh_no": "MH44S1919",
+    "t_name": "BHIVAJI SHANKAR TONDE"
+  },
+  {
+    "ts_code": "TS0471",
+    "veh_type": "Tractor",
+    "veh_no": "MH23T0882",
+    "t_name": "BHIVAJI SHANKAR TONDE"
+  },
+  {
+    "ts_code": "TS0472",
+    "veh_type": "Tractor",
+    "veh_no": "MH15T2964",
+    "t_name": "BHIVAJI SHANKAR TONDE"
+  },
+  {
+    "ts_code": "TS0473",
+    "veh_type": "Truck",
+    "veh_no": "MH20AA7840",
+    "t_name": "BHIVAJI SHANKAR TONDE"
+  },
+  {
+    "ts_code": "TS0474",
+    "veh_type": "Truck",
+    "veh_no": "MH11F4663",
+    "t_name": "BHIVAJI SHANKAR TONDE"
+  },
+  {
+    "ts_code": "TS0475",
+    "veh_type": "Tractor",
+    "veh_no": "MH44AE5118",
+    "t_name": "BALIRAM ACHYUT MUNDE"
+  },
+  {
+    "ts_code": "TS0476",
+    "veh_type": "Tractor",
+    "veh_no": "MH23B9209",
+    "t_name": "GOVIND BALIRAM TIDKE"
+  },
+  {
+    "ts_code": "TS0477",
+    "veh_type": "Tractor",
+    "veh_no": "MH44B3311",
+    "t_name": "GOVIND BALIRAM TIDKE"
+  },
+  {
+    "ts_code": "TS0478",
+    "veh_type": "Tractor",
+    "veh_no": "MH26CE5133",
+    "t_name": "PRASHANT BHAGAAT GADEKAR"
+  },
+  {
+    "ts_code": "TS0479",
+    "veh_type": "Tractor",
+    "veh_no": "MH44D1622",
+    "t_name": "GANESH MAHADEV TONDE"
+  },
+  {
+    "ts_code": "TS0480",
+    "veh_type": "Truck",
+    "veh_no": "MH12AR3094",
+    "t_name": "BHAGWAT SITARAM TIDKE"
+  },
+  {
+    "ts_code": "TS0481",
+    "veh_type": "Truck",
+    "veh_no": "MH06K9748",
+    "t_name": "HANUMAN SAHEBRAV DARADE"
+  },
+  {
+    "ts_code": "TS0482",
+    "veh_type": "Truck",
+    "veh_no": "MH42B7479",
+    "t_name": "HANUMAN SAHEBRAV DARADE"
+  },
+  {
+    "ts_code": "TS0483",
+    "veh_type": "Power Cart",
+    "veh_no": "MH22X0289",
+    "t_name": "BIBHISHAN RAGHUNATH UNAVANE"
+  },
+  {
+    "ts_code": "TS0484",
+    "veh_type": "Tractor",
+    "veh_no": "MH23B9255",
+    "t_name": "BIBHISHAN RAGHUNATH UNAVANE"
+  },
+  {
+    "ts_code": "TS0485",
+    "veh_type": "Tractor",
+    "veh_no": "MH23T2185",
+    "t_name": "NARAYAN SHRIMANT PHAD"
+  },
+  {
+    "ts_code": "TS0486",
+    "veh_type": "Tractor",
+    "veh_no": "MH23T5266",
+    "t_name": "RAMHARI MOHAN TIDAKE"
+  },
+  {
+    "ts_code": "TS0487",
+    "veh_type": "Tractor",
+    "veh_no": "MH23R5946",
+    "t_name": "SAHES RAMU DHOTRE"
+  },
+  {
+    "ts_code": "TS0488",
+    "veh_type": "Tractor",
+    "veh_no": "MH44V1178",
+    "t_name": "SAHES RAMU DHOTRE"
+  },
+  {
+    "ts_code": "TS0489",
+    "veh_type": "Tractor",
+    "veh_no": "MH44Z2417",
+    "t_name": "DHARMARAJ DAMODHAR KEKAN"
+  },
+  {
+    "ts_code": "TS0490",
+    "veh_type": "Tractor",
+    "veh_no": "MH44AE5482",
+    "t_name": "DHARMARAJ DAMODHAR KEKAN"
+  },
+  {
+    "ts_code": "TS0491",
+    "veh_type": "Tractor",
+    "veh_no": "MH13AS0282",
+    "t_name": "SUNIL BHUTALSIDDHA VADIYAR"
+  },
+  {
+    "ts_code": "TS0492",
+    "veh_type": "Tractor",
+    "veh_no": "MH10AV1703",
+    "t_name": "SUNIL BHUTALSIDDHA VADIYAR"
+  },
+  {
+    "ts_code": "TS0493",
+    "veh_type": "Tractor",
+    "veh_no": "MH24D3013",
+    "t_name": "SUNIL BHUTALSIDDHA VADIYAR"
+  },
+  {
+    "ts_code": "TS0494",
+    "veh_type": "Tractor",
+    "veh_no": "MH45A5672",
+    "t_name": "SUNIL BHUTALSIDDHA VADIYAR"
+  },
+  {
+    "ts_code": "TS0495",
+    "veh_type": "Tractor",
+    "veh_no": "MH10AY2455",
+    "t_name": "SUNIL BHUTALSIDDHA VADIYAR"
+  },
+  {
+    "ts_code": "TS0496",
+    "veh_type": "Tractor",
+    "veh_no": "MXW8256",
+    "t_name": "SUNIL BHUTALSIDDHA VADIYAR"
+  },
+  {
+    "ts_code": "TS0497",
+    "veh_type": "Tractor",
+    "veh_no": "KA29T0151",
+    "t_name": "MAHADEV SIDDANA BIRADAR"
+  },
+  {
+    "ts_code": "TS0498",
+    "veh_type": "Tractor",
+    "veh_no": "MH10AY9960",
+    "t_name": "MAHADEV SIDDANA BIRADAR"
+  },
+  {
+    "ts_code": "TS0499",
+    "veh_type": "Tractor",
+    "veh_no": "MH10AY0680",
+    "t_name": "MAHADEV SIDDANA BIRADAR"
+  },
+  {
+    "ts_code": "TS0500",
+    "veh_type": "Tractor",
+    "veh_no": "KA28TA5212",
+    "t_name": "DEVENDRA BHUTALSIDDHA VADIYAR"
+  },
+  {
+    "ts_code": "TS0501",
+    "veh_type": "Tractor",
+    "veh_no": "MH10AY8136",
+    "t_name": "MALAKARASIDDA MAHADEV BIRAJADAR"
+  },
+  {
+    "ts_code": "TS0502",
+    "veh_type": "Tractor",
+    "veh_no": "MH28D7666",
+    "t_name": "KALYAN ANKUSH KANDE"
+  },
+  {
+    "ts_code": "TS0503",
+    "veh_type": "Tractor",
+    "veh_no": "MH23TN2256",
+    "t_name": "KALYAN ANKUSH KANDE"
+  },
+  {
+    "ts_code": "TS0504",
+    "veh_type": "Tractor",
+    "veh_no": "MH44AE4963",
+    "t_name": "KALYAN ANKUSH KANDE"
+  },
+  {
+    "ts_code": "TS0505",
+    "veh_type": "Tractor",
+    "veh_no": "MH44S1810",
+    "t_name": "KALYAN ANKUSH KANDE"
+  },
+  {
+    "ts_code": "TS0506",
+    "veh_type": "Tractor",
+    "veh_no": "MH44S6231",
+    "t_name": "KAMALAKAR LAHUDAS KANDE"
+  },
+  {
+    "ts_code": "TS0507",
+    "veh_type": "Tractor",
+    "veh_no": "MH44Z5501",
+    "t_name": "BALASAHEB ASHOK KANDE"
+  },
+  {
+    "ts_code": "TS0508",
+    "veh_type": "Tractor",
+    "veh_no": "MH22AM9834",
+    "t_name": "RAMKISAN BABURAO MUNDE"
+  },
+  {
+    "ts_code": "TS0509",
+    "veh_type": "Tractor",
+    "veh_no": "MH22BC7703",
+    "t_name": "RAMKISAN BABURAO MUNDE"
+  },
+  {
+    "ts_code": "TS0510",
+    "veh_type": "Tractor",
+    "veh_no": "MH20CR1697",
+    "t_name": "RAMKISAN BABURAO MUNDE"
+  },
+  {
+    "ts_code": "TS0511",
+    "veh_type": "Tractor",
+    "veh_no": "MH44R1768",
+    "t_name": "RAMKISAN BABURAO MUNDE"
+  },
+  {
+    "ts_code": "TS0512",
+    "veh_type": "Tractor",
+    "veh_no": "MH23B9195",
+    "t_name": "BHAMABAI VITHTHAL TIDKE"
+  },
+  {
+    "ts_code": "TS0513",
+    "veh_type": "Tractor",
+    "veh_no": "MH44S5926",
+    "t_name": "BHAMABAI VITHTHAL TIDKE"
+  },
+  {
+    "ts_code": "TS0514",
+    "veh_type": "Tractor",
+    "veh_no": "MH44AG1364",
+    "t_name": "JALINDAR BABU MUNDE"
+  },
+  {
+    "ts_code": "TS0515",
+    "veh_type": "Tractor",
+    "veh_no": "MH23AJ1092",
+    "t_name": "SACHIN MACHHINDRA TIDKE"
+  },
+  {
+    "ts_code": "TS0516",
+    "veh_type": "Tractor",
+    "veh_no": "MH23T4418",
+    "t_name": "ARJUN SITARAM DONGARE"
+  },
+  {
+    "ts_code": "TS0517",
+    "veh_type": "Tractor",
+    "veh_no": "MH22AN1049",
+    "t_name": "NANASAHEB SUBHASH TIDKE"
+  },
+  {
+    "ts_code": "TS0518",
+    "veh_type": "Tractor",
+    "veh_no": "MH44AS5595",
+    "t_name": "RAGHUNATH SUKHADEV JADHAV"
+  },
+  {
+    "ts_code": "TS0519",
+    "veh_type": "Tractor",
+    "veh_no": "MH44D3562",
+    "t_name": "MAHADEV RAGHUNATH NAIKWADE"
+  },
+  {
+    "ts_code": "TS0520",
+    "veh_type": "Tractor",
+    "veh_no": "MH26J2677",
+    "t_name": "MAHADEV RAGHUNATH NAIKWADE"
+  },
+  {
+    "ts_code": "TS0521",
+    "veh_type": "Tractor",
+    "veh_no": "MH21BV8609",
+    "t_name": "SHIVAJI BHIVA DONGRE"
+  },
+  {
+    "ts_code": "TS0522",
+    "veh_type": "Tractor",
+    "veh_no": "MH36L6607",
+    "t_name": "SHIVAJI BHIVA DONGRE"
+  },
+  {
+    "ts_code": "TS0523",
+    "veh_type": "Tractor",
+    "veh_no": "MH23AS6272",
+    "t_name": "SHIVAJI BHIVA DONGRE"
+  },
+  {
+    "ts_code": "TS0524",
+    "veh_type": "Tractor",
+    "veh_no": "MH22T7736",
+    "t_name": "SHIVAJI BHIVA DONGRE"
+  },
+  {
+    "ts_code": "TS0525",
+    "veh_type": "Tractor",
+    "veh_no": "MH13AJ7291",
+    "t_name": "SHIVAJI BHIVA DONGRE"
+  },
+  {
+    "ts_code": "TS0526",
+    "veh_type": "Tractor",
+    "veh_no": "MH44D1797",
+    "t_name": "SHIVAJI BHIVA DONGRE"
+  },
+  {
+    "ts_code": "TS0527",
+    "veh_type": "Tractor",
+    "veh_no": "MH44D0192",
+    "t_name": "RAHUL SUDHAKAR RATHOD"
+  },
+  {
+    "ts_code": "TS0528",
+    "veh_type": "Tractor",
+    "veh_no": "MH10EA2919",
+    "t_name": "RAHUL SUDHAKAR RATHOD"
+  },
+  {
+    "ts_code": "TS0529",
+    "veh_type": "Tractor",
+    "veh_no": "MH44S5023",
+    "t_name": "BALIRAM BAPURAO DARADE"
+  },
+  {
+    "ts_code": "TS0530",
+    "veh_type": "Tractor",
+    "veh_no": "MH44S2361",
+    "t_name": "LAXMAN ASHOK TONDE"
+  },
+  {
+    "ts_code": "TS0531",
+    "veh_type": "Tractor",
+    "veh_no": "MH23T6120",
+    "t_name": "LAXMAN ASHOK TONDE"
+  },
+  {
+    "ts_code": "TS0532",
+    "veh_type": "Tractor",
+    "veh_no": "MH23T4611",
+    "t_name": "LAXMAN ASHOK TONDE"
+  },
+  {
+    "ts_code": "TS0533",
+    "veh_type": "Tractor",
+    "veh_no": "MH23T2399",
+    "t_name": "RAJENDRA MURLIDHAR JOGDAND"
+  },
+  {
+    "ts_code": "TS0534",
+    "veh_type": "Tractor",
+    "veh_no": "MH44S6039",
+    "t_name": "SUBHASH RAVASAHEB KEKAN"
+  },
+  {
+    "ts_code": "TS0535",
+    "veh_type": "Tractor",
+    "veh_no": "MH44AE6413",
+    "t_name": "SUBHASH RAVASAHEB KEKAN"
+  },
+  {
+    "ts_code": "TS0536",
+    "veh_type": "Tractor",
+    "veh_no": "MH44SD2643",
+    "t_name": "SUBHASH RAVASAHEB KEKAN"
+  },
+  {
+    "ts_code": "TS0537",
+    "veh_type": "Tractor",
+    "veh_no": "MH19CV2136",
+    "t_name": "ASHOK SATAVA NAGARGOJE"
+  },
+  {
+    "ts_code": "TS0538",
+    "veh_type": "Tractor",
+    "veh_no": "MH23T1762",
+    "t_name": "ASHOK SATAVA NAGARGOJE"
+  },
+  {
+    "ts_code": "TS0539",
+    "veh_type": "Tractor",
+    "veh_no": "MH44Z0670",
+    "t_name": "SUNDAR TATYARAM KEKAN"
+  },
+  {
+    "ts_code": "TS0540",
+    "veh_type": "Tractor",
+    "veh_no": "MH44AE7053",
+    "t_name": "HANUMANT BABAN GHULE"
+  },
+  {
+    "ts_code": "TS0541",
+    "veh_type": "Tractor",
+    "veh_no": "MH23B8439",
+    "t_name": "HANUMANT BABAN GHULE"
+  },
+  {
+    "ts_code": "TS0542",
+    "veh_type": "Tractor",
+    "veh_no": "MH23AS7875",
+    "t_name": "ANGAD VITTHAL MUNDE"
+  },
+  {
+    "ts_code": "TS0543",
+    "veh_type": "Tractor",
+    "veh_no": "MH23AS7336",
+    "t_name": "BHIMRAO YADA SOUNDANKAR"
+  },
+  {
+    "ts_code": "TS0544",
+    "veh_type": "Tractor",
+    "veh_no": "MH44D4909",
+    "t_name": "KRUSHNA BHIMRAO MUNDE"
+  },
+  {
+    "ts_code": "TS0545",
+    "veh_type": "Tractor",
+    "veh_no": "MH21AN2773",
+    "t_name": "MUNJAHARI SHRIHARI SHINDE"
+  },
+  {
+    "ts_code": "TS0546",
+    "veh_type": "Tractor",
+    "veh_no": "MH44AG0763",
+    "t_name": "NANABHAU BALASAHEB VHARKATE"
+  },
+  {
+    "ts_code": "TS0547",
+    "veh_type": "Tractor",
+    "veh_no": "MH44D3482",
+    "t_name": "NANABHAU BALASAHEB VHARKATE"
+  },
+  {
+    "ts_code": "TS0548",
+    "veh_type": "Tractor",
+    "veh_no": "MH23F1351",
+    "t_name": "NANABHAU BALASAHEB VHARKATE"
+  },
+  {
+    "ts_code": "TS0549",
+    "veh_type": "Tractor",
+    "veh_no": "MH23AJ1249",
+    "t_name": "SUBHASH BABU MUNDE"
+  },
+  {
+    "ts_code": "TS0550",
+    "veh_type": "Tractor",
+    "veh_no": "MH44D2911",
+    "t_name": "SUBHASH BABU MUNDE"
+  },
+  {
+    "ts_code": "TS0551",
+    "veh_type": "Tractor",
+    "veh_no": "MH23S7133",
+    "t_name": "VISHWANATH SHRIHARI SHINDE"
+  },
+  {
+    "ts_code": "TS0552",
+    "veh_type": "Tractor",
+    "veh_no": "MH44Z0160",
+    "t_name": "VISHWANATH SHRIHARI SHINDE"
+  },
+  {
+    "ts_code": "TS0553",
+    "veh_type": "Tractor",
+    "veh_no": "MH22X0635",
+    "t_name": "VITTHAL BALASAHEB MUNDE"
+  },
+  {
+    "ts_code": "TS0554",
+    "veh_type": "Tractor",
+    "veh_no": "MH23B8692",
+    "t_name": "SATTAR MUSAMIYA SHAIKH"
+  },
+  {
+    "ts_code": "TS0555",
+    "veh_type": "Tractor",
+    "veh_no": "MH44D3288",
+    "t_name": "BHAGWAT VASANT KEKAN"
+  },
+  {
+    "ts_code": "TS0556",
+    "veh_type": "Tractor",
+    "veh_no": "MH44D0685",
+    "t_name": "DAGDU BADDU RATHOD"
+  },
+  {
+    "ts_code": "TS0557",
+    "veh_type": "Tractor",
+    "veh_no": "MH44Z0612",
+    "t_name": "KUNDLIK KHIMA RATHOD"
+  },
+  {
+    "ts_code": "TS0558",
+    "veh_type": "Tractor",
+    "veh_no": "MH25D1257",
+    "t_name": "KUNDLIK KHIMA RATHOD"
+  },
+  {
+    "ts_code": "TS0559",
+    "veh_type": "Tractor",
+    "veh_no": "MH44D3985",
+    "t_name": "PANDIT ANKUSH PAWAR"
+  },
+  {
+    "ts_code": "TS0560",
+    "veh_type": "Tractor",
+    "veh_no": "MH24D5396",
+    "t_name": "PANDIT ANKUSH PAWAR"
+  },
+  {
+    "ts_code": "TS0561",
+    "veh_type": "Tractor",
+    "veh_no": "MH24B3552",
+    "t_name": "PANDIT ANKUSH PAWAR"
+  },
+  {
+    "ts_code": "TS0562",
+    "veh_type": "Tractor",
+    "veh_no": "MH44Z4022",
+    "t_name": "PANDIT ANKUSH PAWAR"
+  },
+  {
+    "ts_code": "TS0563",
+    "veh_type": "Truck",
+    "veh_no": "MH04CA0803",
+    "t_name": "RAJEBHAU BHIMRAO RATHOD"
+  },
+  {
+    "ts_code": "TS0564",
+    "veh_type": "Truck",
+    "veh_no": "MH10Z4611",
+    "t_name": "RAJEBHAU BHIMRAO RATHOD"
+  },
+  {
+    "ts_code": "TS0565",
+    "veh_type": "Tractor",
+    "veh_no": "MH44X1316",
+    "t_name": "RAJEBHAU BHIMRAO RATHOD"
+  },
+  {
+    "ts_code": "TS0566",
+    "veh_type": "Tractor",
+    "veh_no": "MH44AE1732",
+    "t_name": "RAVI BABASAHEB RATHOD"
+  },
+  {
+    "ts_code": "TS0567",
+    "veh_type": "Tractor",
+    "veh_no": "MH23BC6772",
+    "t_name": "UTTAM DAMU PAWAR"
+  },
+  {
+    "ts_code": "TS0568",
+    "veh_type": "Tractor",
+    "veh_no": "NO-PASSING",
+    "t_name": "UTTAM DAMU PAWAR"
+  },
+  {
+    "ts_code": "TS0569",
+    "veh_type": "Tractor",
+    "veh_no": "MH23B7899",
+    "t_name": "UTTAM DAMU PAWAR"
+  },
+  {
+    "ts_code": "TS0570",
+    "veh_type": "Tractor",
+    "veh_no": "MH44Z0229",
+    "t_name": "GANESH UTTAM PAWAR"
+  },
+  {
+    "ts_code": "TS0571",
+    "veh_type": "Tractor",
+    "veh_no": "MH44S3389",
+    "t_name": "GANESH UTTAM PAWAR"
+  },
+  {
+    "ts_code": "TS0572",
+    "veh_type": "Tractor",
+    "veh_no": "MH44T3568",
+    "t_name": "GANESH UTTAM PAWAR"
+  },
+  {
+    "ts_code": "TS0573",
+    "veh_type": "Tractor",
+    "veh_no": "MH44Z3701",
+    "t_name": "DATTA HIRU RATHOD"
+  },
+  {
+    "ts_code": "TS0574",
+    "veh_type": "Tractor",
+    "veh_no": "MH44S3942",
+    "t_name": "DATTA HIRU RATHOD"
+  },
+  {
+    "ts_code": "TS0575",
+    "veh_type": "Tractor",
+    "veh_no": "MH44Z9858",
+    "t_name": "SUNDAR DAMU PAWAR"
+  },
+  {
+    "ts_code": "TS0576",
+    "veh_type": "Tractor",
+    "veh_no": "MH44AE1057",
+    "t_name": "SUNDAR DAMU PAWAR"
+  },
+  {
+    "ts_code": "TS0577",
+    "veh_type": "Tractor",
+    "veh_no": "MH23BC2778",
+    "t_name": "BHARAT SUBRAO RATHOD"
+  },
+  {
+    "ts_code": "TS0578",
+    "veh_type": "Tractor",
+    "veh_no": "MH23T6622",
+    "t_name": "JEMA LAXMAN CHAVAN"
+  },
+  {
+    "ts_code": "TS0579",
+    "veh_type": "Tractor",
+    "veh_no": "MH44Z0146",
+    "t_name": "PRAKASH TULASHIRAM RATHOD"
+  },
+  {
+    "ts_code": "TS0580",
+    "veh_type": "Tractor",
+    "veh_no": "MH44Z7590",
+    "t_name": "PRAKASH TULASHIRAM RATHOD"
+  },
+  {
+    "ts_code": "TS0581",
+    "veh_type": "Tractor",
+    "veh_no": "MH23T2852",
+    "t_name": "PRAKASH TULASHIRAM RATHOD"
+  },
+  {
+    "ts_code": "TS0582",
+    "veh_type": "Tractor",
+    "veh_no": "MH23BH2972",
+    "t_name": "RAHUL RAMBHAU PAWAR"
+  },
+  {
+    "ts_code": "TS0583",
+    "veh_type": "Tractor",
+    "veh_no": "MH23AJ0752",
+    "t_name": "RAHUL RAMBHAU PAWAR"
+  },
+  {
+    "ts_code": "TS0584",
+    "veh_type": "Tractor",
+    "veh_no": "MH23T0112",
+    "t_name": "BALU BANDU CHAVAN"
+  },
+  {
+    "ts_code": "TS0585",
+    "veh_type": "Tractor",
+    "veh_no": "MH23M1247",
+    "t_name": "BALU BANDU CHAVAN"
+  },
+  {
+    "ts_code": "TS0586",
+    "veh_type": "Tractor",
+    "veh_no": "MH23AJ0751",
+    "t_name": "RAMBHAU ALU PAWAR"
+  },
+  {
+    "ts_code": "TS0587",
+    "veh_type": "Tractor",
+    "veh_no": "MH23BH7401",
+    "t_name": "RAMBHAU ALU PAWAR"
+  },
+  {
+    "ts_code": "TS0588",
+    "veh_type": "Tractor",
+    "veh_no": "MH23S1211",
+    "t_name": "ANKUSH BABURAO RATHOD"
+  },
+  {
+    "ts_code": "TS0589",
+    "veh_type": "Tractor",
+    "veh_no": "MH45E4658",
+    "t_name": "ARJUN KISAN RATHOD"
+  },
+  {
+    "ts_code": "TS0590",
+    "veh_type": "Tractor",
+    "veh_no": "MH22BC2955",
+    "t_name": "LAHU PRABHAKAR CHAVAN"
+  },
+  {
+    "ts_code": "TS0591",
+    "veh_type": "Tractor",
+    "veh_no": "MH44Z5933",
+    "t_name": "LAHU PRABHAKAR CHAVAN"
+  },
+  {
+    "ts_code": "TS0592",
+    "veh_type": "Tractor",
+    "veh_no": "MH23B9337",
+    "t_name": "KRUSHNA SAMBHAJI GHANGHAW"
+  },
+  {
+    "ts_code": "TS0593",
+    "veh_type": "Tractor",
+    "veh_no": "MH44S3178",
+    "t_name": "KRUSHNA SAMBHAJI GHANGHAW"
+  },
+  {
+    "ts_code": "TS0594",
+    "veh_type": "Tractor",
+    "veh_no": "MH21CG0794",
+    "t_name": "VIKAS MOHAN ADE"
+  },
+  {
+    "ts_code": "TS0595",
+    "veh_type": "Tractor",
+    "veh_no": "MH23R4690",
+    "t_name": "VIKAS MOHAN ADE"
+  },
+  {
+    "ts_code": "TS0596",
+    "veh_type": "Tractor",
+    "veh_no": "MH44Z7933",
+    "t_name": "RAHUL TARACHAND JADHAV"
+  },
+  {
+    "ts_code": "TS0597",
+    "veh_type": "Tractor",
+    "veh_no": "MH23Z5689",
+    "t_name": "RAHUL TARACHAND JADHAV"
+  },
+  {
+    "ts_code": "TS0598",
+    "veh_type": "Tractor",
+    "veh_no": "MH44Z9859",
+    "t_name": "GOVIND SAHEBRAO RATHOD"
+  },
+  {
+    "ts_code": "TS0599",
+    "veh_type": "Truck",
+    "veh_no": "MH04CG5609",
+    "t_name": "GOVIND SAHEBRAO RATHOD"
+  },
+  {
+    "ts_code": "TS0600",
+    "veh_type": "Tractor",
+    "veh_no": "MH44AE8591",
+    "t_name": "SANDIPAN BHAGWAN RATHOD"
+  },
+  {
+    "ts_code": "TS0601",
+    "veh_type": "Tractor",
+    "veh_no": "MH4456192",
+    "t_name": "BALAJI SAHEBRAV SAWANT"
+  },
+  {
+    "ts_code": "TS0602",
+    "veh_type": "Tractor",
+    "veh_no": "MH22B4166",
+    "t_name": "BANDU AMBADAS BANDPATE"
+  },
+  {
+    "ts_code": "TS0603",
+    "veh_type": "Tractor",
+    "veh_no": "MH44A8945",
+    "t_name": "BANDU AMBADAS BANDPATE"
+  },
+  {
+    "ts_code": "TS0604",
+    "veh_type": "Tractor",
+    "veh_no": "MH23AJ1810",
+    "t_name": "BANDU DIGAMBAR PAWAR"
+  },
+  {
+    "ts_code": "TS0605",
+    "veh_type": "Tractor",
+    "veh_no": "MH44D2197",
+    "t_name": "BANDU DIGAMBAR PAWAR"
+  },
+  {
+    "ts_code": "TS0606",
+    "veh_type": "Tractor",
+    "veh_no": "MH44Z3846",
+    "t_name": "BANDU DIGAMBAR PAWAR"
+  },
+  {
+    "ts_code": "TS0607",
+    "veh_type": "Tractor",
+    "veh_no": "MH44S6725",
+    "t_name": "BANDU DIGAMBAR PAWAR"
+  },
+  {
+    "ts_code": "TS0608",
+    "veh_type": "Tractor",
+    "veh_no": "MH23T0851",
+    "t_name": "BHARAT GOVIND KARAKE"
+  },
+  {
+    "ts_code": "TS0609",
+    "veh_type": "Tractor",
+    "veh_no": "MH22AC2704",
+    "t_name": "GOPAL JANU PAWAR"
+  },
+  {
+    "ts_code": "TS0610",
+    "veh_type": "Tractor",
+    "veh_no": "MH23AB8765",
+    "t_name": "GOPAL JANU PAWAR"
+  },
+  {
+    "ts_code": "TS0611",
+    "veh_type": "Tractor",
+    "veh_no": "MH21CG9868",
+    "t_name": "PANKAJ UTTAM ADE"
+  },
+  {
+    "ts_code": "TS0612",
+    "veh_type": "Tractor",
+    "veh_no": "MH11BA1597",
+    "t_name": "PRAKASH SHRIRANG CHAVAN"
+  },
+  {
+    "ts_code": "TS0613",
+    "veh_type": "Tractor",
+    "veh_no": "MH44Z0144",
+    "t_name": "PRAKASH SHRIRANG CHAVAN"
+  },
+  {
+    "ts_code": "TS0614",
+    "veh_type": "Tractor",
+    "veh_no": "MH44S0749",
+    "t_name": "PRAKASH ZIPA RATHOD"
+  },
+  {
+    "ts_code": "TS0615",
+    "veh_type": "Tractor",
+    "veh_no": "MH23T2858",
+    "t_name": "PRAKASH ZIPA RATHOD"
+  },
+  {
+    "ts_code": "TS0616",
+    "veh_type": "Truck",
+    "veh_no": "MH26BE2254",
+    "t_name": "PRAKASH ZIPA RATHOD"
+  },
+  {
+    "ts_code": "TS0617",
+    "veh_type": "Truck",
+    "veh_no": "MH448445",
+    "t_name": "PRAKASH ZIPA RATHOD"
+  },
+  {
+    "ts_code": "TS0618",
+    "veh_type": "Truck",
+    "veh_no": "MH11A2217",
+    "t_name": "PRAKASH ZIPA RATHOD"
+  },
+  {
+    "ts_code": "TS0619",
+    "veh_type": "Tractor",
+    "veh_no": "MH22AD2861",
+    "t_name": "SANJAY JANU PAWAR"
+  },
+  {
+    "ts_code": "TS0620",
+    "veh_type": "Tractor",
+    "veh_no": "MH09EK5963",
+    "t_name": "SANJAY JANU PAWAR"
+  },
+  {
+    "ts_code": "TS0621",
+    "veh_type": "Tractor",
+    "veh_no": "MH44D2545",
+    "t_name": "SANJAY SUNDAR CHAVAN"
+  },
+  {
+    "ts_code": "TS0622",
+    "veh_type": "Tractor",
+    "veh_no": "MH44S7484",
+    "t_name": "SATISH MANOHAR BADE"
+  },
+  {
+    "ts_code": "TS0623",
+    "veh_type": "Tractor",
+    "veh_no": "MH42T0767",
+    "t_name": "ARIHANT PRAKASH RATHOD"
+  },
+  {
+    "ts_code": "TS0624",
+    "veh_type": "Tractor",
+    "veh_no": "MH44U3182",
+    "t_name": "ARIHANT PRAKASH RATHOD"
+  },
+  {
+    "ts_code": "TS0625",
+    "veh_type": "Tractor",
+    "veh_no": "MH44D3568",
+    "t_name": "ARIHANT PRAKASH RATHOD"
+  },
+  {
+    "ts_code": "TS0626",
+    "veh_type": "Tractor",
+    "veh_no": "MH23D5016",
+    "t_name": "ARIHANT PRAKASH RATHOD"
+  },
+  {
+    "ts_code": "TS0627",
+    "veh_type": "Truck",
+    "veh_no": "MH10AY2177",
+    "t_name": "DATTA RAMBHAU HIRVE"
+  },
+  {
+    "ts_code": "TS0628",
+    "veh_type": "Truck",
+    "veh_no": "MH12DG7877",
+    "t_name": "DATTA RAMBHAU HIRVE"
+  },
+  {
+    "ts_code": "TS0629",
+    "veh_type": "Truck",
+    "veh_no": "MH04CG0746",
+    "t_name": "DATTA RAMBHAU HIRVE"
+  },
+  {
+    "ts_code": "TS0630",
+    "veh_type": "Tractor",
+    "veh_no": "MH23T23433",
+    "t_name": "ZIPA NAMDEV RATHOD"
+  },
+  {
+    "ts_code": "TS0631",
+    "veh_type": "Tractor",
+    "veh_no": "MH44Z9859",
+    "t_name": "ZIPA NAMDEV RATHOD"
+  },
+  {
+    "ts_code": "TS0632",
+    "veh_type": "Tractor",
+    "veh_no": "MH22AD0542",
+    "t_name": "ZIPA NAMDEV RATHOD"
+  },
+  {
+    "ts_code": "TS0633",
+    "veh_type": "Tractor",
+    "veh_no": "MH44Z5044",
+    "t_name": "ARUN VAIJANATH GIRI"
+  },
+  {
+    "ts_code": "TS0634",
+    "veh_type": "Tractor",
+    "veh_no": "MH23AJ0126",
+    "t_name": "ARUN VAIJANATH GIRI"
+  },
+  {
+    "ts_code": "TS0635",
+    "veh_type": "Tractor",
+    "veh_no": "MH44S9735",
+    "t_name": "ARJUN BABURAO SAWANT"
+  },
+  {
+    "ts_code": "TS0636",
+    "veh_type": "Truck",
+    "veh_no": "MH43E7661",
+    "t_name": "BHARAT DNYNOBA KANDE"
+  },
+  {
+    "ts_code": "TS0637",
+    "veh_type": "Truck",
+    "veh_no": "MH23T2384",
+    "t_name": "BHARAT DNYNOBA KANDE"
+  },
+  {
+    "ts_code": "TS0638",
+    "veh_type": "Power Cart",
+    "veh_no": "MH15WR2514",
+    "t_name": "RAJU MITTHU CHAVAN"
+  },
+  {
+    "ts_code": "TS0639",
+    "veh_type": "Truck",
+    "veh_no": "MH04FU8679",
+    "t_name": "VILAS NAGORAV RATHOD"
+  },
+  {
+    "ts_code": "TS0640",
+    "veh_type": "Truck",
+    "veh_no": "MH12KP6717",
+    "t_name": "VILAS NAGORAV RATHOD"
+  },
+  {
+    "ts_code": "TS0641",
+    "veh_type": "Tractor",
+    "veh_no": "MH23T4561",
+    "t_name": "DURGA SAHEBA CHAUGHULE"
+  },
+  {
+    "ts_code": "TS0642",
+    "veh_type": "Tractor",
+    "veh_no": "MH44Z3903",
+    "t_name": "ASHOK PRALHAD ARDE"
+  },
+  {
+    "ts_code": "TS0643",
+    "veh_type": "Tractor",
+    "veh_no": "MH44AE6261",
+    "t_name": "ASHOK PRALHAD ARDE"
+  },
+  {
+    "ts_code": "TS0644",
+    "veh_type": "Tractor",
+    "veh_no": "MH19CV9376",
+    "t_name": "DATTA JOTIRAM PAWAR"
+  },
+  {
+    "ts_code": "TS0645",
+    "veh_type": "Tractor",
+    "veh_no": "MH44D3403",
+    "t_name": "BHARAT MAROTI PAWAR"
+  },
+  {
+    "ts_code": "TS0646",
+    "veh_type": "Truck",
+    "veh_no": "MH12DG1246",
+    "t_name": "PARAMESHWAR BALAJI RATHOD"
+  },
+  {
+    "ts_code": "TS0647",
+    "veh_type": "Truck",
+    "veh_no": "MH14AH6058",
+    "t_name": "VASANT RATAN CHAVAN"
+  },
+  {
+    "ts_code": "TS0648",
+    "veh_type": "Truck",
+    "veh_no": "MH12FC7094",
+    "t_name": "VASANT RATAN CHAVAN"
+  },
+  {
+    "ts_code": "TS0649",
+    "veh_type": "Tractor",
+    "veh_no": "MH23BC8187",
+    "t_name": "BABASAHEB GULAB PAWAR"
+  },
+  {
+    "ts_code": "TS0650",
+    "veh_type": "Tractor",
+    "veh_no": "MH23BN3382",
+    "t_name": "BABASAHEB GULAB PAWAR"
+  },
+  {
+    "ts_code": "TS0651",
+    "veh_type": "Tractor",
+    "veh_no": "MH27L6607",
+    "t_name": "SURESH BABRUVAN BADE"
+  },
+  {
+    "ts_code": "TS0652",
+    "veh_type": "Tractor",
+    "veh_no": "MH23B6827",
+    "t_name": "SURESH BABRUVAN BADE"
+  },
+  {
+    "ts_code": "TS0653",
+    "veh_type": "Tractor",
+    "veh_no": "MH23C1078",
+    "t_name": "KURSHNA ROHIDAS BANDPATE"
+  },
+  {
+    "ts_code": "TS0654",
+    "veh_type": "Tractor",
+    "veh_no": "MH23C3011",
+    "t_name": "KURSHNA ROHIDAS BANDPATE"
+  },
+  {
+    "ts_code": "TS0655",
+    "veh_type": "Tractor",
+    "veh_no": "MH44AE8269",
+    "t_name": "VIKAS RAMKISAN RATHOD"
+  },
+  {
+    "ts_code": "TS0656",
+    "veh_type": "Tractor",
+    "veh_no": "MH23C9889",
+    "t_name": "VITTHAL DIPLA RATHOD"
+  },
+  {
+    "ts_code": "TS0657",
+    "veh_type": "Tractor",
+    "veh_no": "MH23D7670",
+    "t_name": "RAVI DURGA CHAUGULE"
+  },
+  {
+    "ts_code": "TS0658",
+    "veh_type": "Tractor",
+    "veh_no": "MH44AE7178",
+    "t_name": "SHAHRUKH SHAIKH SATTAR SHAIKH"
+  },
+  {
+    "ts_code": "TS0659",
+    "veh_type": "Tractor",
+    "veh_no": "MH44Z2597",
+    "t_name": "BAJIRAO GAMPU PAWAR"
+  },
+  {
+    "ts_code": "TS0660",
+    "veh_type": "Tractor",
+    "veh_no": "MH23D8149",
+    "t_name": "AMJAT MAHEBUB SHAIKH"
+  },
+  {
+    "ts_code": "TS0661",
+    "veh_type": "Tractor",
+    "veh_no": "MH23B9456",
+    "t_name": "AMOL DILIP BHORE"
+  },
+  {
+    "ts_code": "TS0662",
+    "veh_type": "Tractor",
+    "veh_no": "MH12SL3483",
+    "t_name": "DNYANESHWAR SOPAN PAWAR"
+  },
+  {
+    "ts_code": "TS0663",
+    "veh_type": "Tractor",
+    "veh_no": "MH44S1056",
+    "t_name": "ARJUN BAJIRAO JADHAV"
+  },
+  {
+    "ts_code": "TS0664",
+    "veh_type": "Tractor",
+    "veh_no": "MH23T2395",
+    "t_name": "BABASAHEB SITARAM CHAVAN"
+  },
+  {
+    "ts_code": "TS0665",
+    "veh_type": "Tractor",
+    "veh_no": "MH23T2120",
+    "t_name": "KIRAN RAJEBHAU CHAVAN"
+  },
+  {
+    "ts_code": "TS0666",
+    "veh_type": "Tractor",
+    "veh_no": "MH25H3696",
+    "t_name": "RAMESH BHIKA RATHOD"
+  },
+  {
+    "ts_code": "TS0667",
+    "veh_type": "Tractor",
+    "veh_no": "MH17AE5666",
+    "t_name": "RAMESH BHIKA RATHOD"
+  },
+  {
+    "ts_code": "TS0668",
+    "veh_type": "Tractor",
+    "veh_no": "MH21BQ0296",
+    "t_name": "BABASAHEB ACHYUT PAWAR"
+  },
+  {
+    "ts_code": "TS0669",
+    "veh_type": "Tractor",
+    "veh_no": "MH44Z7509",
+    "t_name": "BALU SHIVAJI PAWAR"
+  },
+  {
+    "ts_code": "TS0670",
+    "veh_type": "Tractor",
+    "veh_no": "MH21BQ7139",
+    "t_name": "SHARAD RAMRAO RATHOD"
+  },
+  {
+    "ts_code": "TS0671",
+    "veh_type": "Tractor",
+    "veh_no": "MH23BC3079",
+    "t_name": "SHARAD RAMRAO RATHOD"
+  },
+  {
+    "ts_code": "TS0672",
+    "veh_type": "Tractor",
+    "veh_no": "MH25H2140",
+    "t_name": "NAGESH SAHEBRAO CHAVAN"
+  },
+  {
+    "ts_code": "TS0673",
+    "veh_type": "Tractor",
+    "veh_no": "MH44D1889",
+    "t_name": "SHRIRAM HEMA PAWAR"
+  },
+  {
+    "ts_code": "TS0674",
+    "veh_type": "Tractor",
+    "veh_no": "MH44AE4002",
+    "t_name": "RAJU MITTHU CHAVAN"
+  },
+  {
+    "ts_code": "TS0675",
+    "veh_type": "Tractor",
+    "veh_no": "MH44Z0266",
+    "t_name": "RAJU MITTHU CHAVAN"
+  },
+  {
+    "ts_code": "TS0676",
+    "veh_type": "Tractor",
+    "veh_no": "MH23AS1352",
+    "t_name": "UMESH SADHA GHANGHAV"
+  },
+  {
+    "ts_code": "TS0677",
+    "veh_type": "Tractor",
+    "veh_no": "MH23T3068",
+    "t_name": "UMESH SADHA GHANGHAV"
+  },
+  {
+    "ts_code": "TS0678",
+    "veh_type": "Tractor",
+    "veh_no": "MH19BG5177",
+    "t_name": "ANKUSH DEVIDAS PAWAR"
+  },
+  {
+    "ts_code": "TS0679",
+    "veh_type": "Tractor",
+    "veh_no": "MH21BN9149",
+    "t_name": "RAGHUNATH GOVIND CHAVHAN"
+  },
+  {
+    "ts_code": "TS0680",
+    "veh_type": "Tractor",
+    "veh_no": "MH23AS3006",
+    "t_name": "RAGHUNATH GOVIND CHAVHAN"
+  },
+  {
+    "ts_code": "TS0681",
+    "veh_type": "Tractor",
+    "veh_no": "MH16AM4663",
+    "t_name": "SHARAD SARJERAO RATHOD"
+  },
+  {
+    "ts_code": "TS0682",
+    "veh_type": "Tractor",
+    "veh_no": "MH13AJ1342",
+    "t_name": "SHARAD SARJERAO RATHOD"
+  },
+  {
+    "ts_code": "TS0683",
+    "veh_type": "Tractor",
+    "veh_no": "MH29AQ8057",
+    "t_name": "YUVRAJ SURESH RATHOD"
+  },
+  {
+    "ts_code": "TS0684",
+    "veh_type": "Truck",
+    "veh_no": "KA25B9249",
+    "t_name": "SHARAD SARJERAO RATHOD"
+  },
+  {
+    "ts_code": "TS0685",
+    "veh_type": "Truck",
+    "veh_no": "MH233581",
+    "t_name": "SHARAD SARJERAO RATHOD"
+  },
+  {
+    "ts_code": "TS0686",
+    "veh_type": "Truck",
+    "veh_no": "MH11M4007",
+    "t_name": "SUNIL DAGADU RATHOD"
+  },
+  {
+    "ts_code": "TS0687",
+    "veh_type": "Truck",
+    "veh_no": "MH09EM8140",
+    "t_name": "SUNIL DAGADU RATHOD"
+  },
+  {
+    "ts_code": "TS0688",
+    "veh_type": "Tractor",
+    "veh_no": "MH44AE0703",
+    "t_name": "ANIL GOVIND PAWAR"
+  },
+  {
+    "ts_code": "TS0689",
+    "veh_type": "Tractor",
+    "veh_no": "MH44Z4304",
+    "t_name": "BALASAHEB SANTRAM JADHAV"
+  },
+  {
+    "ts_code": "TS0690",
+    "veh_type": "Tractor",
+    "veh_no": "MH22X1418",
+    "t_name": "BALASAHEB SANTRAM JADHAV"
+  },
+  {
+    "ts_code": "TS0691",
+    "veh_type": "Truck",
+    "veh_no": "MH25B7314",
+    "t_name": "JAYADATTA DAGDU ADE"
+  },
+  {
+    "ts_code": "TS0692",
+    "veh_type": "Truck",
+    "veh_no": "MH11M6111",
+    "t_name": "JAYADATTA DAGDU ADE"
+  },
+  {
+    "ts_code": "TS0693",
+    "veh_type": "Truck",
+    "veh_no": "MH04DS6647",
+    "t_name": "VILAS VYANKATI ADE"
+  },
+  {
+    "ts_code": "TS0694",
+    "veh_type": "Truck",
+    "veh_no": "MH11AL6487",
+    "t_name": "VILAS VYANKATI ADE"
+  },
+  {
+    "ts_code": "TS0695",
+    "veh_type": "Tractor",
+    "veh_no": "MH23AS3497",
+    "t_name": "NITIN DHONDIRAM RATHOD"
+  },
+  {
+    "ts_code": "TS0696",
+    "veh_type": "Tractor",
+    "veh_no": "MH23B9527",
+    "t_name": "RAMESHWAR GOVIND PAWAR"
+  },
+  {
+    "ts_code": "TS0697",
+    "veh_type": "Tractor",
+    "veh_no": "MH44D6232",
+    "t_name": "SUDHAKAR BHANDUDAS RATHOD"
+  },
+  {
+    "ts_code": "TS0698",
+    "veh_type": "Tractor",
+    "veh_no": "MH44S4816",
+    "t_name": "SUDHAKAR BHANDUDAS RATHOD"
+  },
+  {
+    "ts_code": "TS0699",
+    "veh_type": "Truck",
+    "veh_no": "MH10Z2432",
+    "t_name": "AJIJ ISMAIL SHAIKH"
+  },
+  {
+    "ts_code": "TS0700",
+    "veh_type": "Truck",
+    "veh_no": "MH24F8164",
+    "t_name": "AJIJ ISMAIL SHAIKH"
+  },
+  {
+    "ts_code": "TS0701",
+    "veh_type": "Truck",
+    "veh_no": "MH04DS0231",
+    "t_name": "AJIJ ISMAIL SHAIKH"
+  },
+  {
+    "ts_code": "TS0702",
+    "veh_type": "Truck",
+    "veh_no": "MH09B6572",
+    "t_name": "ILAHI USMAN SHAIKH"
+  },
+  {
+    "ts_code": "TS0703",
+    "veh_type": "Truck",
+    "veh_no": "MH16AE9099",
+    "t_name": "ILAHI USMAN SHAIKH"
+  },
+  {
+    "ts_code": "TS0704",
+    "veh_type": "Truck",
+    "veh_no": "MH13R3990",
+    "t_name": "ISMAIL MUSA PATHAN"
+  },
+  {
+    "ts_code": "TS0705",
+    "veh_type": "Truck",
+    "veh_no": "MH11M4416",
+    "t_name": "ISMAIL MUSA PATHAN"
+  },
+  {
+    "ts_code": "TS0706",
+    "veh_type": "Tractor",
+    "veh_no": "MH44AE5541",
+    "t_name": "ISMAIL MUSA PATHAN"
+  },
+  {
+    "ts_code": "TS0707",
+    "veh_type": "Truck",
+    "veh_no": "MH11AL5881",
+    "t_name": "JAMEEL IBRAHIM SHAIKH"
+  },
+  {
+    "ts_code": "TS0708",
+    "veh_type": "Tractor",
+    "veh_no": "MH44D3467",
+    "t_name": "KUMOD ASHRUBA KALE"
+  },
+  {
+    "ts_code": "TS0709",
+    "veh_type": "Tractor",
+    "veh_no": "MH29BC4772",
+    "t_name": "KUMOD ASHRUBA KALE"
+  },
+  {
+    "ts_code": "TS0710",
+    "veh_type": "Truck",
+    "veh_no": "MH16AY6243",
+    "t_name": "KUMOD ASHRUBA KALE"
+  },
+  {
+    "ts_code": "TS0711",
+    "veh_type": "Truck",
+    "veh_no": "MH12KP8441",
+    "t_name": "KUMOD ASHRUBA KALE"
+  },
+  {
+    "ts_code": "TS0712",
+    "veh_type": "Tractor",
+    "veh_no": "MH25H5914",
+    "t_name": "RAJENDRA SAMBHAJI TAPSE"
+  },
+  {
+    "ts_code": "TS0713",
+    "veh_type": "Tractor",
+    "veh_no": "MH44S0606",
+    "t_name": "RAJENDRA SAMBHAJI TAPSE"
+  },
+  {
+    "ts_code": "TS0714",
+    "veh_type": "Truck",
+    "veh_no": "MH25B7771",
+    "t_name": "RAJENDRA SAMBHAJI TAPSE"
+  },
+  {
+    "ts_code": "TS0715",
+    "veh_type": "Truck",
+    "veh_no": "MH04CA0803",
+    "t_name": "RAJENDRA SAMBHAJI TAPSE"
+  },
+  {
+    "ts_code": "TS0716",
+    "veh_type": "Truck",
+    "veh_no": "MH234808",
+    "t_name": "RAJENDRA SAMBHAJI TAPSE"
+  },
+  {
+    "ts_code": "TS0717",
+    "veh_type": "Tractor",
+    "veh_no": "MH44D5695",
+    "t_name": "SANDIP ASHOK JAGTAP"
+  },
+  {
+    "ts_code": "TS0718",
+    "veh_type": "Tractor",
+    "veh_no": "MH44D4720",
+    "t_name": "SANDIP ASHOK JAGTAP"
+  },
+  {
+    "ts_code": "TS0719",
+    "veh_type": "Tractor",
+    "veh_no": "MH44D5220",
+    "t_name": "SANDIP ASHOK JAGTAP"
+  },
+  {
+    "ts_code": "TS0720",
+    "veh_type": "Tractor",
+    "veh_no": "MH44D5682",
+    "t_name": "SANDIP ASHOK JAGTAP"
+  },
+  {
+    "ts_code": "TS0721",
+    "veh_type": "Truck",
+    "veh_no": "MH12D7395",
+    "t_name": "USMAN KASIM SHAIKH"
+  },
+  {
+    "ts_code": "TS0722",
+    "veh_type": "Truck",
+    "veh_no": "MH12EF0096",
+    "t_name": "USMAN KASIM SHAIKH"
+  },
+  {
+    "ts_code": "TS0723",
+    "veh_type": "Tractor",
+    "veh_no": "MH44D2724",
+    "t_name": "BHARAT BHASKAR KALE"
+  },
+  {
+    "ts_code": "TS0724",
+    "veh_type": "Tractor",
+    "veh_no": "MH44S0604",
+    "t_name": "BHARAT BHASKAR KALE"
+  },
+  {
+    "ts_code": "TS0725",
+    "veh_type": "Tractor",
+    "veh_no": "MH440436",
+    "t_name": "BHARAT BHASKAR KALE"
+  },
+  {
+    "ts_code": "TS0726",
+    "veh_type": "Tractor",
+    "veh_no": "MH25H8213",
+    "t_name": "BHARAT BHASKAR KALE"
+  },
+  {
+    "ts_code": "TS0727",
+    "veh_type": "Truck",
+    "veh_no": "MH16Q6074",
+    "t_name": "MEHTABKHAN MUSAKHAN PATHAN"
+  },
+  {
+    "ts_code": "TS0728",
+    "veh_type": "Truck",
+    "veh_no": "MH450180",
+    "t_name": "MEHTABKHAN MUSAKHAN PATHAN"
+  },
+  {
+    "ts_code": "TS0729",
+    "veh_type": "Truck",
+    "veh_no": "MH44U2395",
+    "t_name": "KARIM CHAND SHAIKH"
+  },
+  {
+    "ts_code": "TS0730",
+    "veh_type": "Truck",
+    "veh_no": "MH12EF9647",
+    "t_name": "KARIM CHAND SHAIKH"
+  },
+  {
+    "ts_code": "TS0731",
+    "veh_type": "Truck",
+    "veh_no": "MH13CJ9537",
+    "t_name": "AMIN JAINUDDIN SHAIKH"
+  },
+  {
+    "ts_code": "TS0732",
+    "veh_type": "Truck",
+    "veh_no": "MH13R4475",
+    "t_name": "AMIN JAINUDDIN SHAIKH"
+  },
+  {
+    "ts_code": "TS0733",
+    "veh_type": "Truck",
+    "veh_no": "MH05AM1343",
+    "t_name": "ABDUL JILANI SHAIKH"
+  },
+  {
+    "ts_code": "TS0734",
+    "veh_type": "Truck",
+    "veh_no": "MH26CE0260",
+    "t_name": "KHAYUM NATTHEKHA SHAIKH"
+  },
+  {
+    "ts_code": "TS0735",
+    "veh_type": "Truck",
+    "veh_no": "MH10AW7831",
+    "t_name": "IBRAHIM HASAN SHAIKH"
+  },
+  {
+    "ts_code": "TS0736",
+    "veh_type": "Tractor",
+    "veh_no": "MH23T1369",
+    "t_name": "MUSHTAQ MAHEBUB SHAIKH"
+  },
+  {
+    "ts_code": "TS0737",
+    "veh_type": "Truck",
+    "veh_no": "MH43Y7317",
+    "t_name": "NISAR ASGAR ALI SHAIKH"
+  },
+  {
+    "ts_code": "TS0738",
+    "veh_type": "Truck",
+    "veh_no": "MH11AL7171",
+    "t_name": "SALEEM CHAND SHAIKH"
+  },
+  {
+    "ts_code": "TS0739",
+    "veh_type": "Truck",
+    "veh_no": "MH231532",
+    "t_name": "SALEEM CHAND SHAIKH"
+  },
+  {
+    "ts_code": "TS0740",
+    "veh_type": "Tractor",
+    "veh_no": "MH44D3176",
+    "t_name": "VISHNU RAVAN CHALAK"
+  },
+  {
+    "ts_code": "TS0741",
+    "veh_type": "Tractor",
+    "veh_no": "MH44S2838",
+    "t_name": "VISHNU RAVAN CHALAK"
+  },
+  {
+    "ts_code": "TS0742",
+    "veh_type": "Tractor",
+    "veh_no": "MH44S9443",
+    "t_name": "VISHNU RAVAN CHALAK"
+  },
+  {
+    "ts_code": "TS0743",
+    "veh_type": "Tractor",
+    "veh_no": "MH23T1740",
+    "t_name": "BABASAHEB TUKARAM TONDE"
+  },
+  {
+    "ts_code": "TS0744",
+    "veh_type": "Tractor",
+    "veh_no": "MH44D2745",
+    "t_name": "BABASAHEB TUKARAM TONDE"
+  },
+  {
+    "ts_code": "TS0745",
+    "veh_type": "Tractor",
+    "veh_no": "MH44S2809",
+    "t_name": "BABASAHEB TUKARAM TONDE"
+  },
+  {
+    "ts_code": "TS0746",
+    "veh_type": "Truck",
+    "veh_no": "MH42B7720",
+    "t_name": "VACHISHT LAXMAN PATULE"
+  },
+  {
+    "ts_code": "TS0747",
+    "veh_type": "Tractor",
+    "veh_no": "MH44D5480",
+    "t_name": "DHANRAJ NARAYAN MUNDE"
+  },
+  {
+    "ts_code": "TS0748",
+    "veh_type": "Tractor",
+    "veh_no": "MH44D1761",
+    "t_name": "DHANRAJ NARAYAN MUNDE"
+  },
+  {
+    "ts_code": "TS0749",
+    "veh_type": "Tractor",
+    "veh_no": "MH21D3090",
+    "t_name": "RAJESH VITTHAL LOKHANDE"
+  },
+  {
+    "ts_code": "TS0750",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TB5551",
+    "t_name": "SANGAMESH NAGAPPA KARAGOND"
+  },
+  {
+    "ts_code": "TS0751",
+    "veh_type": "Tractor",
+    "veh_no": "KA28TA9826",
+    "t_name": "NAGAPPA BASAPPA KARIGOND"
+  },
+  {
+    "ts_code": "TS0752",
+    "veh_type": "Tractor",
+    "veh_no": "KA28TA5257",
+    "t_name": "BASAVARAJ GIRIYAPPA JALAGERI"
+  },
+  {
+    "ts_code": "TS0753",
+    "veh_type": "Tractor",
+    "veh_no": "KA34T7812",
+    "t_name": "MANJUNATH AKHANDAPPA JUMMANNAVAR"
+  },
+  {
+    "ts_code": "TS0754",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TB9772",
+    "t_name": "MANJUNATH RAMANNA BISALADINNI"
+  },
+  {
+    "ts_code": "TS0755",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TC3930",
+    "t_name": "MANJUNATH RAMANNA BISALADINNI"
+  },
+  {
+    "ts_code": "TS0756",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TC3809",
+    "t_name": "GURAPPA SARIYAPPA SUNAGAD"
+  },
+  {
+    "ts_code": "TS0757",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TB9578",
+    "t_name": "GURAPPA SARIYAPPA SUNAGAD"
+  },
+  {
+    "ts_code": "TS0758",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TC7210",
+    "t_name": "GURAPPA SARIYAPPA SUNAGAD"
+  },
+  {
+    "ts_code": "TS0759",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TA0722",
+    "t_name": "HANAMANT KALLAPPA KARIGOND"
+  },
+  {
+    "ts_code": "TS0760",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TA1887",
+    "t_name": "MAIBUSAB ALLASAB KOTIKANNI"
+  },
+  {
+    "ts_code": "TS0761",
+    "veh_type": "Tractor",
+    "veh_no": "KA28TD1351",
+    "t_name": "SHRISHAIL HANAMANTA CHABBI"
+  },
+  {
+    "ts_code": "TS0762",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TC2385",
+    "t_name": "SHRISHAIL BASAPPA BAGALI"
+  },
+  {
+    "ts_code": "TS0763",
+    "veh_type": "Tractor",
+    "veh_no": "NP-0763",
+    "t_name": "SHRISHAIL BASAPPA BAGALI"
+  },
+  {
+    "ts_code": "TS0764",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TA3696",
+    "t_name": "MALLAPPA RANGAPPA AKKOJI"
+  },
+  {
+    "ts_code": "TS0765",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TC1167",
+    "t_name": "SHIVANAND SHANKRAPPA KARIGAR"
+  },
+  {
+    "ts_code": "TS0766",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TB9586",
+    "t_name": "SHIVANAND BHIMAPPA HALLUR"
+  },
+  {
+    "ts_code": "TS0767",
+    "veh_type": "Tractor",
+    "veh_no": "KA49T6032",
+    "t_name": "SHIVANAND BHIMAPPA HALLUR"
+  },
+  {
+    "ts_code": "TS0768",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TB7964",
+    "t_name": "PRAVEEN MURIGEPPA KORISHETTI"
+  },
+  {
+    "ts_code": "TS0769",
+    "veh_type": "Tractor",
+    "veh_no": "KA36TB4893",
+    "t_name": "PRAVEEN MURIGEPPA KORISHETTI"
+  },
+  {
+    "ts_code": "TS0770",
+    "veh_type": "Tractor",
+    "veh_no": "KA71T5723",
+    "t_name": "MANAPPA SHIVAPPA TUMBARAMATTI"
+  },
+  {
+    "ts_code": "TS0771",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TC1475",
+    "t_name": "SHANKRAPPA YALLAPPA PUJERI"
+  },
+  {
+    "ts_code": "TS0772",
+    "veh_type": "Tractor",
+    "veh_no": "KA28TF3649",
+    "t_name": "SANGAPPA HUCHCHAPPA GANIGER"
+  },
+  {
+    "ts_code": "TS0773",
+    "veh_type": "Tractor",
+    "veh_no": "KA23TB6441",
+    "t_name": "SHIVAPPA APPANNA KUMBAR"
+  },
+  {
+    "ts_code": "TS0774",
+    "veh_type": "Tractor",
+    "veh_no": "KA488550",
+    "t_name": "SHRISHAIL HANAMANTH VIRAPUR"
+  },
+  {
+    "ts_code": "TS0775",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TB7835",
+    "t_name": "PUNDLIKAPPA VITHAL WADAWANI"
+  },
+  {
+    "ts_code": "TS0776",
+    "veh_type": "Tractor",
+    "veh_no": "KA48TA6274",
+    "t_name": "BABU SHEKAPPA MADAR"
+  },
+  {
+    "ts_code": "TS0777",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TB7713",
+    "t_name": "TIMMANNA APPASHAPPA GADDI"
+  },
+  {
+    "ts_code": "TS0778",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TC1879",
+    "t_name": "PRAVEEN AMOGEPPA JALAPPANAVAR"
+  },
+  {
+    "ts_code": "TS0779",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TA7190",
+    "t_name": "PRAVEEN AMOGEPPA JALAPPANAVAR"
+  },
+  {
+    "ts_code": "TS0780",
+    "veh_type": "Tractor",
+    "veh_no": "NP-0780",
+    "t_name": "PRAVEEN AMOGEPPA JALAPPANAVAR"
+  },
+  {
+    "ts_code": "TS0781",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TA8939",
+    "t_name": "SADASHIV IRAPPA KALAVVAGOL"
+  },
+  {
+    "ts_code": "TS0782",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TC2198",
+    "t_name": "SADASHIV IRAPPA KALAVVAGOL"
+  },
+  {
+    "ts_code": "TS0783",
+    "veh_type": "Tractor",
+    "veh_no": "NP-0783",
+    "t_name": "SADASHIV IRAPPA KALAVVAGOL"
+  },
+  {
+    "ts_code": "TS0784",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TC0171",
+    "t_name": "IRANNA CHANDRAPPA KONAPPANAVR"
+  },
+  {
+    "ts_code": "TS0785",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TC2131",
+    "t_name": "ARJUN BHIMAPPA SANGALAD"
+  },
+  {
+    "ts_code": "TS0786",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TC1068",
+    "t_name": "TIPPANNA HAVALEPPA SARAVAD"
+  },
+  {
+    "ts_code": "TS0787",
+    "veh_type": "Tractor",
+    "veh_no": "KA69T2606",
+    "t_name": "SHANKAR YALLAPPA CHOURAD"
+  },
+  {
+    "ts_code": "TS0788",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TB8743",
+    "t_name": "IMAMASAB KHADARASAB KANDAGALL"
+  },
+  {
+    "ts_code": "TS0789",
+    "veh_type": "Tractor",
+    "veh_no": "KA36TD4778",
+    "t_name": "MAKTUMSAB HUSENSAB BAVAKHAN"
+  },
+  {
+    "ts_code": "TS0790",
+    "veh_type": "Tractor",
+    "veh_no": "KA37T7118",
+    "t_name": "BASAVARAJ YANKAPPA SULIKERI"
+  },
+  {
+    "ts_code": "TS0791",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TA0059",
+    "t_name": "BASAVARAJ YANKAPPA SULIKERI"
+  },
+  {
+    "ts_code": "TS0792",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TB8608",
+    "t_name": "BHIMANNA ARJUNAPPA MUTTALADINNI"
+  },
+  {
+    "ts_code": "TS0793",
+    "veh_type": "Tractor",
+    "veh_no": "KA36T6293",
+    "t_name": "CHANDRASHEKHAR CHANNABASAPPA HANDI"
+  },
+  {
+    "ts_code": "TS0794",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TC1131",
+    "t_name": "VITTAL JUMMANNA KURI"
+  },
+  {
+    "ts_code": "TS0795",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TB0987",
+    "t_name": "GANGAPPA RAMAPPA MADAR"
+  },
+  {
+    "ts_code": "TS0796",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TC5565",
+    "t_name": "HUSENSAB ALLISAB WALIKAR"
+  },
+  {
+    "ts_code": "TS0797",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TC814",
+    "t_name": "RAMESH HANAMANTHAPPA AMBIGER"
+  },
+  {
+    "ts_code": "TS0798",
+    "veh_type": "Tractor",
+    "veh_no": "KA28TD5042",
+    "t_name": "SAGAR SHEKHAPPA BURLI"
+  },
+  {
+    "ts_code": "TS0799",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TC2004",
+    "t_name": "DYAMANNA GIRIYAPPA HANAMAR"
+  },
+  {
+    "ts_code": "TS0800",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TA9884",
+    "t_name": "MAHANTESH BALACHANDRA AMBIGER"
+  },
+  {
+    "ts_code": "TS0801",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TB5787",
+    "t_name": "SHIVAPPA HULLAPPA KENGAR"
+  },
+  {
+    "ts_code": "TS0802",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TC5298",
+    "t_name": "VITTAL HANAMANT KELUR"
+  },
+  {
+    "ts_code": "TS0803",
+    "veh_type": "Tractor",
+    "veh_no": "KA37TC8709",
+    "t_name": "SHARANAPPA NARAYANAPPA LAMANI"
+  },
+  {
+    "ts_code": "TS0804",
+    "veh_type": "Tractor",
+    "veh_no": "KA37TC5210",
+    "t_name": "GYANAPPA MUDAKAPPA GOLLAR"
+  },
+  {
+    "ts_code": "TS0805",
+    "veh_type": "Tractor",
+    "veh_no": "KA37TC4253",
+    "t_name": "GYANAPPA MUDAKAPPA GOLLAR"
+  },
+  {
+    "ts_code": "TS0806",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TB7659",
+    "t_name": "VRUSHABENDRAYYA BASAYYA MUDATAGIMATH"
+  },
+  {
+    "ts_code": "TS0807",
+    "veh_type": "Tractor",
+    "veh_no": "KA37TC4102",
+    "t_name": "KUMAR NARAYANAPPA CHAVHANA"
+  },
+  {
+    "ts_code": "TS0808",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TC2752",
+    "t_name": "BASANAGOUDA VENKANAGOUDA GOUDARA"
+  },
+  {
+    "ts_code": "TS0809",
+    "veh_type": "Tractor",
+    "veh_no": "KA26TE9803",
+    "t_name": "PARASAPPA HANAMAPPA GOLLAR"
+  },
+  {
+    "ts_code": "TS0810",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TQ9562",
+    "t_name": "PARASAPPA HANAMAPPA GOLLAR"
+  },
+  {
+    "ts_code": "TS0811",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TC1293",
+    "t_name": "GOVINDA VITTAL RATHOD"
+  },
+  {
+    "ts_code": "TS0812",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TB5919",
+    "t_name": "MANJUNATH JANAPPA LAMANI"
+  },
+  {
+    "ts_code": "TS0813",
+    "veh_type": "Tractor",
+    "veh_no": "KA37B1662",
+    "t_name": "SHASHIDHAR LAKSHMANA RATHOD"
+  },
+  {
+    "ts_code": "TS0814",
+    "veh_type": "Tractor",
+    "veh_no": "KA71T7473",
+    "t_name": "SHASHIDHAR LAKSHMANA RATHOD"
+  },
+  {
+    "ts_code": "TS0815",
+    "veh_type": "Tractor",
+    "veh_no": "KA36TC5042",
+    "t_name": "KANAKAPPA S/O HOSARAMAPPA"
+  },
+  {
+    "ts_code": "TS0816",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TA3932",
+    "t_name": "SHIVAPPA HANAMAPPA MOKHASHI"
+  },
+  {
+    "ts_code": "TS0817",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TB0033",
+    "t_name": "SURESH TIPPANNA KOLLI"
+  },
+  {
+    "ts_code": "TS0818",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TC1040",
+    "t_name": "LAKSHMANA RAMAPPA GHATNUR"
+  },
+  {
+    "ts_code": "TS0819",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TB5365",
+    "t_name": "SURESH FAKEERAPPA BANDAKERI"
+  },
+  {
+    "ts_code": "TS0820",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TC5842",
+    "t_name": "HANAMANT BHIMAPPA HOOLI"
+  },
+  {
+    "ts_code": "TS0821",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TB9124",
+    "t_name": "LAXMANNA DYAMAPPA BILLAR"
+  },
+  {
+    "ts_code": "TS0822",
+    "veh_type": "Tractor",
+    "veh_no": "KA25TA8922",
+    "t_name": "BASAPPA VENKAPPA ARALIKATTI"
+  },
+  {
+    "ts_code": "TS0823",
+    "veh_type": "Tractor",
+    "veh_no": "KA28TD8085",
+    "t_name": "CHANDRASHEKHAR RAMAPPA MULIMANI"
+  },
+  {
+    "ts_code": "TS0824",
+    "veh_type": "Tractor",
+    "veh_no": "KA28TE4122",
+    "t_name": "YALLAPPA MARIYAPPA VIJAYKAR"
+  },
+  {
+    "ts_code": "TS0825",
+    "veh_type": "Tractor",
+    "veh_no": "KA28TE0762",
+    "t_name": "PAVADEPPA SIDDAPPA WALIKAR"
+  },
+  {
+    "ts_code": "TS0826",
+    "veh_type": "Tractor",
+    "veh_no": "KA28TF9042",
+    "t_name": "PAVADEPPA SIDDAPPA WALIKAR"
+  },
+  {
+    "ts_code": "TS0827",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TC5213",
+    "t_name": "SHIVAYYA VEERABHADRAYYA VASTHRAD"
+  },
+  {
+    "ts_code": "TS0828",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TC4634",
+    "t_name": "ANDANAYYA RACHAYYA HIREMATH"
+  },
+  {
+    "ts_code": "TS0829",
+    "veh_type": "Tractor",
+    "veh_no": "KA28TD2018",
+    "t_name": "SANGAMMA MUDDAPPA DADDI"
+  },
+  {
+    "ts_code": "TS0830",
+    "veh_type": "Tractor",
+    "veh_no": "NP0830",
+    "t_name": "HANUMAGOUDA RAMANAGOUDA PATIL"
+  },
+  {
+    "ts_code": "TS0831",
+    "veh_type": "Tractor",
+    "veh_no": "NP0831",
+    "t_name": "SANGAMMA MUDDAPPA DADDI"
+  },
+  {
+    "ts_code": "TS0832",
+    "veh_type": "Tractor",
+    "veh_no": "KA28TD4057",
+    "t_name": "PRAKASH BASAPPA TIMMAPUR"
+  },
+  {
+    "ts_code": "TS0833",
+    "veh_type": "Tractor",
+    "veh_no": "KA28TD6740",
+    "t_name": "PRAKASH BASAPPA TIMMAPUR"
+  },
+  {
+    "ts_code": "TS0834",
+    "veh_type": "Tractor",
+    "veh_no": "KA28TF5181",
+    "t_name": "ANAND SIDDAPPA DADDI"
+  },
+  {
+    "ts_code": "TS0835",
+    "veh_type": "Tractor",
+    "veh_no": "KA28TE6599",
+    "t_name": "JYOTHEPPA NINGAPPA DADDI"
+  },
+  {
+    "ts_code": "TS0836",
+    "veh_type": "Tractor",
+    "veh_no": "KA28TD4698",
+    "t_name": "MANJUNATH YALAGURADAPPA GOUDAR"
+  },
+  {
+    "ts_code": "TS0837",
+    "veh_type": "Tractor",
+    "veh_no": "KA33TB6861",
+    "t_name": "MANJUNATH YALAGURADAPPA GOUDAR"
+  },
+  {
+    "ts_code": "TS0838",
+    "veh_type": "Tractor",
+    "veh_no": "KA33TB6862",
+    "t_name": "MANJUNATH YALAGURADAPPA GOUDAR"
+  },
+  {
+    "ts_code": "TS0839",
+    "veh_type": "Tractor",
+    "veh_no": "KA28TD7269",
+    "t_name": "BASAVARAJ NILAPPA BOLI"
+  },
+  {
+    "ts_code": "TS0840",
+    "veh_type": "Tractor",
+    "veh_no": "KA28TF2955",
+    "t_name": "BASAVARAJ NILAPPA BOLI"
+  },
+  {
+    "ts_code": "TS0841",
+    "veh_type": "Tractor",
+    "veh_no": "KA28TD8234",
+    "t_name": "VEERUPAXAPPA MALLAPPA GURIKAR"
+  },
+  {
+    "ts_code": "TS0842",
+    "veh_type": "Tractor",
+    "veh_no": "KA28TD7126",
+    "t_name": "REVANASIDDA RAYAPPA GURIKAR"
+  },
+  {
+    "ts_code": "TS0843",
+    "veh_type": "Tractor",
+    "veh_no": "KA28TD1450",
+    "t_name": "MANJUNATH SHARANAPPA SANKANAL"
+  },
+  {
+    "ts_code": "TS0844",
+    "veh_type": "Tractor",
+    "veh_no": "NP0844",
+    "t_name": "BHAGYASHRI JYOTHEPPA DADDI"
+  },
+  {
+    "ts_code": "TS0845",
+    "veh_type": "Tractor",
+    "veh_no": "KA28TD7123",
+    "t_name": "SHRISAIL HANAMANTH MOKASHI"
+  },
+  {
+    "ts_code": "TS0846",
+    "veh_type": "Tractor",
+    "veh_no": "KA28TE4293",
+    "t_name": "SHRISAIL HANAMANTH MOKASHI"
+  },
+  {
+    "ts_code": "TS0847",
+    "veh_type": "Tractor",
+    "veh_no": "KA28TF9034",
+    "t_name": "BEEMANAGOUD BASANAGOWDA GOUDAR"
+  },
+  {
+    "ts_code": "TS0848",
+    "veh_type": "Tractor",
+    "veh_no": "KA28TE7708",
+    "t_name": "HANAMANTHA SAYABANNA MALAGONDA"
+  },
+  {
+    "ts_code": "TS0849",
+    "veh_type": "Tractor",
+    "veh_no": "KA28TD7113",
+    "t_name": "KUTUBU MOULASAB CHAPPARABAND"
+  },
+  {
+    "ts_code": "TS0850",
+    "veh_type": "Tractor",
+    "veh_no": "KA37PC5348",
+    "t_name": "PRAKASH HANAMANT BILAGI"
+  },
+  {
+    "ts_code": "TS0851",
+    "veh_type": "Tractor",
+    "veh_no": "KA28TC9070",
+    "t_name": "PRAKASH HANAMANT BILAGI"
+  },
+  {
+    "ts_code": "TS0852",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TC2232",
+    "t_name": "LAXMAN BASAPPA HUNASHYAL"
+  },
+  {
+    "ts_code": "TS0853",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TC5426",
+    "t_name": "YALLAPPA SIDDAPPA WALIKAR"
+  },
+  {
+    "ts_code": "TS0854",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TC7328",
+    "t_name": "YALLAPPA SIDDAPPA WALIKAR"
+  },
+  {
+    "ts_code": "TS0855",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TC1720",
+    "t_name": "MELAPPA HANAMAPPA METI"
+  },
+  {
+    "ts_code": "TS0856",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TC3646",
+    "t_name": "MELAPPA HANAMAPPA METI"
+  },
+  {
+    "ts_code": "TS0857",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TC6821",
+    "t_name": "RAMANNA LAXMAN NAYAK"
+  },
+  {
+    "ts_code": "TS0858",
+    "veh_type": "Tractor",
+    "veh_no": "KA28TD1709",
+    "t_name": "SOMASHIV HANAMAPPA KOTI"
+  },
+  {
+    "ts_code": "TS0859",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TB9210",
+    "t_name": "HULIGEPPA SHIVAPPA BHAJANTRI"
+  },
+  {
+    "ts_code": "TS0860",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TB9437",
+    "t_name": "HANAMAPPA SIDDAPPA METI"
+  },
+  {
+    "ts_code": "TS0861",
+    "veh_type": "Tractor",
+    "veh_no": "NP0861",
+    "t_name": "HANAMANT ASHOK METI"
+  },
+  {
+    "ts_code": "TS0862",
+    "veh_type": "Tractor",
+    "veh_no": "NP0862",
+    "t_name": "ARJUN REVAPPA CHAVHAN"
+  },
+  {
+    "ts_code": "TS0863",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TC2953",
+    "t_name": "GOPAL LAKKAPPA KUNCHANUR"
+  },
+  {
+    "ts_code": "TS0864",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TC6455",
+    "t_name": "MALLAPPA SABANNA KUDAGI"
+  },
+  {
+    "ts_code": "TS0865",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TB2548",
+    "t_name": "RAVUTAPPA SHIVAPPA POOJANNAVAR"
+  },
+  {
+    "ts_code": "TS0866",
+    "veh_type": "Tractor",
+    "veh_no": "NP0866",
+    "t_name": "RAVUTAPPA SHIVAPPA POOJANNAVAR"
+  },
+  {
+    "ts_code": "TS0867",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TC2501",
+    "t_name": "VIRUPAKSHAPPA BASAPPA HUGGI"
+  },
+  {
+    "ts_code": "TS0868",
+    "veh_type": "Tractor",
+    "veh_no": "KA28TE5437",
+    "t_name": "PARASURAM MAHANTESH NIGARI"
+  },
+  {
+    "ts_code": "TS0869",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TC7098",
+    "t_name": "HANAMANTH GADDEPPA CHAVADAKI"
+  },
+  {
+    "ts_code": "TS0870",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TC4566",
+    "t_name": "NIJAPPA SABANNA NAGARAL"
+  },
+  {
+    "ts_code": "TS0871",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TB9936",
+    "t_name": "NIJAPPA SABANNA NAGARAL"
+  },
+  {
+    "ts_code": "TS0872",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TB3017",
+    "t_name": "BASHASAB BANDAGISAB NADAF"
+  },
+  {
+    "ts_code": "TS0873",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TC2089",
+    "t_name": "BASHASAB BANDAGISAB NADAF"
+  },
+  {
+    "ts_code": "TS0874",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TC3444",
+    "t_name": "RAGHAVENDRA SHANKRAPPA MELLIGERI"
+  },
+  {
+    "ts_code": "TS0875",
+    "veh_type": "Tractor",
+    "veh_no": "KA28TC9183",
+    "t_name": "LADAPATEL NABISAB HADAGALI"
+  },
+  {
+    "ts_code": "TS0876",
+    "veh_type": "Tractor",
+    "veh_no": "KA28TF3293",
+    "t_name": "SHIVANAND YAMANAPPA DADDI"
+  },
+  {
+    "ts_code": "TS0877",
+    "veh_type": "Tractor",
+    "veh_no": "KA28TD9480",
+    "t_name": "SHIVANAND YAMANAPPA DADDI"
+  },
+  {
+    "ts_code": "TS0878",
+    "veh_type": "Tractor",
+    "veh_no": "KA28TC8689",
+    "t_name": "YAMANAPPA SHIVAPPA DADDI"
+  },
+  {
+    "ts_code": "TS0879",
+    "veh_type": "Tractor",
+    "veh_no": "KA28TC8695",
+    "t_name": "YAMANAPPA SHIVAPPA DADDI"
+  },
+  {
+    "ts_code": "TS0880",
+    "veh_type": "Tractor",
+    "veh_no": "KA56T0994",
+    "t_name": "SANGAPPA HANAMAPPA NADUVINAMANI"
+  },
+  {
+    "ts_code": "TS0881",
+    "veh_type": "Power Cart",
+    "veh_no": "KA29TC4931",
+    "t_name": "LAKKAPPA SHIVALINGAPPA GOUDAR"
+  },
+  {
+    "ts_code": "TS0882",
+    "veh_type": "Power Cart",
+    "veh_no": "KA29TB0894",
+    "t_name": "VITHTHAL BHIMAPPA NARAGUND"
+  },
+  {
+    "ts_code": "TS0883",
+    "veh_type": "Tractor-HM",
+    "veh_no": "NP-0883",
+    "t_name": "NINGANAGOUDA RANGANAGOUDA KOTIKALL"
+  },
+  {
+    "ts_code": "TS0884",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA29TC4261",
+    "t_name": "SURESH HANUMAPPA GULAGANJI"
+  },
+  {
+    "ts_code": "TS0885",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA28TG0953",
+    "t_name": "MAHESH SHRISHAIL MOSALAGI"
+  },
+  {
+    "ts_code": "TS0886",
+    "veh_type": "Tractor",
+    "veh_no": "KA36TD2649",
+    "t_name": "MALLAPPA S/O HANUMAPPA"
+  },
+  {
+    "ts_code": "TS0887",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA29TC7720",
+    "t_name": "NILAMMA BIRAPPA KASLIMATI"
+  },
+  {
+    "ts_code": "TS0892",
+    "veh_type": "Truck",
+    "veh_no": "MH22B7222",
+    "t_name": "UMAKANT BABASAHEB NAGARGOJI"
+  },
+  {
+    "ts_code": "TS0893",
+    "veh_type": "Tractor",
+    "veh_no": "MH21AD5507",
+    "t_name": "SANTOSH RAMRAO SURVASE"
+  },
+  {
+    "ts_code": "TS0894",
+    "veh_type": "Tractor",
+    "veh_no": "MH21BF5621",
+    "t_name": "SATISH BABURAO MALI"
+  },
+  {
+    "ts_code": "TS0895",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA29TC1118",
+    "t_name": "KARIYAPPA YAMANAPPA SHIRUR"
+  },
+  {
+    "ts_code": "TS0896",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA28TC7866",
+    "t_name": "RAMESH MUDAKAPPA GHORPADE"
+  },
+  {
+    "ts_code": "TS0897",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA29TB9021",
+    "t_name": "SANGAPPA VEERABASAPPA ANGADI"
+  },
+  {
+    "ts_code": "TS0898",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA29TC6155",
+    "t_name": "YAMANAPPA ALLAPPA SAVANUR"
+  },
+  {
+    "ts_code": "TS0899",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA29TB9337",
+    "t_name": "NILAPPA NILAGIRIYAPPA NERAKI"
+  },
+  {
+    "ts_code": "TS0900",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA29TC0172",
+    "t_name": "DYAMANNA HANAMAPPA BINGI"
+  },
+  {
+    "ts_code": "TS0901",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA29TC7739",
+    "t_name": "SANTOSH SIDDAPPA KURI"
+  },
+  {
+    "ts_code": "TS0902",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA29TC3736",
+    "t_name": "JANAKAPPA SANGAPPA KATAGERI"
+  },
+  {
+    "ts_code": "TS0903",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA29TC7096",
+    "t_name": "JANAKAPPA SANGAPPA KATAGERI"
+  },
+  {
+    "ts_code": "TS0904",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA29TC3776",
+    "t_name": "SIDDAPPA YAMANAPPA KURI (SHIRUR)"
+  },
+  {
+    "ts_code": "TS0905",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA29TC1628",
+    "t_name": "ANIL SIDDAPPA BILAGI"
+  },
+  {
+    "ts_code": "TS0906",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA29TB9504",
+    "t_name": "RAMANAGOUD SHIVANAGOUDA PATIL"
+  },
+  {
+    "ts_code": "TS0907",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA49TA7235",
+    "t_name": "CHETAN BASAPPA MADARKHANDI"
+  },
+  {
+    "ts_code": "TS0908",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA29TC7086",
+    "t_name": "HALLAPPA YAMANAPPA SHIRUR"
+  },
+  {
+    "ts_code": "TS0909",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA29TA7088",
+    "t_name": "NEELAPPA SIDDALINGAPPA APPANNAVAR"
+  },
+  {
+    "ts_code": "TS0910",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA56T1643",
+    "t_name": "ISMAIL KASEEMSAB BAGEWADI"
+  },
+  {
+    "ts_code": "TS0911",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA29TC5860",
+    "t_name": "GOUDAPPA BHIMAPPA MELDAPUR"
+  },
+  {
+    "ts_code": "TS0912",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA28TE0239",
+    "t_name": "BHIMANNA SANGAPPA KASHINAKUNTI"
+  },
+  {
+    "ts_code": "TS0913",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA28TF6373",
+    "t_name": "SOMANAGOUDA BHEEMANAGOWDA MYAGERI"
+  },
+  {
+    "ts_code": "TS0914",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA28TE9300",
+    "t_name": "SHRISHAIL MALLAKAPPA BABALESHWAR"
+  },
+  {
+    "ts_code": "TS0915",
+    "veh_type": "Truck-HM",
+    "veh_no": "KA489669",
+    "t_name": "PARASHURAM KARIYAPPA DADDINAVAR"
+  },
+  {
+    "ts_code": "TS0916",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA28TF1960",
+    "t_name": "SALIMA KASHIMASAB CHAPPARABAND"
+  },
+  {
+    "ts_code": "TS0917",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA29TC0910",
+    "t_name": "YALLAPPA MALLAPPA MUTTANNAVAR"
+  },
+  {
+    "ts_code": "TS0918",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA28TF8389",
+    "t_name": "MAHESH SHRISHAIL MOSALAGI"
+  },
+  {
+    "ts_code": "TS0920",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA29TC7326",
+    "t_name": "PRAVEEN SANGANABASAPPA DONI"
+  },
+  {
+    "ts_code": "TS0921",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA48TB5527",
+    "t_name": "KRISHNAPPAGOWADA VENKANNAGOWD PATIL"
+  },
+  {
+    "ts_code": "TS0922",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA29TC7368",
+    "t_name": "BHEEMASHANKAR SATYAPPA HIREDYAVAPPANAVAR"
+  },
+  {
+    "ts_code": "TS0923",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA29TC6156",
+    "t_name": "TIMMAPPA RANGAPPA KATAGERI"
+  },
+  {
+    "ts_code": "TS0924",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA29TC2763",
+    "t_name": "SHIVANAND BALADANDAPPA JAGGAL"
+  },
+  {
+    "ts_code": "TS0925",
+    "veh_type": "Tractor",
+    "veh_no": "KA29T6507",
+    "t_name": "RAMANNA MALLAPPA KONNUR"
+  },
+  {
+    "ts_code": "TS0926",
+    "veh_type": "Tractor",
+    "veh_no": "KA28TE3694",
+    "t_name": "CHIDANAND BHIRAPPA PUJERI"
+  },
+  {
+    "ts_code": "TS0927",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TB3132",
+    "t_name": "TIPPANNA HANAMANTHAPPA ACHANUR"
+  },
+  {
+    "ts_code": "TS0928",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TC0066",
+    "t_name": "BASAVARAJ RAMAPPA AMBIGER"
+  },
+  {
+    "ts_code": "TS0929",
+    "veh_type": "Tractor",
+    "veh_no": "KA37T6977",
+    "t_name": "RAKESH MAHADEV BARAKADE"
+  },
+  {
+    "ts_code": "TS0930",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TA7382",
+    "t_name": "RAVI BASAPPA UPPAR"
+  },
+  {
+    "ts_code": "TS0931",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TC6434",
+    "t_name": "BASAVARAJ BHEEMAPPA KURITELI"
+  },
+  {
+    "ts_code": "TS0932",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TB7236",
+    "t_name": "SIDDAPPA SHANKREPA HARADALLI"
+  },
+  {
+    "ts_code": "TS0933",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TC2944",
+    "t_name": "SANGAPPA VEERABASAPPA ANGADI"
+  },
+  {
+    "ts_code": "TS0934",
+    "veh_type": "Tractor",
+    "veh_no": "KA63T3305",
+    "t_name": "VENKATESH RAMAPPA TIMMAPUR"
+  },
+  {
+    "ts_code": "TS0935",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TB7194",
+    "t_name": "SANGAPPA RAMAPPA TALAWAR"
+  },
+  {
+    "ts_code": "TS0936",
+    "veh_type": "Tractor",
+    "veh_no": "KA28TA8489",
+    "t_name": "SIDDARAM MAHADEVA LONI"
+  },
+  {
+    "ts_code": "TS0937",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TB0455",
+    "t_name": "LALASAB RAHIMANSAB MAKANADAR"
+  },
+  {
+    "ts_code": "TS0938",
+    "veh_type": "Tractor",
+    "veh_no": "KA28TB8535",
+    "t_name": "BANGAREPPA SHENKRAPPA VANDAL"
+  },
+  {
+    "ts_code": "TS0939",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TC5564",
+    "t_name": "BHIMANNA HANAMAPPA KENGAR"
+  },
+  {
+    "ts_code": "TS0940",
+    "veh_type": "Tractor",
+    "veh_no": "KA48TB2374",
+    "t_name": "DUNDAPPA SHREEKANT ARAKERI"
+  },
+  {
+    "ts_code": "TS0941",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TC7696",
+    "t_name": "MAHANTESH HANAMANTH KAMA"
+  },
+  {
+    "ts_code": "TS0942",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TA9492",
+    "t_name": "HANAMAPPA LAKSHMAPPA PUJERI"
+  },
+  {
+    "ts_code": "TS0943",
+    "veh_type": "Tractor",
+    "veh_no": "KA48T6802",
+    "t_name": "VENKANGOUD HANAMANTAGOUD PARCHANAGOUDAR"
+  },
+  {
+    "ts_code": "TS0944",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TA3905",
+    "t_name": "LAKSHMAPPA BASAPPA PUJAR"
+  },
+  {
+    "ts_code": "TS0945",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TC3342",
+    "t_name": "VITTAL RANGAPPA HULAGERI"
+  },
+  {
+    "ts_code": "TS0946",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TC1063",
+    "t_name": "SHREESHAIL MALLAPPA JOGARADDI"
+  },
+  {
+    "ts_code": "TS0947",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TB3615",
+    "t_name": "BHIMANNA BASAPPA NIGARI"
+  },
+  {
+    "ts_code": "TS0948",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TB8433",
+    "t_name": "SHIVAPPA HONNAPPA CHOUDAPUR"
+  },
+  {
+    "ts_code": "TS0949",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TA7852",
+    "t_name": "RAMESH KARIYAPPA JAMBALADINNI"
+  },
+  {
+    "ts_code": "TS0950",
+    "veh_type": "Power Cart",
+    "veh_no": "KA28TE4525",
+    "t_name": "ASIF RAMAJANASAB MUDDEBIHAL"
+  },
+  {
+    "ts_code": "TS0951",
+    "veh_type": "Power Cart",
+    "veh_no": "KA48TB5155",
+    "t_name": "SHIVANAGOUDA YAMANAPPGOUD PATIL"
+  },
+  {
+    "ts_code": "TS0952",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TA0776",
+    "t_name": "MANJUNATH LAKKAPPA BENAL"
+  },
+  {
+    "ts_code": "TS0953",
+    "veh_type": "Tractor",
+    "veh_no": "KA28TF3183",
+    "t_name": "RAMANNA YALAGURADAPPA PUJARI"
+  },
+  {
+    "ts_code": "TS0954",
+    "veh_type": "Tractor",
+    "veh_no": "KA28TF0512",
+    "t_name": "MADURAYA KENCHANAGOUDA PATIL"
+  },
+  {
+    "ts_code": "TS0955",
+    "veh_type": "Tractor",
+    "veh_no": "KA28TC9604",
+    "t_name": "NINGAPPA DANDAPPA WALIKAR"
+  },
+  {
+    "ts_code": "TS0956",
+    "veh_type": "Tractor",
+    "veh_no": "KA28TG0123",
+    "t_name": "SOMAPPA BHIMAPPA GANGUR"
+  },
+  {
+    "ts_code": "TS0957",
+    "veh_type": "Tractor",
+    "veh_no": "KA28TF9306",
+    "t_name": "NEELAPPA SHRISHAILA METI"
+  },
+  {
+    "ts_code": "TS0958",
+    "veh_type": "Tractor",
+    "veh_no": "KA28TF9305",
+    "t_name": "NEELAPPA SHRISHAILA METI"
+  },
+  {
+    "ts_code": "TS0959",
+    "veh_type": "Tractor",
+    "veh_no": "KA28TE7706",
+    "t_name": "SIDDAPPA MALAPPA GURIKAR"
+  },
+  {
+    "ts_code": "TS0961",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA29TB9957",
+    "t_name": "SHIVALINGAPPA MALLAPPA MALLADAD"
+  },
+  {
+    "ts_code": "TS0962",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA29TC1166",
+    "t_name": "DYAMAPPA SIDDAPPA MALLADAD"
+  },
+  {
+    "ts_code": "TS0963",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA29TB8382",
+    "t_name": "HANAMAPPA RANGAPPA GOUDAR"
+  },
+  {
+    "ts_code": "TS0964",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA29TC6226",
+    "t_name": "BHIMAPPA JUMRAPPA GANJIHAL"
+  },
+  {
+    "ts_code": "TS0965",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA28TB4783",
+    "t_name": "MANJUNATH DUNDAPPA PATIL"
+  },
+  {
+    "ts_code": "TS0966",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA29TC5788",
+    "t_name": "SIDDAPPA NILAGERAPPA NERAKI"
+  },
+  {
+    "ts_code": "TS0967",
+    "veh_type": "Power Cart",
+    "veh_no": "12345",
+    "t_name": "MALLAPPA MUDAKAPPA ADIN"
+  },
+  {
+    "ts_code": "TS0968",
+    "veh_type": "Tractor",
+    "veh_no": "KA48TB6909",
+    "t_name": "VENKAPPA HANAMAPPA METAGUDDA"
+  },
+  {
+    "ts_code": "TS0969",
+    "veh_type": "Tractor",
+    "veh_no": "MH44D1385",
+    "t_name": "KIRAN SUBHASH ANDHARE"
+  },
+  {
+    "ts_code": "TS0971",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA28TE9336",
+    "t_name": "VIJAY BASAPPA KOTIKALL"
+  },
+  {
+    "ts_code": "TS0972",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA29TC2033",
+    "t_name": "RAVINDRA BASANAGOUDA PATIL"
+  },
+  {
+    "ts_code": "TS0973",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA32TA9701",
+    "t_name": "RAMESH BASAPPA KOTIKALLA"
+  },
+  {
+    "ts_code": "TS0974",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA29C2854",
+    "t_name": "SANGANNA BALAPPA NIDONI"
+  },
+  {
+    "ts_code": "TS0976",
+    "veh_type": "Tractor-HM",
+    "veh_no": "NP0976",
+    "t_name": "YAMANAPPA TIPPANNA NEKKARAGUNDI"
+  },
+  {
+    "ts_code": "TS0977",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA49T4541",
+    "t_name": "YAMANAPPA TIPPANNA NEKKARAGUNDI"
+  },
+  {
+    "ts_code": "TS0978",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA29TC7050",
+    "t_name": "HANAMANTRAY YALAGURDAPPA MANNIKERI"
+  },
+  {
+    "ts_code": "TS0979",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA28TF6309",
+    "t_name": "SHEKHARAPPA SHIVAPPA JADHAV"
+  },
+  {
+    "ts_code": "TS0980",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA29TC8173",
+    "t_name": "MANJUNATH MALLAPPA HADIMANI"
+  },
+  {
+    "ts_code": "TS0981",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA29TC7643",
+    "t_name": "SHIVAPPA RAMAPPA KELUR"
+  },
+  {
+    "ts_code": "TS0982",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA29TC2320",
+    "t_name": "RAMACHANDRAPPA AYYAPPA KOLAMALI"
+  },
+  {
+    "ts_code": "TS0983",
+    "veh_type": "Tractor",
+    "veh_no": "KA56T2550",
+    "t_name": "HANAMANTH VENKAPPA SONNAD"
+  },
+  {
+    "ts_code": "TS0985",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA48N4943",
+    "t_name": "SURESH KAMAPPA SORAGANVI"
+  },
+  {
+    "ts_code": "TS0986",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA24TA3433",
+    "t_name": "HANAMANT KANAKAPPA LINGADAL"
+  },
+  {
+    "ts_code": "TS0987",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA29TA1383",
+    "t_name": "PUNDALIK PANDAPPA KOLUR"
+  },
+  {
+    "ts_code": "TS0988",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA48TB4310",
+    "t_name": "BASAVARAJ SURESH BIRADAR"
+  },
+  {
+    "ts_code": "TS0989",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA48TB7600",
+    "t_name": "BHIMAPPA VITTAL KOLUR"
+  },
+  {
+    "ts_code": "TS0990",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA48TA8820",
+    "t_name": "MALLAPPA ADIVEPPA JAMABAGI"
+  },
+  {
+    "ts_code": "TS0991",
+    "veh_type": "Tractor",
+    "veh_no": "KA28TF6129",
+    "t_name": "SHARANAPPA TIPPANNA BAILKUR"
+  },
+  {
+    "ts_code": "TS0992",
+    "veh_type": "Tractor",
+    "veh_no": "KA40B1635",
+    "t_name": "SHARANAPPA TIPPANNA BAILKUR"
+  },
+  {
+    "ts_code": "TS0993",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TC5870",
+    "t_name": "MALLESH REVAPPA LAMANI"
+  },
+  {
+    "ts_code": "TS0994",
+    "veh_type": "Tractor",
+    "veh_no": "KA36T5680",
+    "t_name": "GYANAPPAGOUD LAKKANAGOUD PATIL"
+  },
+  {
+    "ts_code": "TS0995",
+    "veh_type": "Tractor",
+    "veh_no": "KA28TA6591",
+    "t_name": "SIDDAPPA SANGAPPA KODEKAL"
+  },
+  {
+    "ts_code": "TS0997",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA28D4614",
+    "t_name": "RAJAKUMAR VITTAL MABRUKAR"
+  },
+  {
+    "ts_code": "TS0998",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA23TC9811",
+    "t_name": "BHAGAPPA GIRIMALLAPPA JAMAKHANDI"
+  },
+  {
+    "ts_code": "TS0999",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA28TC1234",
+    "t_name": "SHIVARAJAKUMAR VITTAL MABRUKAR"
+  },
+  {
+    "ts_code": "TS1000",
+    "veh_type": "Truck-HM",
+    "veh_no": "KA28A7831",
+    "t_name": "SHIVARAJAKUMAR VITTAL MABRUKAR"
+  },
+  {
+    "ts_code": "TS1001",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA29TB4548",
+    "t_name": "VITTAL MALLAPPA MABRUKAR"
+  },
+  {
+    "ts_code": "TS1002",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA38T6059",
+    "t_name": "JETTEPPA VITTAL MABRUKAR"
+  },
+  {
+    "ts_code": "TS1003",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA28TF9175",
+    "t_name": "SHRISHAIL RAMANNA PUJARI"
+  },
+  {
+    "ts_code": "TS1004",
+    "veh_type": "Power Cart",
+    "veh_no": "MH23B7746",
+    "t_name": "ARIHANT PRAKASH RATHOD"
+  },
+  {
+    "ts_code": "TS1005",
+    "veh_type": "Power Cart",
+    "veh_no": "MH26V7520",
+    "t_name": "ARIHANT PRAKASH RATHOD"
+  },
+  {
+    "ts_code": "TS1006",
+    "veh_type": "Tractor",
+    "veh_no": "KA28TG4546",
+    "t_name": "BHIMANNA BASAPPA SALAVADAGI"
+  },
+  {
+    "ts_code": "TS1007",
+    "veh_type": "Tractor",
+    "veh_no": "KA28TG1299",
+    "t_name": "RAJU APPANNA KALE"
+  },
+  {
+    "ts_code": "TS1008",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TB9996",
+    "t_name": "TIPPANAGOUDA MUTTANAGOUDA PATIL"
+  },
+  {
+    "ts_code": "TS1009",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TC5299",
+    "t_name": "BASAVARAJ IRAPPA TUMBARAMATTI"
+  },
+  {
+    "ts_code": "TS1010",
+    "veh_type": "Power Cart",
+    "veh_no": "MH21BF3293",
+    "t_name": "BALASAHEB NAMDEV JADHAVAR"
+  },
+  {
+    "ts_code": "TS1011",
+    "veh_type": "Power Cart",
+    "veh_no": "MH44D4478",
+    "t_name": "UMAKANT BABASAHEB NAGARGOJI"
+  },
+  {
+    "ts_code": "TS1013",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA28TF0384",
+    "t_name": "RENUKA YAMANAPPA MADAPUR"
+  },
+  {
+    "ts_code": "TS1014",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA69T5121",
+    "t_name": "TUKKAPPA SABU TUNGAL"
+  },
+  {
+    "ts_code": "TS1015",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA23TD1660",
+    "t_name": "SADASHIV SHIDDAPPA BABALADI"
+  },
+  {
+    "ts_code": "TS1016",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA28TF2369",
+    "t_name": "SAYABANNA RAMANNA BHOVI"
+  },
+  {
+    "ts_code": "TS1017",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA23TD7649",
+    "t_name": "RAJU NINGAPPA GARUD"
+  },
+  {
+    "ts_code": "TS1018",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA23TB0038",
+    "t_name": "RAFIK DADASAB PATHAN"
+  },
+  {
+    "ts_code": "TS1019",
+    "veh_type": "Truck-HM",
+    "veh_no": "KA28AA4058",
+    "t_name": "BASAVARAJ DAYANAND BALAGANUR"
+  },
+  {
+    "ts_code": "TS1020",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA29TC0437",
+    "t_name": "LAXMAN YAMANAPPA MULLUR"
+  },
+  {
+    "ts_code": "TS1021",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TC0067",
+    "t_name": "HANUMAPPA TIRAKAPPA AMBIGER"
+  },
+  {
+    "ts_code": "TS1022",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA28TF9649",
+    "t_name": "VIJAYAKUMAR MALLAPPA ASANGI"
+  },
+  {
+    "ts_code": "TS1024",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA29TB2976",
+    "t_name": "YALLAPPA BHIMAPPA GOBBARAGUMPI"
+  },
+  {
+    "ts_code": "TS1025",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA69T4289",
+    "t_name": "BHIMARAY VITTAL KAMBALLI"
+  },
+  {
+    "ts_code": "TS1026",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA24TA4089",
+    "t_name": "REVANASIDDAPPA HANAMANT BASARAGI"
+  },
+  {
+    "ts_code": "TS1027",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA48TB1159",
+    "t_name": "SHRIMANT BASAPPA BHORANATTI"
+  },
+  {
+    "ts_code": "TS1028",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA69T4407",
+    "t_name": "SIDDAPPA MALLAPPA KURI"
+  },
+  {
+    "ts_code": "TS1029",
+    "veh_type": "Tractor-HM",
+    "veh_no": "TA69T4976",
+    "t_name": "MAHANTESH SOMAPPA SHIRAGUMPI"
+  },
+  {
+    "ts_code": "TS1030",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA28TE3746",
+    "t_name": "VIKAS BIRAPPA GANI"
+  },
+  {
+    "ts_code": "TS1032",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA28TE7653",
+    "t_name": "PRAKASH KHEMU RATHOD"
+  },
+  {
+    "ts_code": "TS1033",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA28TD4683",
+    "t_name": "SANTOSH SIDAGONDAPPA NADA"
+  },
+  {
+    "ts_code": "TS1034",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA28TF0787",
+    "t_name": "RAYAGONDA SIDDAGONDA DODDI"
+  },
+  {
+    "ts_code": "TS1035",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA29TA9950",
+    "t_name": "BALAPPA NINGAPPA TADALAGI"
+  },
+  {
+    "ts_code": "TS1036",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA28TG1177",
+    "t_name": "IRAGANTAPPA CHANABASAPPA TOTAD"
+  },
+  {
+    "ts_code": "TS1037",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA28TF7341",
+    "t_name": "LAYAVVA SANGAPPA CHAUGULE"
+  },
+  {
+    "ts_code": "TS1038",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA23TA0811",
+    "t_name": "SIDDAPPA JATTEPPA HUNDEKAR"
+  },
+  {
+    "ts_code": "TS1039",
+    "veh_type": "Tractor-HM",
+    "veh_no": "MH45S2176",
+    "t_name": "HUVANNA AMRUT PETARGE"
+  },
+  {
+    "ts_code": "TS1041",
+    "veh_type": "Truck-HM",
+    "veh_no": "KA13D1091",
+    "t_name": "GANGADHARAYYA SHARANAYYA HIREMATA"
+  },
+  {
+    "ts_code": "TS1042",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA28TD9476",
+    "t_name": "GANGADHARAYYA SHARANAYYA HIREMATA"
+  },
+  {
+    "ts_code": "TS1043",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA28TE0803",
+    "t_name": "PARASHURAM HANAMANTAPPA BIRADAR"
+  },
+  {
+    "ts_code": "TS1044",
+    "veh_type": "Truck-HM",
+    "veh_no": "MH13AX3848",
+    "t_name": "MALLIKARJUN SHEKHAPPA KUMBAR"
+  },
+  {
+    "ts_code": "TS1045",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA28TD4107",
+    "t_name": "CHANNAMALLAYYA BASAYYA VASHRADA"
+  },
+  {
+    "ts_code": "TS1046",
+    "veh_type": "Truck-HM",
+    "veh_no": "KA29C1756",
+    "t_name": "RAMESH LAKKAPPA BIRADAR"
+  },
+  {
+    "ts_code": "TS1048",
+    "veh_type": "Tractor-HM",
+    "veh_no": "NP-1048",
+    "t_name": "DHARMANNA RANGAPPA GUDADAR"
+  },
+  {
+    "ts_code": "TS1049",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA34TA9515",
+    "t_name": "RAMESH SHRISHAILGOUD CHINTAPPANAVAR"
+  },
+  {
+    "ts_code": "TS1050",
+    "veh_type": "Tractor-HM",
+    "veh_no": "MH13DM0312",
+    "t_name": "SIDDHAPPA SHIVAPPA CHAUDHARI"
+  },
+  {
+    "ts_code": "TS1051",
+    "veh_type": "Tractor-HM",
+    "veh_no": "MH13AJ9439",
+    "t_name": "CHANDRAKANT VITHTHAL SOMUTTE"
+  },
+  {
+    "ts_code": "TS1052",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA29TA6364",
+    "t_name": "SHRISHAIL PARAPPA KAMATAR"
+  },
+  {
+    "ts_code": "TS1053",
+    "veh_type": "Tractor-HM",
+    "veh_no": "MH13ES7588",
+    "t_name": "RAMESH MAHADEV KUMBHAR"
+  },
+  {
+    "ts_code": "TS1054",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA39T2461",
+    "t_name": "RAMANNA YALLAPPA PUJARI (TAKKALAKI)"
+  },
+  {
+    "ts_code": "TS1055",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA29TA5127",
+    "t_name": "SHIVAPPA YALLAPPA BILANDI"
+  },
+  {
+    "ts_code": "TS1057",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA29TC2327",
+    "t_name": "CHANDRASHEKHAR MAHANTAPPA TIRLAPUR"
+  },
+  {
+    "ts_code": "TS1058",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA29TB9852",
+    "t_name": "MAHANTESH MALLAPPA MEDINAPUR"
+  },
+  {
+    "ts_code": "TS1059",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA29TC5712",
+    "t_name": "RAYAPPA BHEEMAPPA ASANGI"
+  },
+  {
+    "ts_code": "TS1060",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA28TE8365",
+    "t_name": "BASANAGOUDA MANTAGOUDA PATIL"
+  },
+  {
+    "ts_code": "TS1061",
+    "veh_type": "Tractor-HM",
+    "veh_no": "NP-1061",
+    "t_name": "MAHANTAGOUDA SANGANAGOUDA PATIL"
+  },
+  {
+    "ts_code": "TS1062",
+    "veh_type": "Tractor-HM",
+    "veh_no": "NP-1062",
+    "t_name": "LALASAB RAHIMANASAB JALIHAL"
+  },
+  {
+    "ts_code": "TS1063",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA29TB7196",
+    "t_name": "CHANDRASHEKHAR MAHANTAPPA TIRLAPUR"
+  },
+  {
+    "ts_code": "TS1064",
+    "veh_type": "Tractor",
+    "veh_no": "KA28TB5449",
+    "t_name": "MALLAPPA S/O HANUMAPPA"
+  },
+  {
+    "ts_code": "TS1065",
+    "veh_type": "Tractor",
+    "veh_no": "MH23T3870",
+    "t_name": "ISMAIL HUSEN SHAIKH"
+  },
+  {
+    "ts_code": "TS1066",
+    "veh_type": "Tractor",
+    "veh_no": "MH23T4866",
+    "t_name": "ISMAIL HUSEN SHAIKH"
+  },
+  {
+    "ts_code": "TS1068",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA29TB1305",
+    "t_name": "VITTAL KARIYAPPA PUJARI"
+  },
+  {
+    "ts_code": "TS1069",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA29TC1024",
+    "t_name": "HOLIYAPPAGOUDA BASANGOUDA GOUDRA"
+  },
+  {
+    "ts_code": "TS1070",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA29TC3982",
+    "t_name": "SANGAPPA SHRISHAIL NILANNAVAR"
+  },
+  {
+    "ts_code": "TS1071",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA29TC3682",
+    "t_name": "MAHADEVAPPA MUDAKAPPA NEELANNAVAR"
+  },
+  {
+    "ts_code": "TS1072",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA28TB3474",
+    "t_name": "HUCHCHESH ASHOK NEELANNAVAR"
+  },
+  {
+    "ts_code": "TS1073",
+    "veh_type": "Truck-HM",
+    "veh_no": "KA26B5150",
+    "t_name": "SAGAR VENKAPPA BANAD"
+  },
+  {
+    "ts_code": "TS1074",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA28TF7691",
+    "t_name": "SHARANAPPA SHIVAPPA BIRADARA"
+  },
+  {
+    "ts_code": "TS1075",
+    "veh_type": "Power Cart",
+    "veh_no": "KA29TC7466",
+    "t_name": "GOVINDAPPA KANAKAPPA GOUDAR"
+  },
+  {
+    "ts_code": "TS1076",
+    "veh_type": "Tractor",
+    "veh_no": "MH23AS4392",
+    "t_name": "PANDURANG SUNDARRAO SONAWANE"
+  },
+  {
+    "ts_code": "TS1078",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA28TA6686",
+    "t_name": "VENKANNA SHIVANAND MUDNUR"
+  },
+  {
+    "ts_code": "TS1079",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA39T4097",
+    "t_name": "PRAVEEN VENKAPPA NYAMAGOUDRA"
+  },
+  {
+    "ts_code": "TS1080",
+    "veh_type": "Tractor-HM",
+    "veh_no": "NP-1080",
+    "t_name": "RAMAPPA BHEEMAPPA REVANNAVAR"
+  },
+  {
+    "ts_code": "TS1081",
+    "veh_type": "Tractor-HM",
+    "veh_no": "NP-1081",
+    "t_name": "SANTOSH BALAPPA SHINDE"
+  },
+  {
+    "ts_code": "TS1082",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA28TF2198",
+    "t_name": "KALLAPPA RAMAPPA BAVIMANI"
+  },
+  {
+    "ts_code": "TS1083",
+    "veh_type": "Tractor-HM",
+    "veh_no": "AP07AG9021",
+    "t_name": "NAGAPPA SHRISHAIL MALI"
+  },
+  {
+    "ts_code": "TS1084",
+    "veh_type": "Tractor",
+    "veh_no": "KA28TC3367",
+    "t_name": "SHIVAPPA CHANDAPPA NAYKODI"
+  },
+  {
+    "ts_code": "TS1085",
+    "veh_type": "Tractor",
+    "veh_no": "MH23AS4394",
+    "t_name": "RAMESH DALU RATHOD"
+  },
+  {
+    "ts_code": "TS1086",
+    "veh_type": "Tractor",
+    "veh_no": "MH09FV3491",
+    "t_name": "RAMESH DALU RATHOD"
+  },
+  {
+    "ts_code": "TS1087",
+    "veh_type": "Tractor",
+    "veh_no": "MH23AM2530",
+    "t_name": "AMOL DEVIDAS RATHOD"
+  },
+  {
+    "ts_code": "TS1088",
+    "veh_type": "Truck",
+    "veh_no": "MH04DD5261",
+    "t_name": "VAKIL VITTAL RATHOD"
+  },
+  {
+    "ts_code": "TS1089",
+    "veh_type": "Truck",
+    "veh_no": "MH09CA1141",
+    "t_name": "VAKIL VITTAL RATHOD"
+  },
+  {
+    "ts_code": "TS1090",
+    "veh_type": "Tractor",
+    "veh_no": "MH44AE9462",
+    "t_name": "AKSHAY SUBHASH CHANDAR"
+  },
+  {
+    "ts_code": "TS1091",
+    "veh_type": "Tractor",
+    "veh_no": "KA55T0357",
+    "t_name": "RAJAKUMAR SIDDARAYAPPA RAYAPPANAVAR"
+  },
+  {
+    "ts_code": "TS1092",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TB3804",
+    "t_name": "SHIVAPPA KANAKAPPA BEVINAMATTI"
+  },
+  {
+    "ts_code": "TS1093",
+    "veh_type": "Tractor",
+    "veh_no": "KA26TC6076",
+    "t_name": "BAPUGOUDA SHIVANAGOUDA PATIL"
+  },
+  {
+    "ts_code": "TS1094",
+    "veh_type": "Tractor",
+    "veh_no": "KA26TC2956",
+    "t_name": "TULASIGERIGOUDA BHIMANAGOUDA HIREGOUDARA"
+  },
+  {
+    "ts_code": "TS1095",
+    "veh_type": "Tractor",
+    "veh_no": "MH38X0545",
+    "t_name": "SURESH BHAGAVAN RATHOD"
+  },
+  {
+    "ts_code": "TS1096",
+    "veh_type": "Tractor",
+    "veh_no": "MH23B9167",
+    "t_name": "BALASAHEB MOHAN BADE"
+  },
+  {
+    "ts_code": "TS1097",
+    "veh_type": "Tractor",
+    "veh_no": "NP-1097",
+    "t_name": "SUNIL ARJUN DONGARE"
+  },
+  {
+    "ts_code": "TS1098",
+    "veh_type": "Tractor",
+    "veh_no": "H44Z5447",
+    "t_name": "SUNIL ARJUN DONGARE"
+  },
+  {
+    "ts_code": "TS1099",
+    "veh_type": "Tractor",
+    "veh_no": "NP-1099",
+    "t_name": "SUNIL ARJUN DONGARE"
+  },
+  {
+    "ts_code": "TS1100",
+    "veh_type": "Tractor",
+    "veh_no": "KA28TF2510",
+    "t_name": "MUTTAPPA IRAPPA ANI"
+  },
+  {
+    "ts_code": "TS1102",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA29TC5862",
+    "t_name": "SIDLIALINGESH BASANAGOUDA GOUDARA"
+  },
+  {
+    "ts_code": "TS1103",
+    "veh_type": "Truck-HM",
+    "veh_no": "KA22D1224",
+    "t_name": "RAMESH SHEKAPPA HAKARI"
+  },
+  {
+    "ts_code": "TS1104",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA29TC2212",
+    "t_name": "RENUKA GADDEPPA RYAGI"
+  },
+  {
+    "ts_code": "TS1105",
+    "veh_type": "Tractor-HM",
+    "veh_no": "NP-1105",
+    "t_name": "RAMANAGOUDA HANAMAGOUDA GOUDAR"
+  },
+  {
+    "ts_code": "TS1106",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA29TB0545",
+    "t_name": "ABHISHEK SHIVALINGAPPA KATARAKI"
+  },
+  {
+    "ts_code": "TS1107",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA26TC5417",
+    "t_name": "YACHCHARESH SHIVANAPPA GANIGER"
+  },
+  {
+    "ts_code": "TS1108",
+    "veh_type": "Power Cart",
+    "veh_no": "MH44AE8709",
+    "t_name": "MAHADEV TUKARAM TONDE"
+  },
+  {
+    "ts_code": "TS1109",
+    "veh_type": "Power Cart",
+    "veh_no": "1234",
+    "t_name": "MALLAPPA CHINNAPPA ADIN"
+  },
+  {
+    "ts_code": "TS1110",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA28T7110",
+    "t_name": "RATNABAYI VITTALAGOUDA PATIL"
+  },
+  {
+    "ts_code": "TS1111",
+    "veh_type": "Power Cart",
+    "veh_no": "MH21BF7061",
+    "t_name": "PRAKASH ZIPA RATHOD"
+  },
+  {
+    "ts_code": "TS1112",
+    "veh_type": "Tractor",
+    "veh_no": "MH25AS2288",
+    "t_name": "DHARMARAJ ASHRUBA HANGE"
+  },
+  {
+    "ts_code": "TS1113",
+    "veh_type": "Tractor",
+    "veh_no": "NP-1113",
+    "t_name": "DHARMARAJ ASHRUBA HANGE"
+  },
+  {
+    "ts_code": "TS1114",
+    "veh_type": "Tractor",
+    "veh_no": "MH44S2016",
+    "t_name": "MUNJABA KARBHARI GAYAKWAD"
+  },
+  {
+    "ts_code": "TS1116",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA39T4664",
+    "t_name": "FAKKIRAVVA MUTTAPPA GAJI"
+  },
+  {
+    "ts_code": "TS1117",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA32TA2067",
+    "t_name": "FAKKIRAVVA MUTTAPPA GAJI"
+  },
+  {
+    "ts_code": "TS1118",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA29TB0932",
+    "t_name": "RANGAPPA BHIMAPPA PUJAR"
+  },
+  {
+    "ts_code": "TS1119",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA29TA6164",
+    "t_name": "SHEKHAPPA BASAPPA ANGADI"
+  },
+  {
+    "ts_code": "TS1120",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA10T9104",
+    "t_name": "KALLAPPA HANAMANT YARAGATTI"
+  },
+  {
+    "ts_code": "TS1121",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA29TC0778",
+    "t_name": "BHIMAVVA MALLAPPA GULED"
+  },
+  {
+    "ts_code": "TS1122",
+    "veh_type": "Tractor",
+    "veh_no": "NP-1122",
+    "t_name": "BANDU DIGAMBAR RATHOD"
+  },
+  {
+    "ts_code": "TS1123",
+    "veh_type": "Tractor",
+    "veh_no": "NP-1123",
+    "t_name": "BANDU DIGAMBAR RATHOD"
+  },
+  {
+    "ts_code": "TS1125",
+    "veh_type": "Truck-HM",
+    "veh_no": "KA28D4352",
+    "t_name": "GOPALKRISHNA RAMANNA TALAKOD"
+  },
+  {
+    "ts_code": "TS1126",
+    "veh_type": "Truck-HM",
+    "veh_no": "KA37B3342",
+    "t_name": "GOPALKRISHNA RAMANNA TALAKOD"
+  },
+  {
+    "ts_code": "TS1127",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA29TC1634",
+    "t_name": "DYAMANNA LAXMAPPA ANAVAL"
+  },
+  {
+    "ts_code": "TS1128",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA29TC2618",
+    "t_name": "RAMAPPA DYAMANNA TALAKOD"
+  },
+  {
+    "ts_code": "TS1129",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA48TA0307",
+    "t_name": "SANGAPPA KUDLAPPA KOTIKALL"
+  },
+  {
+    "ts_code": "TS1131",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA36TB2000",
+    "t_name": "SHRISHAIL MALLAPPA BENNUR"
+  },
+  {
+    "ts_code": "TS1132",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA29TC4422",
+    "t_name": "SHANKRAPPA PARAMESHWARAPPA VADAGERI"
+  },
+  {
+    "ts_code": "TS1133",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA29TC0466",
+    "t_name": "SIDDAPPA SANGAPPA KORI"
+  },
+  {
+    "ts_code": "TS1134",
+    "veh_type": "Tractor-HM",
+    "veh_no": "NP-1134",
+    "t_name": "MANJUNATH AKHANDAPPA JUMMANNAVAR"
+  },
+  {
+    "ts_code": "TS1135",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA71T7957",
+    "t_name": "VEERESH RUDRAPPA RAMANNAVAR"
+  },
+  {
+    "ts_code": "TS1136",
+    "veh_type": "Tractor-HM",
+    "veh_no": "NP-1136",
+    "t_name": "SIDDALINGAPPA NAGAPPA APPANNAVAR"
+  },
+  {
+    "ts_code": "TS1137",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA29TC5833",
+    "t_name": "GUDADAPPA YAMANAPPA ROLLI"
+  },
+  {
+    "ts_code": "TS1138",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA29TC8069",
+    "t_name": "SIDDANAGOUDA KALLANAGOUDA PATIL"
+  },
+  {
+    "ts_code": "TS1139",
+    "veh_type": "Tractor",
+    "veh_no": "MH44AE4828",
+    "t_name": "MAHADEV RAJEBHAU ANDIL"
+  },
+  {
+    "ts_code": "TS1140",
+    "veh_type": "Tractor",
+    "veh_no": "KA33TB5065",
+    "t_name": "BASAVARAJ MALLAPPA HOSAMANI"
+  },
+  {
+    "ts_code": "TS1141",
+    "veh_type": "Tractor",
+    "veh_no": "KA33TA5385",
+    "t_name": "VITTAL SIDDANNA HOSAMANI"
+  },
+  {
+    "ts_code": "TS1142",
+    "veh_type": "Tractor",
+    "veh_no": "KA28TE8377",
+    "t_name": "JATTEPPA BHIMANNA METI"
+  },
+  {
+    "ts_code": "TS1143",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA28TA4774",
+    "t_name": "YALAGURESH BHIMAPPA BIRADAR"
+  },
+  {
+    "ts_code": "TS1145",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA29TA8772",
+    "t_name": "SHRISHAIL BASAPPA PARAGOND"
+  },
+  {
+    "ts_code": "TS1146",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA29TA2002",
+    "t_name": "SHRISHAIL BASAPPA PARAGOND"
+  },
+  {
+    "ts_code": "TS1147",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA29TC3801",
+    "t_name": "SHRISHAIL BASAPPA PARAGOND"
+  },
+  {
+    "ts_code": "TS1148",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA28TB1125",
+    "t_name": "MALLAPPA RAMANNA MURANAL"
+  },
+  {
+    "ts_code": "TS1149",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA28TD1225",
+    "t_name": "SHRISHAIL PARAPPA KAMATAR"
+  },
+  {
+    "ts_code": "TS1150",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA29TA9469",
+    "t_name": "RAVI VITTAL JAMBAGI"
+  },
+  {
+    "ts_code": "TS1151",
+    "veh_type": "Truck-HM",
+    "veh_no": "KA29C5967",
+    "t_name": "RAMESH SHRISHAILGOUD CHINTAPPANAVAR"
+  },
+  {
+    "ts_code": "TS1152",
+    "veh_type": "Truck-HM",
+    "veh_no": "KA29C5338",
+    "t_name": "MAHESH RAMANNA PUJAR"
+  },
+  {
+    "ts_code": "TS1154",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA29TB4263",
+    "t_name": "MANJUNATH VENKAPPA BARADDI"
+  },
+  {
+    "ts_code": "TS1155",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA29TB9284",
+    "t_name": "MANJUNATH VENKAPPA BARADDI"
+  },
+  {
+    "ts_code": "TS1156",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA29TC4505",
+    "t_name": "MANJUNATH VENKAPPA BARADDI"
+  },
+  {
+    "ts_code": "TS1157",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA16TA1674",
+    "t_name": "BASAPPA HANAMANTHAPPA VAJRAMATTI"
+  },
+  {
+    "ts_code": "TS1158",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA29TC7633",
+    "t_name": "SHIL RAMACHANDRA NARAPPANAVAR"
+  },
+  {
+    "ts_code": "TS1159",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA29TB9147",
+    "t_name": "TIPPANNA HANAMANT GODI"
+  },
+  {
+    "ts_code": "TS1160",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA29TC5204",
+    "t_name": "BASAPPA SANGAPPA KARAMUDI"
+  },
+  {
+    "ts_code": "TS1161",
+    "veh_type": "Tractor",
+    "veh_no": "NP",
+    "t_name": "SURESH PARUTAPPA KOTRANNAVAR"
+  },
+  {
+    "ts_code": "TS1162",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TB7194",
+    "t_name": "MANJULA PRAKASH ANGADI"
+  },
+  {
+    "ts_code": "TS1163",
+    "veh_type": "Tractor",
+    "veh_no": "MH44D5269",
+    "t_name": "SAKHARAM TUKARAM MUNDE"
+  },
+  {
+    "ts_code": "TS1164",
+    "veh_type": "Tractor",
+    "veh_no": "MH23Y0882",
+    "t_name": "SAKHARAM TUKARAM MUNDE"
+  },
+  {
+    "ts_code": "TS1165",
+    "veh_type": "Tractor",
+    "veh_no": "MH44Z3841",
+    "t_name": "SHESHERAO SHAHURAO RATHOD"
+  },
+  {
+    "ts_code": "TS1166",
+    "veh_type": "Tractor",
+    "veh_no": "MH22AD0374",
+    "t_name": "RAVI KISAN PAWAR"
+  },
+  {
+    "ts_code": "TS1167",
+    "veh_type": "Tractor",
+    "veh_no": "NP1167",
+    "t_name": "PANDURANG DAMU PAWAR"
+  },
+  {
+    "ts_code": "TS1168",
+    "veh_type": "Tractor",
+    "veh_no": "NP1168",
+    "t_name": "RAMESH NAMADEV PAWAR"
+  },
+  {
+    "ts_code": "TS1169",
+    "veh_type": "Tractor",
+    "veh_no": "KA28TF1742",
+    "t_name": "RAMESH SHARANAPPA BADIGER"
+  },
+  {
+    "ts_code": "TS1170",
+    "veh_type": "Tractor",
+    "veh_no": "KA28TE8565",
+    "t_name": "BALADANDAPPA BANNEPPA HARINDRAL"
+  },
+  {
+    "ts_code": "TS1171",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA29T5100",
+    "t_name": "KARIYAPPA LACHAPPA MODI"
+  },
+  {
+    "ts_code": "TS1172",
+    "veh_type": "Tractor",
+    "veh_no": "MH22AW4058",
+    "t_name": "RAMESH VYANKATI ZAKANE"
+  },
+  {
+    "ts_code": "TS1173",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA29TB5507",
+    "t_name": "YALLAPPA HANAMANTH TEGGI"
+  },
+  {
+    "ts_code": "TS1174",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TA9580",
+    "t_name": "RAMALINGAPPA DYAMAPPA GOUDAR"
+  },
+  {
+    "ts_code": "TS1175",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TC0381",
+    "t_name": "BIRAPP HANAMAPPA KELUR"
+  },
+  {
+    "ts_code": "TS1176",
+    "veh_type": "Power Cart",
+    "veh_no": "KA29TC6306",
+    "t_name": "NERAGALLAPPA MAHADEVAPPA PUJARI"
+  },
+  {
+    "ts_code": "TS1177",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA29TB6073",
+    "t_name": "ISMAIL KASEEMSAB BAGEWADI"
+  },
+  {
+    "ts_code": "TS1178",
+    "veh_type": "Power Cart",
+    "veh_no": "KA29C4129",
+    "t_name": "SANGAPPA HANAMANTAPPA MANNIKERI"
+  },
+  {
+    "ts_code": "TS1179",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA28TF3428",
+    "t_name": "KIRANA NINGAPPA SALAWADAGI"
+  },
+  {
+    "ts_code": "TS1180",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA28TE7320",
+    "t_name": "SHIVAPPA BASAPPA SALOLLI"
+  },
+  {
+    "ts_code": "TS1182",
+    "veh_type": "Truck-HM",
+    "veh_no": "KA28D2623",
+    "t_name": "SHIVAPPA RAMALINGAPPA MANAGULI"
+  },
+  {
+    "ts_code": "TS1183",
+    "veh_type": "Truck-HM",
+    "veh_no": "KA28AB8912",
+    "t_name": "SANGAPPA BASAPPA HUGAR"
+  },
+  {
+    "ts_code": "TS1185",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA29TB6818",
+    "t_name": "HANAMANTH LAXMAPPA KOPANNAVAR"
+  },
+  {
+    "ts_code": "TS1186",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA29TC2617",
+    "t_name": "LAXMAN YALLAPPA METI"
+  },
+  {
+    "ts_code": "TS1187",
+    "veh_type": "Truck-HM",
+    "veh_no": "KA53AA6435",
+    "t_name": "SURESH KALYANAPPA HUGAR"
+  },
+  {
+    "ts_code": "TS1188",
+    "veh_type": "Truck-HM",
+    "veh_no": "KA01D8456",
+    "t_name": "SURESH KALYANAPPA HUGAR"
+  },
+  {
+    "ts_code": "TS1189",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA29TC4791",
+    "t_name": "ALLABAKSH PEERASAB BANDAGI"
+  },
+  {
+    "ts_code": "TS1190",
+    "veh_type": "Tractor",
+    "veh_no": "MH23B9160",
+    "t_name": "SACHIN PRABHU TIDKE"
+  },
+  {
+    "ts_code": "TS1192",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA29TC1563",
+    "t_name": "VITTHAL BASAPPA HARADOLI"
+  },
+  {
+    "ts_code": "TS1193",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA29TC2711",
+    "t_name": "MADARSAB DAVALSAB TAHASHILDAR"
+  },
+  {
+    "ts_code": "TS1194",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA29TC6258",
+    "t_name": "BASAYYA VIRABHADRAYYA HANGARAGI"
+  },
+  {
+    "ts_code": "TS1195",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA29TB9607",
+    "t_name": "UMESH THEERTAPPA HALIGERI"
+  },
+  {
+    "ts_code": "TS1196",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA29TC2275",
+    "t_name": "ANDANAYYA RACHAYYA HIREMATH"
+  },
+  {
+    "ts_code": "TS1197",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA29TC3780",
+    "t_name": "MALLAPPA GADDEPPA KOLUR"
+  },
+  {
+    "ts_code": "TS1199",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA29TC7604",
+    "t_name": "BASAPPA BABANNA PETHE"
+  },
+  {
+    "ts_code": "TS1200",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA26TA4957",
+    "t_name": "BASAPPA SIDDAPPA MANNIKATTI"
+  },
+  {
+    "ts_code": "TS1201",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA25TA6470",
+    "t_name": "ISHWARAPPA TIPPANNA KARKIKATTI"
+  },
+  {
+    "ts_code": "TS1202",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA25TB7224",
+    "t_name": "MAHANTESH SHEKAPPA MUDENUR"
+  },
+  {
+    "ts_code": "TS1203",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA09TA1017",
+    "t_name": "MAHANTESH SHEKAPPA MUDENUR"
+  },
+  {
+    "ts_code": "TS1204",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA26TC4604",
+    "t_name": "GIRISH DEVAPPA TALAVAR"
+  },
+  {
+    "ts_code": "TS1205",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA26TC2780",
+    "t_name": "BASANAGOUDA SANKANAGOUDA YALLAPPAGOUDRA"
+  },
+  {
+    "ts_code": "TS1206",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA48TA0303",
+    "t_name": "LAKKAVVA VENKANAGOUD PATIL"
+  },
+  {
+    "ts_code": "TS1207",
+    "veh_type": "Truck-HM",
+    "veh_no": "KA28B9246",
+    "t_name": "NAGESH IRAPPA BHAJANTRI"
+  },
+  {
+    "ts_code": "TS1208",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA26TB2973",
+    "t_name": "NARAYANGOUDA BHIMANAGOUDA KENCHANGOUDR"
+  },
+  {
+    "ts_code": "TS1209",
+    "veh_type": "Truck-HM",
+    "veh_no": "KA542396",
+    "t_name": "SABANNA RAMANNA BHAJANTRI"
+  },
+  {
+    "ts_code": "TS1210",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA29TA7810",
+    "t_name": "ANANDA NAGAPPA TUGALANNAVAR"
+  },
+  {
+    "ts_code": "TS1212",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA13TC3460",
+    "t_name": "LAXMAN VITHOBA BELAGALI"
+  },
+  {
+    "ts_code": "TS1213",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA29TB6094",
+    "t_name": "MALIKASAB AKBAR JAMKHANDI"
+  },
+  {
+    "ts_code": "TS1214",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA28TF8786",
+    "t_name": "MAHAMMADA BANDAGISAB ATTAR"
+  },
+  {
+    "ts_code": "TS1215",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA48TA8745",
+    "t_name": "BEERAPPA NAGAPPA SANADI"
+  },
+  {
+    "ts_code": "TS1216",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA28TB0617",
+    "t_name": "BHIMAPPA SHIVAPPA SOLANKAR"
+  },
+  {
+    "ts_code": "TS1217",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KATA0599",
+    "t_name": "MAHADEV YASHVANT NAROTE"
+  },
+  {
+    "ts_code": "TS1218",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA71T6208",
+    "t_name": "SIDDU SADASHIV SANADI"
+  },
+  {
+    "ts_code": "TS1220",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA29TB0135",
+    "t_name": "YAMANAPPA MALIYAPPA HARIJAN"
+  },
+  {
+    "ts_code": "TS1221",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA48TB9151",
+    "t_name": "VITTAL MALLAPPA VADEYAR"
+  },
+  {
+    "ts_code": "TS1222",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA29TB0713",
+    "t_name": "GURASIDDAPPA BHIMAPPA GOUDAR"
+  },
+  {
+    "ts_code": "TS1223",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA29TC6388",
+    "t_name": "HANAMANTH YAMANAPPA SHIROOR"
+  },
+  {
+    "ts_code": "TS1224",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA24TA4034",
+    "t_name": "SHIVAPPA SABANNA NAREGALL"
+  },
+  {
+    "ts_code": "TS1225",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TC0099",
+    "t_name": "BALAPPA CHANDAPPA KALLIMANI"
+  },
+  {
+    "ts_code": "TS1226",
+    "veh_type": "Tractor",
+    "veh_no": "NP",
+    "t_name": "SHIVALINGAPPA MALLAPPA MALLADAD"
+  },
+  {
+    "ts_code": "TS1227",
+    "veh_type": "Tractor",
+    "veh_no": "KA28TD0911",
+    "t_name": "BHIMANNA BASAPPA SALAVADAGI"
+  },
+  {
+    "ts_code": "TS1229",
+    "veh_type": "Tractor-HM",
+    "veh_no": "MH22H7794",
+    "t_name": "SUBHASH RAMBHAU BADE"
+  },
+  {
+    "ts_code": "TS1230",
+    "veh_type": "Tractor-HM",
+    "veh_no": "MH23T2249",
+    "t_name": "GORAKH NIVRITTI BADE"
+  },
+  {
+    "ts_code": "TS1231",
+    "veh_type": "Tractor-HM",
+    "veh_no": "MH23AS5416",
+    "t_name": "HARIBHAU BHAGWAN SAWANT"
+  },
+  {
+    "ts_code": "TS1232",
+    "veh_type": "Tractor-HM",
+    "veh_no": "MH23T6201",
+    "t_name": "RAM BHIMRAO MUNDE"
+  },
+  {
+    "ts_code": "TS1233",
+    "veh_type": "Tractor-HM",
+    "veh_no": "MH44AE3987",
+    "t_name": "GANESH NAVNATH KAJALE"
+  },
+  {
+    "ts_code": "TS1234",
+    "veh_type": "Tractor-HM",
+    "veh_no": "MH44AE6550",
+    "t_name": "ANSAR SULTAN SHAIKH"
+  },
+  {
+    "ts_code": "TS1235",
+    "veh_type": "Tractor-HM",
+    "veh_no": "MH20AS4819",
+    "t_name": "TAYYAB AZIZ SHAIKH"
+  },
+  {
+    "ts_code": "TS1236",
+    "veh_type": "Tractor-HM",
+    "veh_no": "MH23T5994",
+    "t_name": "RAM BHIMRAO MUNDE"
+  },
+  {
+    "ts_code": "TS1237",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA29TC0339",
+    "t_name": "YALLAPPA CHANDAPPA HIRALLAVAR"
+  },
+  {
+    "ts_code": "TS1239",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TB9957",
+    "t_name": "TIMMAPPA RANGAPPA KATAGERI"
+  },
+  {
+    "ts_code": "TS1241",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TB7092",
+    "t_name": "MAHANTESH SANGAPPA KANDAKUR"
+  },
+  {
+    "ts_code": "TS1242",
+    "veh_type": "Tractor-HM",
+    "veh_no": "KA29TC1169",
+    "t_name": "HANAMANT RAMACHANDRAPPA HALAPETI"
+  },
+  {
+    "ts_code": "TS1243",
+    "veh_type": "Power Cart",
+    "veh_no": "KA28TG1203",
+    "t_name": "HANAMANTHA BHIMAPPA KOPPA"
+  },
+  {
+    "ts_code": "TS1247",
+    "veh_type": "Tractor",
+    "veh_no": "MH44AE4201",
+    "t_name": "SUBHASH SHESHERAO SHEP"
+  },
+  {
+    "ts_code": "TS1248",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TC2609",
+    "t_name": "YALAGURDAPPA DALAPPA MADAR"
+  },
+  {
+    "ts_code": "TS1249",
+    "veh_type": "Tractor",
+    "veh_no": "MH23BA3705",
+    "t_name": "MAHADEV TULSHIRAM MANDARE"
+  },
+  {
+    "ts_code": "TS1250",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TB8637",
+    "t_name": "CHANDRAVVA BASAPPA ITAGI"
+  },
+  {
+    "ts_code": "TS1251",
+    "veh_type": "Tractor",
+    "veh_no": "NP",
+    "t_name": "SANGAPPA HANAMAPPA MENASAGI"
+  },
+  {
+    "ts_code": "TS1252",
+    "veh_type": "Tractor",
+    "veh_no": "MH25AL8236",
+    "t_name": "VAIBHAV RAMKISHAN SHELKE"
+  },
+  {
+    "ts_code": "TS1253",
+    "veh_type": "Tractor",
+    "veh_no": "NP",
+    "t_name": "MURTUJASAB KHADIRASAB NADAF"
+  },
+  {
+    "ts_code": "TS1254",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TC0362",
+    "t_name": "BASAPPA YAMANAPPA METI"
+  },
+  {
+    "ts_code": "TS1255",
+    "veh_type": "Tractor",
+    "veh_no": "KA28TB9864",
+    "t_name": "NAGAMMA SHANAMUKHAPPA HULLUR"
+  },
+  {
+    "ts_code": "TS1257",
+    "veh_type": "Power Cart",
+    "veh_no": "MH21BQ4754",
+    "t_name": "PARMESHWAR SUDAM MUNDE"
+  },
+  {
+    "ts_code": "TS1258",
+    "veh_type": "Tractor",
+    "veh_no": "MH44Z9816",
+    "t_name": "SUNIL SAHEBRAO BANDAPATTE"
+  },
+  {
+    "ts_code": "TS1259",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TC3576",
+    "t_name": "MALLIKARJUN BHIMAPPA KULAMI"
+  },
+  {
+    "ts_code": "TS1260",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TC0953",
+    "t_name": "SHIDLINGAPPA SHEKHAPPA AMBALI"
+  },
+  {
+    "ts_code": "TS1261",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TB7011",
+    "t_name": "RANGAPPA DODDAHANAMAPPA GIDDAPPANAVAR"
+  },
+  {
+    "ts_code": "TS1262",
+    "veh_type": "Tractor",
+    "veh_no": "NP",
+    "t_name": "PARASAPPA LAKSHMAPPA KARADI"
+  },
+  {
+    "ts_code": "TS1263",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TA8916",
+    "t_name": "MALLAPPA RAMAPPA JAMMALADINNI"
+  },
+  {
+    "ts_code": "TS1264",
+    "veh_type": "Tractor",
+    "veh_no": "NP-1264",
+    "t_name": "HALAPPA SANGAPPA HUVANUR"
+  },
+  {
+    "ts_code": "TS1265",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TA6452",
+    "t_name": "BASAPPA PADIYAPPA MULLUR"
+  },
+  {
+    "ts_code": "TS1266",
+    "veh_type": "Truck-HM",
+    "veh_no": "KA29B6601",
+    "t_name": "MAHESH YALLAPPA TEGGI"
+  },
+  {
+    "ts_code": "TS1267",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TB4608",
+    "t_name": "YALAGURESH SANGAPPA PADANAKATTI"
+  },
+  {
+    "ts_code": "TS1268",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TB8675",
+    "t_name": "GUBIBAI YAMANAPPA KATTIMANI"
+  },
+  {
+    "ts_code": "TS1269",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TC5110",
+    "t_name": "NINGAPPA G HEBBALA"
+  },
+  {
+    "ts_code": "TS1270",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TC1175",
+    "t_name": "YALLAPPA MALLAPPA HULLUR"
+  },
+  {
+    "ts_code": "TS1271",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TB9257",
+    "t_name": "YAMANUR GANGAPPA UPPAR"
+  },
+  {
+    "ts_code": "TS1272",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TB3550",
+    "t_name": "SHIVAPPA YAMANAPPA METI"
+  },
+  {
+    "ts_code": "TS1273",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TC3795",
+    "t_name": "VITTAL BASAPPA KURI (SANT)"
+  },
+  {
+    "ts_code": "TS1276",
+    "veh_type": "Tractor",
+    "veh_no": "KA38T1962",
+    "t_name": "BASAVARAJ CHANDRASHEKHAR TOTAGER"
+  },
+  {
+    "ts_code": "TS1277",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TC3584",
+    "t_name": "HUCHCHAPPA PAKIRAPPA BASARI"
+  },
+  {
+    "ts_code": "TS1278",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TC0902",
+    "t_name": "MUDIYAPPA PAPANNA CHITTAWADAGI"
+  },
+  {
+    "ts_code": "TS1281",
+    "veh_type": "Tractor",
+    "veh_no": "KA28TD1141",
+    "t_name": "KENCHAPPA GURAPPA KOPPA"
+  },
+  {
+    "ts_code": "TS1282",
+    "veh_type": "Tractor",
+    "veh_no": "KA37TC3943",
+    "t_name": "MONESH SAKRAPPA BADIGER"
+  },
+  {
+    "ts_code": "TS1283",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TB9735",
+    "t_name": "RAMACHANDRAPPA BALAPPA NIMBALAGUNDI"
+  },
+  {
+    "ts_code": "TS1284",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TC1868",
+    "t_name": "BASAPPA SANGAPPA ANGADI"
+  },
+  {
+    "ts_code": "TS1285",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TC3526",
+    "t_name": "GYANAPPA HANAMAPPA BHAGAVATI"
+  },
+  {
+    "ts_code": "TS1286",
+    "veh_type": "Tractor",
+    "veh_no": "NP",
+    "t_name": "NINGAPPA SHIVARUDRAPPA KARALINGANNAVAR"
+  },
+  {
+    "ts_code": "TS1287",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TB9957",
+    "t_name": "MANJUNATH MALLAPPA HOSAGOUDAR"
+  },
+  {
+    "ts_code": "TS1288",
+    "veh_type": "Tractor",
+    "veh_no": "KA29TB4995",
+    "t_name": "VENKANAGOUDA BHOGESHAPPA PATIL"
+  }
+]
