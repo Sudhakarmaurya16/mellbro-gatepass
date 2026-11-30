@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useRef } from "react";
+import React, { useState, useEffect, useRef, useCallback } from "react";
 import axios from "axios";
 import {
   Search,
@@ -22,9 +22,9 @@ const API_BASE = import.meta.env.DEV
 
 function getShiftName(date = new Date()) {
   const hour = date.getHours();
-  if (hour >= 6 && hour < 14) return "Shift 1";
-  if (hour >= 14 && hour < 22) return "Shift 2";
-  return "Shift 3";
+  if (hour >= 5 && hour < 13) return "Shift 1"; // 05:00 - 12:59
+  if (hour >= 13 && hour < 21) return "Shift 2"; // 13:00 - 20:59
+  return "Shift 3"; // 21:00 - 04:59
 }
 
 export default function App() {
@@ -44,7 +44,9 @@ export default function App() {
   const [query, setQuery] = useState("");
   const [results, setResults] = useState([]);
   const [selected, setSelected] = useState(null);
+  const [serialNo, setSerialNo] = useState(null);
   const [loading, setLoading] = useState(false);
+  const [printing, setPrinting] = useState(false);
   const [importing, setImporting] = useState(false);
   const [statusMsg, setStatusMsg] = useState("");
   const [error, setError] = useState("");
@@ -56,6 +58,26 @@ export default function App() {
     const timer = setInterval(() => setNow(new Date()), 1000);
     return () => clearInterval(timer);
   }, []);
+
+  const fetchNextSerial = useCallback(async () => {
+    if (!token) return;
+    try {
+      const res = await axios.get(`${API_BASE}/api/parchi/next-serial`, {
+        headers: { Authorization: `Bearer ${token}` },
+      });
+      if (res.data?.next_serial) {
+        setSerialNo(res.data.next_serial);
+      }
+    } catch {
+      // ignore preview error
+    }
+  }, [token]);
+
+  useEffect(() => {
+    if (token && user && !showAdmin) {
+      fetchNextSerial();
+    }
+  }, [token, user, showAdmin, selected, fetchNextSerial]);
 
   const handleLogout = () => {
     localStorage.removeItem("mellbro_token");
@@ -98,14 +120,14 @@ export default function App() {
     month: "2-digit",
     year: "numeric",
   });
-  const timeStr = now.toLocaleTimeString("en-IN", {
+  const timeStr = now.toLocaleTimeString("en-GB", {
     hour: "2-digit",
     minute: "2-digit",
-    hour12: true,
+    hour12: false,
   });
   const currentShift = getShiftName(now);
 
-  // Excel Import Handler (Purane data me naya data merge hoga)
+  // Excel Import Handler
   const handleImportExcel = async (e) => {
     const file = e.target.files?.[0];
     if (!file) return;
@@ -201,14 +223,28 @@ export default function App() {
     setError("");
   };
 
-  const handlePrint = () => {
-    if (!selected) return;
+  const handlePrint = async () => {
+    if (!selected || printing) return;
+
+    setPrinting(true);
+    setError("");
 
     const printNow = new Date();
     const pShift = getShiftName(printNow);
+    const pDate = printNow.toLocaleDateString("en-IN", {
+      day: "2-digit",
+      month: "2-digit",
+      year: "numeric",
+    });
+    const pTime = printNow.toLocaleTimeString("en-GB", {
+      hour: "2-digit",
+      minute: "2-digit",
+      hour12: false,
+    });
 
-    axios
-      .post(
+    let confirmedSerial = serialNo || 1;
+    try {
+      const res = await axios.post(
         `${API_BASE}/api/parchi/log-print`,
         {
           ts_code: selected.ts_code,
@@ -216,24 +252,20 @@ export default function App() {
           veh_no: selected.veh_no,
         },
         { headers: { Authorization: `Bearer ${token}` } },
-      )
-      .catch((err) => console.error("Log error:", err));
-
-    const pDate = printNow.toLocaleDateString("en-IN", {
-      day: "2-digit",
-      month: "2-digit",
-      year: "numeric",
-    });
-    const pTime = printNow.toLocaleTimeString("en-IN", {
-      hour: "2-digit",
-      minute: "2-digit",
-      hour12: true,
-    });
+      );
+      if (res.data?.serial_no) {
+        confirmedSerial = res.data.serial_no;
+        setSerialNo(confirmedSerial);
+      }
+    } catch (err) {
+      console.error("Log error:", err);
+    }
 
     const slip = [
       "        MELLBRO SUGARS",
       "          GATE ENTRY",
       "--------------------------------",
+      `Token No.   : ${confirmedSerial}`,
       `1. TS Code  : ${selected.ts_code || "-"}`,
       `2. Veh Type : ${selected.veh_type || "-"}`,
       `3. Veh No   : ${selected.veh_no || "-"}`,
@@ -249,8 +281,14 @@ export default function App() {
     if (isAndroid) {
       const base64Slip = btoa(unescape(encodeURIComponent(slip)));
       window.location.href = `rawbt:base64,${base64Slip}`;
+      setSerialNo(confirmedSerial + 1);
+      setPrinting(false);
     } else {
-      window.print();
+      setTimeout(() => {
+        window.print();
+        setSerialNo(confirmedSerial + 1);
+        setPrinting(false);
+      }, 100);
     }
   };
 
@@ -403,6 +441,10 @@ export default function App() {
               <div className="parchi-divider" />
               <div className="parchi-rows">
                 <div className="parchi-row">
+                  <span>Token No.</span>
+                  <strong>{serialNo ?? "..."}</strong>
+                </div>
+                <div className="parchi-row">
                   <span>1. TS Code</span>
                   <strong>{selected.ts_code || "-"}</strong>
                 </div>
@@ -434,8 +476,14 @@ export default function App() {
             </div>
 
             <div className="action-buttons no-print">
-              <button type="button" className="print-btn" onClick={handlePrint}>
-                <Printer size={20} /> Print Parchi
+              <button
+                type="button"
+                className="print-btn"
+                onClick={handlePrint}
+                disabled={printing}
+              >
+                <Printer size={20} />{" "}
+                {printing ? "Printing..." : "Print Parchi"}
               </button>
               {results.length > 1 && (
                 <button

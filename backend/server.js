@@ -38,9 +38,9 @@ function getCurrentShift(d = new Date()) {
       }).format(d),
     ) % 24;
 
-  if (hour >= 5 && hour < 13) return 1; // Shift 1: 05:00 AM - 12:59 PM
-  if (hour >= 13 && hour < 21) return 2; // Shift 2: 01:00 PM - 08:59 PM
-  return 3; // Shift 3: 09:00 PM - 04:59 AM
+  if (hour >= 5 && hour < 13) return 1; // Shift 1: 05:00 - 12:59
+  if (hour >= 13 && hour < 21) return 2; // Shift 2: 13:00 - 20:59
+  return 3; // Shift 3: 21:00 - 04:59
 }
 
 function formatMonthLabel(monthKey) {
@@ -63,6 +63,19 @@ function readJson(filePath, fallback = []) {
 
 function writeJson(filePath, data) {
   fs.writeFileSync(filePath, JSON.stringify(data, null, 2));
+}
+
+// Season-wise Next Serial Number (Start to End of Season: 1, 2, 3...)
+function getNextSerialNo(logs, season = DEFAULT_SEASON) {
+  const seasonLogs = logs.filter(
+    (l) => !l.season || Number(l.season) === Number(season),
+  );
+  let maxSerial = 0;
+  seasonLogs.forEach((l) => {
+    const s = Number(l.serial_no) || 0;
+    if (s > maxSerial) maxSerial = s;
+  });
+  return Math.max(maxSerial, seasonLogs.length) + 1;
 }
 
 // Middleware: Logged-in User
@@ -98,12 +111,14 @@ function verifyAdmin(req, res, next) {
 // 1. Health Check
 app.get("/api/health", (req, res) => {
   const vehicles = readJson(VEHICLES_FILE, []);
+  const logs = readJson(LOG_FILE, []);
   res.json({
     status: "Live (JSON Mode)",
     app: "MellBro Sugars Gate Pass API",
     season: DEFAULT_SEASON,
     currentShift: getCurrentShift(),
     totalVehicles: vehicles.length,
+    nextSerialNo: getNextSerialNo(logs, DEFAULT_SEASON),
   });
 });
 
@@ -196,6 +211,13 @@ app.get("/api/parchi/search", verifyToken, (req, res) => {
   res.json({ success: true, data: matched });
 });
 
+// 3.5 Next Serial Number Preview API
+app.get("/api/parchi/next-serial", verifyToken, (req, res) => {
+  const logs = readJson(LOG_FILE, []);
+  const nextSerial = getNextSerialNo(logs, DEFAULT_SEASON);
+  res.json({ success: true, next_serial: nextSerial, season: DEFAULT_SEASON });
+});
+
 // 4. Import Excel (.xlsx / .xls / .csv) -> Auto Header Detect & Merge in vehicles.json
 app.post(
   "/api/vehicles/import",
@@ -216,7 +238,6 @@ app.post(
         defval: "",
       });
 
-      // Header row auto-detect (chahe Row 1 par ho ya Row 4 par)
       let headerIdx = rawRows.findIndex((r) =>
         r.some((cell) => /t-?code|ts\s?code|veh/i.test(String(cell))),
       );
@@ -328,14 +349,17 @@ app.get("/api/vehicles/export", verifyToken, (req, res) => {
   res.send(buffer);
 });
 
-// 6. Security Parchi Print Log Save
+// 6. Security Parchi Print Log Save + Auto Season Serial Number
 app.post("/api/parchi/log-print", verifyToken, (req, res) => {
   const { ts_code, veh_type, veh_no } = req.body;
   const now = new Date();
   const dateStr = getLocalDateStr(now);
 
   const logs = readJson(LOG_FILE, []);
+  const serial_no = getNextSerialNo(logs, DEFAULT_SEASON);
+
   logs.push({
+    serial_no,
     season: DEFAULT_SEASON,
     shift_id: getCurrentShift(now),
     emp_id: req.user.emp_id,
@@ -345,16 +369,16 @@ app.post("/api/parchi/log-print", verifyToken, (req, res) => {
     veh_no: veh_no || "-",
     date: dateStr,
     month: dateStr.slice(0, 7),
-    time: now.toLocaleTimeString("en-IN", {
+    time: now.toLocaleTimeString("en-GB", {
       timeZone: "Asia/Kolkata",
       hour: "2-digit",
       minute: "2-digit",
-      hour12: true,
+      hour12: false,
     }),
   });
   writeJson(LOG_FILE, logs);
 
-  res.json({ success: true });
+  res.json({ success: true, serial_no });
 });
 
 // 7. Admin Reports API
@@ -376,9 +400,9 @@ app.get("/api/admin/reports", verifyAdmin, (req, res) => {
     });
 
     const shiftWise = [
-      { shift: "Shift 1", timing: "05:00 AM - 12:59 PM", total: shiftMap[1] },
-      { shift: "Shift 2", timing: "01:00 PM - 08:59 PM", total: shiftMap[2] },
-      { shift: "Shift 3", timing: "09:00 PM - 04:59 AM", total: shiftMap[3] },
+      { shift: "Shift 1", timing: "05:00 - 12:59", total: shiftMap[1] },
+      { shift: "Shift 2", timing: "13:00 - 20:59", total: shiftMap[2] },
+      { shift: "Shift 3", timing: "21:00 - 04:59", total: shiftMap[3] },
     ];
 
     const dayMap = {};
@@ -462,14 +486,15 @@ app.get("/api/admin/reports", verifyAdmin, (req, res) => {
   }
 });
 
-// 8. Admin Print Logs Excel (CSV) Export
+// 8. Admin Print Logs Excel (CSV) Export (Serial No ke saath)
 app.get("/api/admin/export-csv", verifyAdmin, (req, res) => {
   const logs = readJson(LOG_FILE, []).filter(
     (log) => !log.season || Number(log.season) === DEFAULT_SEASON,
   );
   const headers = [
+    "Token No",
     "Date",
-    "Time",
+    "Time (24H)",
     "Shift",
     "TS Code",
     "Vehicle Type",
@@ -479,8 +504,9 @@ app.get("/api/admin/export-csv", verifyAdmin, (req, res) => {
     "Season",
   ];
   const escapeCsv = (val) => `"${String(val ?? "").replace(/"/g, '""')}"`;
-  const rows = logs.map((l) =>
+  const rows = logs.map((l, idx) =>
     [
+      escapeCsv(l.serial_no || idx + 1),
       escapeCsv(l.date),
       escapeCsv(l.time),
       escapeCsv(`Shift ${l.shift_id || 1}`),
