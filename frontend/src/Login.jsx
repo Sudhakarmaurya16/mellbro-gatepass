@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import axios from "axios";
-import { Truck, User, Lock, LogIn, Eye, EyeOff } from "lucide-react";
+import { User, Lock, LogIn, Eye, EyeOff } from "lucide-react";
 
 export default function Login({ apiBase, onLoginSuccess }) {
   const [username, setUsername] = useState("");
@@ -32,8 +32,15 @@ export default function Login({ apiBase, onLoginSuccess }) {
   return (
     <div className="login-page">
       <div className="login-box">
-        <div className="login-logo">
-          <Truck size={28} />
+        <div
+          className="login-logo"
+          style={{ background: "#ffffff", padding: "6px", overflow: "hidden" }}
+        >
+          <img
+            src="/logo.png"
+            alt="MellBro Sugars Logo"
+            style={{ width: "100%", height: "100%", objectFit: "contain" }}
+          />
         </div>
         <h1>MellBro Sugars</h1>
         <p className="login-sub">Gate Pass Portal • Season 5</p>
