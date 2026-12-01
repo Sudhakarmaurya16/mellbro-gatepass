@@ -17,8 +17,9 @@ const DEFAULT_SEASON = parseInt(process.env.SEASON_ID, 10) || 5;
 const LOG_FILE = path.join(__dirname, "print_logs.json");
 const VEHICLES_FILE = path.join(__dirname, "vehicles.json");
 const EMPLOYEES_FILE = path.join(__dirname, "employees.json");
+const TWENTY_FOUR_HOURS_MS = 24 * 60 * 60 * 1000;
 
-// Default Employees (agar employees.json nahi hai to ye auto-create hoga)
+// Default Employees (auto-created if employees.json does not exist)
 const DEFAULT_EMPLOYEES = [{ emp_id: "2629", emp_name: "SUDHAKAR MAURYA" }];
 
 // ================= HELPERS (IST Timezone Safe for Local & Render) =================
@@ -65,7 +66,7 @@ function writeJson(filePath, data) {
   fs.writeFileSync(filePath, JSON.stringify(data, null, 2));
 }
 
-// Season-wise Next Serial Number (Start to End of Season: 1, 2, 3...)
+// Season-wise Next Token / Serial Number (Start to End of Season: 1, 2, 3...)
 function getNextSerialNo(logs, season = DEFAULT_SEASON) {
   const seasonLogs = logs.filter(
     (l) => !l.season || Number(l.season) === Number(season),
@@ -78,29 +79,105 @@ function getNextSerialNo(logs, season = DEFAULT_SEASON) {
   return Math.max(maxSerial, seasonLogs.length) + 1;
 }
 
+// 24-Hour Vehicle Lock Helper (Same vehicle can generate next Gate Pass only after 24 hours)
+function get24HourLockInfo(logs, ts_code, veh_no, season = DEFAULT_SEASON) {
+  const normTs = String(ts_code || "")
+    .trim()
+    .toUpperCase();
+  const normVeh = String(veh_no || "")
+    .trim()
+    .toUpperCase();
+
+  let latestLog = null;
+  let latestMs = 0;
+
+  logs.forEach((l) => {
+    if (l.season && Number(l.season) !== Number(season)) return;
+    const lTs = String(l.ts_code || "")
+      .trim()
+      .toUpperCase();
+    const lVeh = String(l.veh_no || "")
+      .trim()
+      .toUpperCase();
+
+    const isSame =
+      (normTs && lTs === normTs) ||
+      (normVeh &&
+        normVeh !== "NP" &&
+        normVeh !== "NO-PASSING" &&
+        normVeh !== "NOPASSING" &&
+        lVeh === normVeh);
+
+    if (!isSame) return;
+
+    const tsMs =
+      Number(l.timestamp_ms) ||
+      (l.date && l.time
+        ? new Date(`${l.date}T${l.time}:00+05:30`).getTime()
+        : 0);
+
+    if (tsMs > latestMs) {
+      latestMs = tsMs;
+      latestLog = l;
+    }
+  });
+
+  if (!latestLog || !latestMs) return { locked_24h: false };
+
+  const diffMs = Date.now() - latestMs;
+  if (diffMs < TWENTY_FOUR_HOURS_MS) {
+    const remMs = TWENTY_FOUR_HOURS_MS - diffMs;
+    const totalRemMins = Math.ceil(remMs / (60 * 1000));
+    const remHrs = Math.floor(totalRemMins / 60);
+    const remMins = totalRemMins % 60;
+
+    const nextDateObj = new Date(latestMs + TWENTY_FOUR_HOURS_MS);
+    const nextAllowedDate = getLocalDateStr(nextDateObj);
+    const nextAllowedTime = nextDateObj.toLocaleTimeString("en-GB", {
+      timeZone: "Asia/Kolkata",
+      hour: "2-digit",
+      minute: "2-digit",
+      hour12: false,
+    });
+
+    return {
+      locked_24h: true,
+      last_token_no: latestLog.serial_no || "-",
+      last_print_time: `${latestLog.date} ${latestLog.time}`,
+      remaining_text: `${remHrs}h ${remMins}m`,
+      next_allowed_time: `${nextAllowedDate} ${nextAllowedTime}`,
+    };
+  }
+
+  return { locked_24h: false };
+}
+
 // Middleware: Logged-in User
 function verifyToken(req, res, next) {
   const authHeader = req.headers.authorization;
   if (!authHeader || !authHeader.startsWith("Bearer ")) {
-    return res.status(401).json({ message: "Login required" });
+    return res
+      .status(401)
+      .json({ message: "Login required / ಲಾಗಿನ್ ಅಗತ್ಯವಿದೆ" });
   }
   try {
     req.user = jwt.verify(authHeader.split(" ")[1], process.env.JWT_SECRET);
     next();
   } catch {
-    return res
-      .status(403)
-      .json({ message: "Session expired, dobara login karein" });
+    return res.status(403).json({
+      message:
+        "Session expired, please login again / ಸೆಷನ್ ಮುಗಿದಿದೆ, ಮತ್ತೆ ಲಾಗಿನ್ ಮಾಡಿ",
+    });
   }
 }
 
-// Middleware: Sirf Admin
+// Middleware: Admin Only
 function verifyAdmin(req, res, next) {
   verifyToken(req, res, () => {
     if (req.user.role !== "admin") {
-      return res
-        .status(403)
-        .json({ message: "Sirf Admin access kar sakta hai" });
+      return res.status(403).json({
+        message: "Admin access only / ಅಡ್ಮಿನ್ ಮಾತ್ರ ಪ್ರವೇಶಿಸಬಹುದು",
+      });
     }
     next();
   });
@@ -122,13 +199,14 @@ app.get("/api/health", (req, res) => {
   });
 });
 
-// 2. Unified Login (Employee: Username = EMP ID & Password = EMP ID | Admin: .env se)
+// 2. Unified Login (Employee: Username = EMP ID & Password = EMP ID | Admin: from .env)
 app.post("/api/auth/login", (req, res) => {
   const { username, password } = req.body;
   if (!username || !password) {
-    return res
-      .status(400)
-      .json({ message: "Employee ID aur Password dono dalein" });
+    return res.status(400).json({
+      message:
+        "Enter both Employee ID and Password / ಉದ್ಯೋಗಿ ಐಡಿ ಮತ್ತು ಪಾಸ್‌ವರ್ಡ್ ಎರಡನ್ನೂ ನಮೂದಿಸಿ",
+    });
   }
 
   const inputUser = String(username).trim();
@@ -151,7 +229,7 @@ app.post("/api/auth/login", (req, res) => {
     });
   }
 
-  // Employee Check (Username = EMP ID aur Password = EMP ID)
+  // Employee Check (Username = EMP ID and Password = EMP ID)
   const employees = readJson(EMPLOYEES_FILE, DEFAULT_EMPLOYEES);
   const emp = employees.find(
     (e) =>
@@ -160,7 +238,10 @@ app.post("/api/auth/login", (req, res) => {
   );
 
   if (!emp) {
-    return res.status(401).json({ message: "Galat Employee ID ya Password" });
+    return res.status(401).json({
+      message:
+        "Invalid Employee ID or Password / ತಪ್ಪಾದ ಉದ್ಯೋಗಿ ಐಡಿ ಅಥವಾ ಪಾಸ್‌ವರ್ಡ್",
+    });
   }
 
   const token = jwt.sign(
@@ -176,11 +257,13 @@ app.post("/api/auth/login", (req, res) => {
   });
 });
 
-// 3. Parchi Search API (100% vehicles.json se)
+// 3. Parchi Search API (from vehicles.json + 24-Hour Lock Status)
 app.get("/api/parchi/search", verifyToken, (req, res) => {
   const { q } = req.query;
   if (!q || !q.trim()) {
-    return res.status(400).json({ message: "TS Code ya Vehicle No dalein" });
+    return res.status(400).json({
+      message: "Enter TS Code or Vehicle No / TS ಕೋಡ್ ಅಥವಾ ವಾಹನ ಸಂಖ್ಯೆ ನಮೂದಿಸಿ",
+    });
   }
 
   const searchVal = q.trim().toLowerCase();
@@ -188,7 +271,8 @@ app.get("/api/parchi/search", verifyToken, (req, res) => {
 
   if (vehicles.length === 0) {
     return res.status(404).json({
-      message: "Abhi koi vehicle data nahi hai — pehle Excel Import karein",
+      message:
+        "No vehicle data found — import Excel first / ವಾಹನ ಡೇಟಾ ಇಲ್ಲ — ಮೊದಲು ಎಕ್ಸೆಲ್ ಆಮದು ಮಾಡಿ",
     });
   }
 
@@ -205,13 +289,21 @@ app.get("/api/parchi/search", verifyToken, (req, res) => {
     .slice(0, 20);
 
   if (matched.length === 0) {
-    return res.status(404).json({ message: "Koi record nahi mila" });
+    return res
+      .status(404)
+      .json({ message: "No record found / ಯಾವುದೇ ದಾಖಲೆ ಸಿಗಲಿಲ್ಲ" });
   }
 
-  res.json({ success: true, data: matched });
+  const logs = readJson(LOG_FILE, []);
+  const enriched = matched.map((v) => ({
+    ...v,
+    ...get24HourLockInfo(logs, v.ts_code, v.veh_no, DEFAULT_SEASON),
+  }));
+
+  res.json({ success: true, data: enriched });
 });
 
-// 3.5 Next Serial Number Preview API
+// 3.5 Next Token / Serial Number Preview API
 app.get("/api/parchi/next-serial", verifyToken, (req, res) => {
   const logs = readJson(LOG_FILE, []);
   const nextSerial = getNextSerialNo(logs, DEFAULT_SEASON);
@@ -225,9 +317,9 @@ app.post(
   upload.single("file"),
   (req, res) => {
     if (!req.file) {
-      return res
-        .status(400)
-        .json({ message: "Koi Excel file select nahi ki gayi" });
+      return res.status(400).json({
+        message: "No Excel file selected / ಯಾವುದೇ ಎಕ್ಸೆಲ್ ಫೈಲ್ ಆಯ್ಕೆ ಮಾಡಿಲ್ಲ",
+      });
     }
 
     try {
@@ -252,7 +344,9 @@ app.post(
       const dataRows = rawRows.slice(headerIdx + 1);
 
       if (!dataRows.length) {
-        return res.status(400).json({ message: "Excel file khali hai" });
+        return res.status(400).json({
+          message: "Excel file is empty / ಎಕ್ಸೆಲ್ ಫೈಲ್ ಖಾಲಿಯಾಗಿದೆ",
+        });
       }
 
       const existing = readJson(VEHICLES_FILE, []);
@@ -312,14 +406,17 @@ app.post(
 
       res.json({
         success: true,
-        message: `${addedCount} naye records add hue (${updatedCount} update). Total: ${mergedList.length}`,
+        message: `${addedCount} new records added (${updatedCount} updated). Total: ${mergedList.length}`,
         added: addedCount,
         updated: updatedCount,
         total: mergedList.length,
       });
     } catch (err) {
       console.error("Excel Import Error:", err);
-      res.status(500).json({ message: "Excel file read karne me error aaya" });
+      res.status(500).json({
+        message:
+          "Error reading Excel file / ಎಕ್ಸೆಲ್ ಫೈಲ್ ಓದುವಲ್ಲಿ ದೋಷ ಉಂಟಾಗಿದೆ",
+      });
     }
   },
 );
@@ -349,17 +446,28 @@ app.get("/api/vehicles/export", verifyToken, (req, res) => {
   res.send(buffer);
 });
 
-// 6. Security Parchi Print Log Save + Auto Season Serial Number
+// 6. Security Parchi Print Log Save + 24-Hour Lock + Auto Season Token No
 app.post("/api/parchi/log-print", verifyToken, (req, res) => {
   const { ts_code, veh_type, veh_no } = req.body;
   const now = new Date();
   const dateStr = getLocalDateStr(now);
 
   const logs = readJson(LOG_FILE, []);
+
+  // 24-Hour Lock Check
+  const lockInfo = get24HourLockInfo(logs, ts_code, veh_no, DEFAULT_SEASON);
+  if (lockInfo.locked_24h) {
+    return res.status(429).json({
+      message: `Gate Pass already generated (Token #${lockInfo.last_token_no}). Next pass available after ${lockInfo.remaining_text} (${lockInfo.next_allowed_time}). / ಈ ವಾಹನಕ್ಕೆ ಈಗಾಗಲೇ ಗೇಟ್ ಪಾಸ್ ನೀಡಲಾಗಿದೆ (ಟೋಕನ್ #${lockInfo.last_token_no}). ಮುಂದಿನ ಪಾಸ್ ${lockInfo.remaining_text} ನಂತರ ಲಭ್ಯ.`,
+      ...lockInfo,
+    });
+  }
+
   const serial_no = getNextSerialNo(logs, DEFAULT_SEASON);
 
   logs.push({
     serial_no,
+    timestamp_ms: now.getTime(),
     season: DEFAULT_SEASON,
     shift_id: getCurrentShift(now),
     emp_id: req.user.emp_id,
@@ -482,11 +590,13 @@ app.get("/api/admin/reports", verifyAdmin, (req, res) => {
     });
   } catch (err) {
     console.error("Report Error:", err);
-    res.status(500).json({ message: "Report fetch karne me error aaya" });
+    res.status(500).json({
+      message: "Error fetching report / ವರದಿ ಪಡೆಯುವಲ್ಲಿ ದೋಷ ಉಂಟಾಗಿದೆ",
+    });
   }
 });
 
-// 8. Admin Print Logs Excel (CSV) Export (Serial No ke saath)
+// 8. Admin Print Logs Excel (CSV) Export (with Token No)
 app.get("/api/admin/export-csv", verifyAdmin, (req, res) => {
   const logs = readJson(LOG_FILE, []).filter(
     (log) => !log.season || Number(log.season) === DEFAULT_SEASON,

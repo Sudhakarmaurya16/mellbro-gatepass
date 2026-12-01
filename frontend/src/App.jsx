@@ -11,6 +11,7 @@ import {
   LogOut,
   Upload,
   Download,
+  Clock,
 } from "lucide-react";
 import Login from "./Login";
 import AdminDashboard from "./AdminDashboard";
@@ -53,6 +54,7 @@ export default function App() {
   const [now, setNow] = useState(new Date());
 
   const fileInputRef = useRef(null);
+  const searchInputRef = useRef(null);
 
   useEffect(() => {
     const timer = setInterval(() => setNow(new Date()), 1000);
@@ -150,10 +152,13 @@ export default function App() {
           },
         },
       );
-      setStatusMsg(res.data.message);
+      setStatusMsg(
+        `Excel imported successfully (Added: ${res.data.added}, Updated: ${res.data.updated}, Total: ${res.data.total}) / ಎಕ್ಸೆಲ್ ಫೈಲ್ ಯಶಸ್ವಿಯಾಗಿ ಆಮದು ಆಗಿದೆ.`,
+      );
     } catch (err) {
       setError(
-        err.response?.data?.message || "Excel import karne me error aaya",
+        err.response?.data?.message ||
+          "Error importing Excel file / ಎಕ್ಸೆಲ್ ಫೈಲ್ ಆಮದು ಮಾಡುವಲ್ಲಿ ದೋಷ",
       );
     } finally {
       setImporting(false);
@@ -181,7 +186,7 @@ export default function App() {
       link.remove();
       window.URL.revokeObjectURL(url);
     } catch {
-      setError("Excel export karne me error aaya");
+      setError("Error exporting Excel file / ಎಕ್ಸೆಲ್ ಫೈಲ್ ರಫ್ತು ಮಾಡುವಲ್ಲಿ ದೋಷ");
     }
   };
 
@@ -208,7 +213,9 @@ export default function App() {
       } else {
         setResults([]);
         setError(
-          err.response?.data?.message || "Server se connect nahi ho paya",
+          err.response?.status === 404
+            ? "No record found / ಯಾವುದೇ ದಾಖಲೆ ಸಿಗಲಿಲ್ಲ"
+            : "Unable to connect to server / ಸರ್ವರ್‌ಗೆ ಸಂಪರ್ಕಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ",
         );
       }
     } finally {
@@ -220,14 +227,17 @@ export default function App() {
     setQuery("");
     setResults([]);
     setSelected(null);
+    setStatusMsg("");
     setError("");
+    searchInputRef.current?.focus();
   };
 
   const handlePrint = async () => {
-    if (!selected || printing) return;
+    if (!selected || printing || selected.locked_24h) return;
 
     setPrinting(true);
     setError("");
+    setStatusMsg("");
 
     const printNow = new Date();
     const pShift = getShiftName(printNow);
@@ -258,8 +268,16 @@ export default function App() {
         setSerialNo(confirmedSerial);
       }
     } catch (err) {
-      console.error("Log error:", err);
+      setError(
+        err.response?.status === 429
+          ? `Gate Pass already generated for this vehicle. Next pass available after 24 hours. / ಈ ವಾಹನಕ್ಕೆ ಈಗಾಗಲೇ ಗೇಟ್ ಪಾಸ್ ನೀಡಲಾಗಿದೆ. ಮುಂದಿನ ಪಾಸ್ 24 ಗಂಟೆಗಳ ನಂತರ ಲಭ್ಯ.`
+          : "Error saving print log / ಪ್ರಿಂಟ್ ಲಾಗ್ ಉಳಿಸುವಲ್ಲಿ ದೋಷ",
+      );
+      setPrinting(false);
+      return;
     }
+
+    const printedVehicle = selected.ts_code || selected.veh_no || "";
 
     const slip = [
       "        MELLBRO SUGARS",
@@ -277,17 +295,33 @@ export default function App() {
       "\n\n\n",
     ].join("\n");
 
+    // Print complete -> Auto-reset to search bar for next vehicle
+    const resetForNextToken = () => {
+      setPrinting(false);
+      setSelected(null);
+      setResults([]);
+      setQuery("");
+      setError("");
+      setSerialNo(confirmedSerial + 1);
+      setStatusMsg(
+        `Done! Token #${confirmedSerial} (${printedVehicle}) printed. Ready for next vehicle. / ಪೂರ್ಣಗೊಂಡಿದೆ! ಟೋಕನ್ #${confirmedSerial} ಪ್ರಿಂಟ್ ಆಗಿದೆ. ಮುಂದಿನ ವಾಹನ ಹುಡುಕಿ.`,
+      );
+      fetchNextSerial();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+      setTimeout(() => {
+        searchInputRef.current?.focus();
+      }, 150);
+    };
+
     const isAndroid = /Android/i.test(navigator.userAgent);
     if (isAndroid) {
       const base64Slip = btoa(unescape(encodeURIComponent(slip)));
       window.location.href = `rawbt:base64,${base64Slip}`;
-      setSerialNo(confirmedSerial + 1);
-      setPrinting(false);
+      setTimeout(resetForNextToken, 400);
     } else {
       setTimeout(() => {
         window.print();
-        setSerialNo(confirmedSerial + 1);
-        setPrinting(false);
+        resetForNextToken();
       }, 100);
     }
   };
@@ -372,16 +406,18 @@ export default function App() {
 
         <form onSubmit={handleSearch} className="search-card no-print">
           <label className="search-label">
-            TS Code ya Vehicle No se search karein
+            Search by TS Code or Vehicle No / TS ಕೋಡ್ ಅಥವಾ ವಾಹನ ಸಂಖ್ಯೆಯಿಂದ
+            ಹುಡುಕಿ
           </label>
           <div className="search-row">
             <div className="input-wrap">
               <Search size={18} className="input-icon" />
               <input
+                ref={searchInputRef}
                 type="text"
                 value={query}
                 onChange={(e) => setQuery(e.target.value)}
-                placeholder="Ex: TS1203 ya KA09TA1017"
+                placeholder="Ex: TS1203 or KA09TA1017"
                 autoFocus
               />
               {query && (
@@ -410,7 +446,8 @@ export default function App() {
         {results.length > 1 && !selected && (
           <div className="results-section no-print">
             <p className="section-title">
-              {results.length} records mile — select karein:
+              {results.length} records found — select one / {results.length}{" "}
+              ದಾಖಲೆಗಳು ಸಿಕ್ಕಿವೆ — ಆಯ್ಕೆಮಾಡಿ:
             </p>
             <div className="results-list">
               {results.map((item, idx) => (
@@ -418,13 +455,19 @@ export default function App() {
                   key={idx}
                   type="button"
                   className="result-item"
-                  onClick={() => setSelected(item)}
+                  onClick={() => {
+                    setSelected(item);
+                    setStatusMsg("");
+                    setError("");
+                  }}
                 >
                   <div>
                     <div className="res-code">TS: {item.ts_code}</div>
                     <div className="res-veh">{item.veh_no || "No Veh No"}</div>
                   </div>
-                  <span className="res-type">{item.veh_type || "-"}</span>
+                  <span className="res-type">
+                    {item.locked_24h ? "24h Lock" : item.veh_type || "-"}
+                  </span>
                 </button>
               ))}
             </div>
@@ -433,6 +476,26 @@ export default function App() {
 
         {selected && (
           <div className="parchi-wrapper">
+            {selected.locked_24h && (
+              <div className="alert-error no-print">
+                <Clock size={18} style={{ flexShrink: 0 }} />
+                <div>
+                  <div>
+                    Gate Pass already generated for this vehicle (Token #
+                    {selected.last_token_no} • {selected.last_print_time}). Next
+                    pass available after{" "}
+                    <strong>{selected.remaining_text}</strong>.
+                  </div>
+                  <div style={{ marginTop: "4px", fontWeight: 500 }}>
+                    ಈ ವಾಹನಕ್ಕೆ ಈಗಾಗಲೇ ಗೇಟ್ ಪಾಸ್ ನೀಡಲಾಗಿದೆ (ಟೋಕನ್ #
+                    {selected.last_token_no} • {selected.last_print_time}).
+                    ಮುಂದಿನ ಪಾಸ್ <strong>{selected.remaining_text}</strong> ನಂತರ
+                    ಲಭ್ಯ.
+                  </div>
+                </div>
+              </div>
+            )}
+
             <div className="parchi-paper">
               <div className="parchi-head">
                 <div className="parchi-company">MELLBRO SUGARS</div>
@@ -442,7 +505,11 @@ export default function App() {
               <div className="parchi-rows">
                 <div className="parchi-row">
                   <span>Token No.</span>
-                  <strong>{serialNo ?? "..."}</strong>
+                  <strong>
+                    {selected.locked_24h
+                      ? selected.last_token_no
+                      : (serialNo ?? "...")}
+                  </strong>
                 </div>
                 <div className="parchi-row">
                   <span>1. TS Code</span>
@@ -480,18 +547,32 @@ export default function App() {
                 type="button"
                 className="print-btn"
                 onClick={handlePrint}
-                disabled={printing}
+                disabled={printing || selected.locked_24h}
+                style={
+                  selected.locked_24h
+                    ? { background: "#94a3b8", cursor: "not-allowed" }
+                    : undefined
+                }
               >
-                <Printer size={20} />{" "}
-                {printing ? "Printing..." : "Print Parchi"}
+                {selected.locked_24h ? (
+                  <>
+                    <Clock size={20} /> Locked ({selected.remaining_text} left)
+                  </>
+                ) : (
+                  <>
+                    <Printer size={20} />{" "}
+                    {printing ? "Printing..." : "Print Pass / ಪ್ರಿಂಟ್"}
+                  </>
+                )}
               </button>
+
               {results.length > 1 && (
                 <button
                   type="button"
                   className="back-btn"
                   onClick={() => setSelected(null)}
                 >
-                  Back to List
+                  Back to List / ಪಟ್ಟಿಗೆ ಹಿಂತಿರುಗಿ
                 </button>
               )}
             </div>
