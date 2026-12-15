@@ -12,12 +12,31 @@ app.use(cors());
 app.use(express.json());
 
 const upload = multer({ storage: multer.memoryStorage() });
+const uploadVehImage = multer({
+  storage: multer.memoryStorage(),
+  limits: { fileSize: 10 * 1024 * 1024 }, // 10MB max
+  fileFilter: (req, file, cb) => {
+    if (file.mimetype && file.mimetype.startsWith("image/")) {
+      cb(null, true);
+    } else {
+      cb(new Error("Only image files are allowed"));
+    }
+  },
+});
 
 const DEFAULT_SEASON = parseInt(process.env.SEASON_ID, 10) || 5;
 const LOG_FILE = path.join(__dirname, "print_logs.json");
 const VEHICLES_FILE = path.join(__dirname, "vehicles.json");
 const EMPLOYEES_FILE = path.join(__dirname, "employees.json");
+const UPLOADS_ROOT = path.join(__dirname, "uploads");
+const VEHICLE_UPLOADS_DIR = path.join(UPLOADS_ROOT, "vehicles");
 const TWENTY_FOUR_HOURS_MS = 24 * 60 * 60 * 1000;
+
+// Ensure uploads/vehicles folder exists
+fs.mkdirSync(VEHICLE_UPLOADS_DIR, { recursive: true });
+
+// Serve saved vehicle images statically
+app.use("/uploads", express.static(UPLOADS_ROOT));
 
 // Default Employees (auto-created if employees.json does not exist)
 const DEFAULT_EMPLOYEES = [{ emp_id: "2629", emp_name: "SUDHAKAR MAURYA" }];
@@ -446,47 +465,84 @@ app.get("/api/vehicles/export", verifyToken, (req, res) => {
   res.send(buffer);
 });
 
-// 6. Security Parchi Print Log Save + 24-Hour Lock + Auto Season Token No
+// 6. Security Parchi Print Log Save + Vehicle Image Save + 24-Hour Lock + Auto Season Token No
 app.post("/api/parchi/log-print", verifyToken, (req, res) => {
-  const { ts_code, veh_type, veh_no } = req.body;
-  const now = new Date();
-  const dateStr = getLocalDateStr(now);
+  uploadVehImage.single("vehicle_image")(req, res, (uploadErr) => {
+    if (uploadErr) {
+      return res.status(400).json({
+        message:
+          uploadErr.message ||
+          "Invalid vehicle photo / ಮಾನ್ಯವಾದ ವಾಹನದ ಫೋಟೋ ಅಪ್‌ಲೋಡ್ ಮಾಡಿ",
+      });
+    }
 
-  const logs = readJson(LOG_FILE, []);
+    if (!req.file) {
+      return res.status(400).json({
+        message:
+          "Vehicle photo is required before printing / ಪ್ರಿಂಟ್ ಮಾಡುವ ಮೊದಲು ವಾಹನದ ಫೋಟೋ ಅಗತ್ಯವಿದೆ",
+      });
+    }
 
-  // 24-Hour Lock Check
-  const lockInfo = get24HourLockInfo(logs, ts_code, veh_no, DEFAULT_SEASON);
-  if (lockInfo.locked_24h) {
-    return res.status(429).json({
-      message: `Gate Pass already generated (Token #${lockInfo.last_token_no}). Next pass available after ${lockInfo.remaining_text} (${lockInfo.next_allowed_time}). / ಈ ವಾಹನಕ್ಕೆ ಈಗಾಗಲೇ ಗೇಟ್ ಪಾಸ್ ನೀಡಲಾಗಿದೆ (ಟೋಕನ್ #${lockInfo.last_token_no}). ಮುಂದಿನ ಪಾಸ್ ${lockInfo.remaining_text} ನಂತರ ಲಭ್ಯ.`,
-      ...lockInfo,
-    });
-  }
+    try {
+      const { ts_code, veh_type, veh_no } = req.body;
+      const now = new Date();
+      const dateStr = getLocalDateStr(now);
 
-  const serial_no = getNextSerialNo(logs, DEFAULT_SEASON);
+      const logs = readJson(LOG_FILE, []);
 
-  logs.push({
-    serial_no,
-    timestamp_ms: now.getTime(),
-    season: DEFAULT_SEASON,
-    shift_id: getCurrentShift(now),
-    emp_id: req.user.emp_id,
-    emp_name: req.user.name,
-    ts_code: ts_code || "-",
-    veh_type: veh_type || "-",
-    veh_no: veh_no || "-",
-    date: dateStr,
-    month: dateStr.slice(0, 7),
-    time: now.toLocaleTimeString("en-GB", {
-      timeZone: "Asia/Kolkata",
-      hour: "2-digit",
-      minute: "2-digit",
-      hour12: false,
-    }),
+      // 24-Hour Lock Check (before saving image to disk)
+      const lockInfo = get24HourLockInfo(logs, ts_code, veh_no, DEFAULT_SEASON);
+      if (lockInfo.locked_24h) {
+        return res.status(429).json({
+          message: `Gate Pass already generated (Token #${lockInfo.last_token_no}). Next pass available after ${lockInfo.remaining_text} (${lockInfo.next_allowed_time}). / ಈ ವಾಹನಕ್ಕೆ ಈಗಾಗಲೇ ಗೇಟ್ ಪಾಸ್ ನೀಡಲಾಗಿದೆ (ಟೋಕನ್ #${lockInfo.last_token_no}). ಮುಂದಿನ ಪಾಸ್ ${lockInfo.remaining_text} ನಂತರ ಲಭ್ಯ.`,
+          ...lockInfo,
+        });
+      }
+
+      const serial_no = getNextSerialNo(logs, DEFAULT_SEASON);
+
+      // Save vehicle image to uploads/vehicles/
+      const safeId = String(ts_code || veh_no || "VEH")
+        .trim()
+        .replace(/[^a-zA-Z0-9_-]/g, "");
+      const ext =
+        path.extname(req.file.originalname || "").toLowerCase() || ".jpg";
+      const fileName = `token_${serial_no}_${safeId}_${Date.now()}${ext}`;
+      const fullPath = path.join(VEHICLE_UPLOADS_DIR, fileName);
+      fs.writeFileSync(fullPath, req.file.buffer);
+      const imageUrl = `/uploads/vehicles/${fileName}`;
+
+      logs.push({
+        serial_no,
+        timestamp_ms: now.getTime(),
+        season: DEFAULT_SEASON,
+        shift_id: getCurrentShift(now),
+        emp_id: req.user.emp_id,
+        emp_name: req.user.name,
+        ts_code: ts_code || "-",
+        veh_type: veh_type || "-",
+        veh_no: veh_no || "-",
+        vehicle_image: imageUrl,
+        date: dateStr,
+        month: dateStr.slice(0, 7),
+        time: now.toLocaleTimeString("en-GB", {
+          timeZone: "Asia/Kolkata",
+          hour: "2-digit",
+          minute: "2-digit",
+          hour12: false,
+        }),
+      });
+      writeJson(LOG_FILE, logs);
+
+      res.json({ success: true, serial_no, vehicle_image: imageUrl });
+    } catch (err) {
+      console.error("Log Print Error:", err);
+      res.status(500).json({
+        message:
+          "Error saving print log & photo / ಪ್ರಿಂಟ್ ಲಾಗ್ ಮತ್ತು ಫೋಟೋ ಉಳಿಸುವಲ್ಲಿ ದೋಷ",
+      });
+    }
   });
-  writeJson(LOG_FILE, logs);
-
-  res.json({ success: true, serial_no });
 });
 
 // 7. Admin Reports API
@@ -596,7 +652,7 @@ app.get("/api/admin/reports", verifyAdmin, (req, res) => {
   }
 });
 
-// 8. Admin Print Logs Excel (CSV) Export (with Token No)
+// 8. Admin Print Logs Excel (CSV) Export (with Token No & Vehicle Photo Path)
 app.get("/api/admin/export-csv", verifyAdmin, (req, res) => {
   const logs = readJson(LOG_FILE, []).filter(
     (log) => !log.season || Number(log.season) === DEFAULT_SEASON,
@@ -611,6 +667,7 @@ app.get("/api/admin/export-csv", verifyAdmin, (req, res) => {
     "Vehicle No",
     "Employee ID",
     "Employee Name",
+    "Vehicle Photo",
     "Season",
   ];
   const escapeCsv = (val) => `"${String(val ?? "").replace(/"/g, '""')}"`;
@@ -625,6 +682,7 @@ app.get("/api/admin/export-csv", verifyAdmin, (req, res) => {
       escapeCsv(l.veh_no),
       escapeCsv(l.emp_id),
       escapeCsv(l.emp_name),
+      escapeCsv(l.vehicle_image || ""),
       escapeCsv(l.season || DEFAULT_SEASON),
     ].join(","),
   );

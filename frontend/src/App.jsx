@@ -12,6 +12,7 @@ import {
   Upload,
   Download,
   Clock,
+  Camera,
 } from "lucide-react";
 import Login from "./Login";
 import AdminDashboard from "./AdminDashboard";
@@ -26,6 +27,55 @@ function getShiftName(date = new Date()) {
   if (hour >= 5 && hour < 13) return "Shift 1"; // 05:00 - 12:59
   if (hour >= 13 && hour < 21) return "Shift 2"; // 13:00 - 20:59
   return "Shift 3"; // 21:00 - 04:59
+}
+
+// Client-side image compression for fast mobile upload
+function compressImage(file, maxWidth = 1280, quality = 0.75) {
+  return new Promise((resolve) => {
+    const img = new Image();
+    const objectUrl = URL.createObjectURL(file);
+
+    img.onload = () => {
+      URL.revokeObjectURL(objectUrl);
+      let { width, height } = img;
+      if (width > maxWidth) {
+        height = Math.round((height * maxWidth) / width);
+        width = maxWidth;
+      }
+
+      const canvas = document.createElement("canvas");
+      canvas.width = width;
+      canvas.height = height;
+      const ctx = canvas.getContext("2d");
+      if (!ctx) {
+        resolve(file);
+        return;
+      }
+      ctx.drawImage(img, 0, 0, width, height);
+
+      canvas.toBlob(
+        (blob) => {
+          if (!blob) {
+            resolve(file);
+            return;
+          }
+          const compressedFile = new File([blob], "vehicle.jpg", {
+            type: "image/jpeg",
+          });
+          resolve(compressedFile);
+        },
+        "image/jpeg",
+        quality,
+      );
+    };
+
+    img.onerror = () => {
+      URL.revokeObjectURL(objectUrl);
+      resolve(file);
+    };
+
+    img.src = objectUrl;
+  });
 }
 
 export default function App() {
@@ -53,13 +103,48 @@ export default function App() {
   const [error, setError] = useState("");
   const [now, setNow] = useState(new Date());
 
+  // Vehicle Image States
+  const [vehImage, setVehImage] = useState(null);
+  const [vehImagePreview, setVehImagePreview] = useState("");
+
   const fileInputRef = useRef(null);
   const searchInputRef = useRef(null);
+  const cameraInputRef = useRef(null);
 
   useEffect(() => {
     const timer = setInterval(() => setNow(new Date()), 1000);
     return () => clearInterval(timer);
   }, []);
+
+  // Cleanup preview object URL on unmount/change
+  useEffect(() => {
+    return () => {
+      if (vehImagePreview) URL.revokeObjectURL(vehImagePreview);
+    };
+  }, [vehImagePreview]);
+
+  const clearVehImage = useCallback(() => {
+    setVehImage(null);
+    setVehImagePreview((prev) => {
+      if (prev) URL.revokeObjectURL(prev);
+      return "";
+    });
+    if (cameraInputRef.current) cameraInputRef.current.value = "";
+  }, []);
+
+  const handleImageCapture = async (e) => {
+    const file = e.target.files?.[0];
+    if (!file) return;
+
+    const compressed = await compressImage(file);
+    setVehImage(compressed);
+    setVehImagePreview((prev) => {
+      if (prev) URL.revokeObjectURL(prev);
+      return URL.createObjectURL(compressed);
+    });
+    setError("");
+    e.target.value = "";
+  };
 
   const fetchNextSerial = useCallback(async () => {
     if (!token) return;
@@ -87,6 +172,7 @@ export default function App() {
     setToken("");
     setUser(null);
     setShowAdmin(false);
+    clearVehImage();
   };
 
   if (!token || !user) {
@@ -148,7 +234,6 @@ export default function App() {
         {
           headers: {
             Authorization: `Bearer ${token}`,
-            "Content-Type": "multipart/form-data",
           },
         },
       );
@@ -198,6 +283,7 @@ export default function App() {
     setError("");
     setStatusMsg("");
     setSelected(null);
+    clearVehImage();
 
     try {
       const res = await axios.get(`${API_BASE}/api/parchi/search`, {
@@ -229,11 +315,19 @@ export default function App() {
     setSelected(null);
     setStatusMsg("");
     setError("");
+    clearVehImage();
     searchInputRef.current?.focus();
   };
 
   const handlePrint = async () => {
     if (!selected || printing || selected.locked_24h) return;
+
+    if (!vehImage) {
+      setError(
+        "Please capture vehicle photo before printing / ಪ್ರಿಂಟ್ ಮಾಡುವ ಮೊದಲು ವಾಹನದ ಫೋಟೋ ತೆಗೆಯಿರಿ",
+      );
+      return;
+    }
 
     setPrinting(true);
     setError("");
@@ -254,14 +348,20 @@ export default function App() {
 
     let confirmedSerial = serialNo || 1;
     try {
+      const formData = new FormData();
+      formData.append("ts_code", selected.ts_code || "");
+      formData.append("veh_type", selected.veh_type || "");
+      formData.append("veh_no", selected.veh_no || "");
+      formData.append("vehicle_image", vehImage);
+
       const res = await axios.post(
         `${API_BASE}/api/parchi/log-print`,
+        formData,
         {
-          ts_code: selected.ts_code,
-          veh_type: selected.veh_type,
-          veh_no: selected.veh_no,
+          headers: {
+            Authorization: `Bearer ${token}`,
+          },
         },
-        { headers: { Authorization: `Bearer ${token}` } },
       );
       if (res.data?.serial_no) {
         confirmedSerial = res.data.serial_no;
@@ -270,8 +370,10 @@ export default function App() {
     } catch (err) {
       setError(
         err.response?.status === 429
-          ? `Gate Pass already generated for this vehicle. Next pass available after 24 hours. / ಈ ವಾಹನಕ್ಕೆ ಈಗಾಗಲೇ ಗೇಟ್ ಪಾಸ್ ನೀಡಲಾಗಿದೆ. ಮುಂದಿನ ಪಾಸ್ 24 ಗಂಟೆಗಳ ನಂತರ ಲಭ್ಯ.`
-          : "Error saving print log / ಪ್ರಿಂಟ್ ಲಾಗ್ ಉಳಿಸುವಲ್ಲಿ ದೋಷ",
+          ? err.response?.data?.message ||
+              `Gate Pass already generated for this vehicle. Next pass available after 24 hours. / ಈ ವಾಹನಕ್ಕೆ ಈಗಾಗಲೇ ಗೇಟ್ ಪಾಸ್ ನೀಡಲಾಗಿದೆ. ಮುಂದಿನ ಪಾಸ್ 24 ಗಂಟೆಗಳ ನಂತರ ಲಭ್ಯ.`
+          : err.response?.data?.message ||
+              "Error saving print log & photo / ಪ್ರಿಂಟ್ ಲಾಗ್ ಮತ್ತು ಫೋಟೋ ಉಳಿಸುವಲ್ಲಿ ದೋಷ",
       );
       setPrinting(false);
       return;
@@ -302,9 +404,10 @@ export default function App() {
       setResults([]);
       setQuery("");
       setError("");
+      clearVehImage();
       setSerialNo(confirmedSerial + 1);
       setStatusMsg(
-        `Done! Token #${confirmedSerial} (${printedVehicle}) printed. Ready for next vehicle. / ಪೂರ್ಣಗೊಂಡಿದೆ! ಟೋಕನ್ #${confirmedSerial} ಪ್ರಿಂಟ್ ಆಗಿದೆ. ಮುಂದಿನ ವಾಹನ ಹುಡುಕಿ.`,
+        `Done! Token #${confirmedSerial} (${printedVehicle}) printed & photo saved. Ready for next vehicle. / ಪೂರ್ಣಗೊಂಡಿದೆ! ಟೋಕನ್ #${confirmedSerial} ಪ್ರಿಂಟ್ ಮತ್ತು ಫೋಟೋ ಉಳಿಸಲಾಗಿದೆ. ಮುಂದಿನ ವಾಹನ ಹುಡುಕಿ.`,
       );
       fetchNextSerial();
       window.scrollTo({ top: 0, behavior: "smooth" });
@@ -459,6 +562,7 @@ export default function App() {
                     setSelected(item);
                     setStatusMsg("");
                     setError("");
+                    clearVehImage();
                   }}
                 >
                   <div>
@@ -542,6 +646,98 @@ export default function App() {
               </div>
             </div>
 
+            {/* Vehicle Photo Capture Section */}
+            {!selected.locked_24h && (
+              <div
+                className="no-print"
+                style={{
+                  marginTop: "12px",
+                  padding: "12px",
+                  background: "#f8fafc",
+                  border: "1px solid #e2e8f0",
+                  borderRadius: "10px",
+                }}
+              >
+                <input
+                  type="file"
+                  ref={cameraInputRef}
+                  accept="image/*"
+                  capture="environment"
+                  style={{ display: "none" }}
+                  onChange={handleImageCapture}
+                />
+
+                {!vehImagePreview ? (
+                  <button
+                    type="button"
+                    className="back-btn"
+                    style={{
+                      width: "100%",
+                      display: "flex",
+                      alignItems: "center",
+                      justifyContent: "center",
+                      gap: "8px",
+                      padding: "12px",
+                      fontWeight: 600,
+                    }}
+                    onClick={() => cameraInputRef.current?.click()}
+                  >
+                    <Camera size={18} /> Capture Vehicle Photo / ವಾಹನದ ಫೋಟೋ
+                    ತೆಗೆಯಿರಿ
+                  </button>
+                ) : (
+                  <div style={{ textAlign: "center" }}>
+                    <img
+                      src={vehImagePreview}
+                      alt="Captured Vehicle"
+                      style={{
+                        width: "100%",
+                        maxHeight: "200px",
+                        objectFit: "cover",
+                        borderRadius: "8px",
+                        border: "1px solid #cbd5e1",
+                      }}
+                    />
+                    <div
+                      style={{
+                        display: "flex",
+                        gap: "8px",
+                        marginTop: "8px",
+                        justifyContent: "center",
+                      }}
+                    >
+                      <button
+                        type="button"
+                        className="back-btn"
+                        style={{
+                          flex: 1,
+                          display: "flex",
+                          alignItems: "center",
+                          justifyContent: "center",
+                          gap: "6px",
+                        }}
+                        onClick={() => cameraInputRef.current?.click()}
+                      >
+                        <Camera size={15} /> Retake / ಮತ್ತೆ ತೆಗೆಯಿರಿ
+                      </button>
+                      <button
+                        type="button"
+                        className="back-btn"
+                        style={{
+                          padding: "8px 14px",
+                          color: "#dc2626",
+                        }}
+                        onClick={clearVehImage}
+                        title="Remove Photo"
+                      >
+                        <X size={16} />
+                      </button>
+                    </div>
+                  </div>
+                )}
+              </div>
+            )}
+
             <div className="action-buttons no-print">
               <button
                 type="button"
@@ -561,7 +757,7 @@ export default function App() {
                 ) : (
                   <>
                     <Printer size={20} />{" "}
-                    {printing ? "Printing..." : "Print Pass / ಪ್ರಿಂಟ್"}
+                    {printing ? "Saving & Printing..." : "Print Pass / ಪ್ರಿಂಟ್"}
                   </>
                 )}
               </button>
@@ -570,7 +766,10 @@ export default function App() {
                 <button
                   type="button"
                   className="back-btn"
-                  onClick={() => setSelected(null)}
+                  onClick={() => {
+                    setSelected(null);
+                    clearVehImage();
+                  }}
                 >
                   Back to List / ಪಟ್ಟಿಗೆ ಹಿಂತಿರುಗಿ
                 </button>
